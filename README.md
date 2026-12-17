@@ -59,3 +59,5 @@ If you build software or run coding agents at work, what's one loop you'd gladly
 To request an invite for the **December 22–23 Windows beta**, or to share a workload you want tested, **[open an Issue](../../issues/new)** in this repository. Tell me what harness you run today, where it gets expensive or risky, and what Baryframe would need to do to earn a slot alongside your current editor or outer agent.
 
 *This repository is currently README-only during private beta preparation; source is not yet public.*
+
+**Inspiration:** Thanks to the authors of [*Freehand: The Bitter Lesson Comes to Agent Harnesses*](https://www.microsoft.com/en-us/research/publication/freehand-the-bitter-lesson-comes-to-agent-harnesses/) for the minimalist harness idea. Baryframe is an independent implementation.
