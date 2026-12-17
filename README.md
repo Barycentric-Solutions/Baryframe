@@ -17,13 +17,28 @@ The bet is simple: a small, stable tool interface and less repeated context can 
 - **Try a patch without committing to it.** Give the agent a bounded change and a test target, then decide what belongs in your actual repo.
 - **Review against pinned evidence.** Attach reference material read-only so the agent can inspect it without rewriting the source.
 
+## Bring your own model
+
+- **API keys and custom endpoints.** Use a built-in provider such as Bedrock, or add a saved connection with your own base URL, API key, and supported format. This works with compatible endpoints, not literally every API.
+- **Existing subscriptions.** Use the signed-in Claude Code or Codex CLI routes where your Claude or ChatGPT plan supports them. Subscription and direct API billing are separate. The current private beta has been exercised with Claude Code and Bedrock; not every provider combination has been tested on it.
+- **Local models.** Connect a compatible local server over host loopback. A fully local setup can keep inference on your machine while the shell runs in the guest with networking off. The loopback connection has been smoke-tested; we haven’t benchmarked an end-to-end local model run.
+
 ## What works today
 
 The private Windows beta runs the Rust VM and shell engine behind the existing desktop interface. We’ve tested sending a real model turn, stopping a running command, reopening a project, keeping evidence read-only, and keeping projects separate. Claude Code subscription and Bedrock have both been exercised in the beta. The full Rust port, broader compatibility testing, and release packaging are still in progress. Automated orchestration and verified patch handoffs are planned, not available in this beta.
 
-## What the numbers do and don’t say
+## Early benchmark: lower cost on the tasks we passed
 
-In one five-task evaluation on Opus 5.5, the earlier build passed **1/5 on High** and **2/5 on Extra High**, with **about 92–94% of input tokens read from cache**. Those runs are encouraging for prompt reuse, but they don’t establish that Baryframe is cheaper at equal quality. The published comparison runs used different effort settings and limits. The metric we want to win on is **cost per task that actually passes**, on the same workload with the same budget and grader.
+An earlier Baryframe build ran five Terminal-Bench tasks with **Claude Opus 5.5 Extra High**. It fully passed **sound-change-cascade** (7/7 checks) and **fin-saccr-rwa** (24/24 checks): **2 of 5** overall. Both tasks also passed in the published Claude Code and Omnara Max-effort runs.
+
+| Task passed | Baryframe, Extra High | Claude Code, Max | Omnara, Max |
+| --- | ---: | ---: | ---: |
+| Sound-change cascade | $2.47 | $6.51 | $7.62 |
+| Finance SA-CCR | $1.62 | $6.02 | $5.67 |
+
+Baryframe figures are **API-equivalent estimates**, not charges. All five attempts together were **$10.90 API-equivalent**; 91.8% of input tokens were read from cache. The run used an existing Claude Code subscription with no additional per-token API charge.
+
+[Published comparison rows](https://terminal-bench.omnara.com/) are averages. Baryframe ran once, with different effort settings and limits. The lower observed cost on two successful tasks is a reason to test further, not proof of a general cost advantage. The next comparison should match effort, environment, limits, and grader, and count failed attempts in cost per passed task.
 
 ## What would you run in it?
 
