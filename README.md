@@ -60,4 +60,4 @@ To request an invite for the **December 22–23 Windows beta**, or to share a wo
 
 *This repository is currently README-only during private beta preparation; source is not yet public.*
 
-**Inspired by:** Microsoft Research’s [*Freehand: The Bitter Lesson Comes to Agent Harnesses*](https://www.microsoft.com/en-us/research/publication/freehand-the-bitter-lesson-comes-to-agent-harnesses/). Baryframe was written independently. It is not a fork and does not contain copied Freehand code.
+**Inspired by:** Microsoft Research’s [*Freehand: The Bitter Lesson Comes to Agent Harnesses*](https://www.microsoft.com/en-us/research/publication/freehand-the-bitter-lesson-comes-to-agent-harnesses/). Baryframe was written independently. It is not a fork and contains no code copied, rewritten, or otherwise sourced from Freehand.
