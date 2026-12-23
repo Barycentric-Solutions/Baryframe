@@ -2,11 +2,15 @@
 
 **A Windows coding-agent harness I built to spend less on long build, test, and debug loops.**
 
-By Barycentric Solutions · Working private beta
+By Barycentric Solutions | Public Windows alpha
 
-**Coming soon:** an invite-only Windows beta, targeting December 22–23, 2026 (pending final verification).
+**[Download Baryframe Alpha R9](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9)** (December 23, 2026).
 
-I really don't think a coding agent should need a 20-tool schema and a 30,000-token prompt prefix just to run tests, read a failure, and try again. So Baryframe gives the model one `shell` tool (~200-token base system prompt) and runs its commands inside an isolated Linux micro-VM on Windows Hypervisor Platform (WHPX/QEMU) — no Docker Desktop, no WSL2, and no shell or filesystem mounts on your Windows host.
+The self-contained installer includes the native Rust desktop, headless CLI, isolated Linux runtime, and optional agent integration examples. Provider clients are not bundled; bring your own compatible official client or API connection. The matching third-party runtime source archive, component notices, release notes and SHA-256 checksums are supplied alongside the release. Baryframe's own source remains private.
+
+**Unsigned alpha:** Windows SmartScreen may show an unknown/untrusted-publisher warning. Compare the download to the published SHA-256; a match verifies file integrity, not publisher identity. Do not disable security protections. Windows 11 x64 tested; Windows 10 x64 intended but unverified. No ARM64 support claimed.
+
+I really don't think a coding agent should need a 20-tool schema and a 30,000-token prompt prefix just to run tests, read a failure, and try again. So Baryframe gives the model one `shell` tool (~200-token base system prompt) and by default runs its commands inside an isolated Linux micro-VM on Windows Hypervisor Platform (WHPX/QEMU) — no Docker Desktop, no WSL2, and no shell or filesystem mounts on your Windows host.
 
 Baryframe boots, wakes and sleeps per-project VMs automatically (with configurable RAM and vCPU sizing per workload), supports native cron for scheduled background turns, and can run parallel turns across separate chats and projects up to your machine's RAM and CPU capacity. You stay in charge of what goes in and what comes back.
 
@@ -29,13 +33,15 @@ Guest networking is off by default. If you use a cloud model, the Windows host s
 - **API keys and custom endpoints.** Connect Anthropic, OpenAI, Gemini, AWS Bedrock, or a compatible custom/saved HTTP endpoint. I've mostly exercised the current beta with Claude Code subscriptions and AWS Bedrock — not every provider combination has been tested yet.
 - **Local models.** Point Baryframe at a local server (such as `llama-server`) over host loopback. Inference stays on your GPU while commands execute inside the offline guest VM. I've smoke-tested loopback connectivity, but end-to-end local coding runs haven't been benchmarked yet.
 
-## What actually works today (and what's still in flight)
+## What is available in the alpha
 
-- **Working today:** Interactive desktop turns, parallel background turns across chats and projects, native cron / scheduled turns, subagent delegation, targeted Stop, automatic VM boot/sleep on WHPX with configurable VM sizing, read-only evidence disks, append-only ledger recovery, mid-turn compaction with pinned briefs, and Claude Code / Bedrock routing.
-- **In progress for the Dec 22–23 beta:** Finishing the cutover from the Python reference host to the native Rust engine (currently verified on the WHPX VM/shell runner and locked ledger replay/repair slices, supported by Lean 4 state-machine checks), plus clean-machine Windows packaging.
-- **Planned after beta (`baryframe exec`):** A headless CLI airlock and portable `SKILL.md`, so an outer agent you already use (Claude Code, Codex, ChatGPT Dot, Claude Duet, Pi / Pi Durable, or CI) can automatically stage an approved snapshot, fan out isolated VM runs for code or batch file tasks, and get a host-verified unified diff or artifact back for review — with explicit quarantine rather than blind retries if a run fails mid-flight.
+- Native Rust Windows desktop and headless CLI. Default isolated per-project VM execution, plus explicitly selected local-repo CLI execution with a different trust boundary. Local mode is not VM isolation.
+- Interactive and parallel agent turns, scheduled work, Stop, session continuity, read-only evidence, archive/freeze and opt-in integration examples for outer agents. The CLI uses `baryframe-cli run`, `shell` and `serve`; the included stdin-only wrapper and `SKILL.md` are optional. They do not automatically grant provider permissions.
+- Existing official Claude Code and Codex clients are detected. Metadata recognition verified against Claude Code 2.1.354 and Codex 0.180.0-alpha.5. Unknown incompatible versions refuse the provider route rather than silently relaxing safeguards. Users install and authenticate their own clients under their provider terms.
 
-**Beta host requirements:** Windows 10/11 on an x86_64 (Intel/AMD) machine, an NTFS volume, and Windows Hypervisor Platform (WHPX) + Windows OpenSSH enabled.
+**Host requirements:** Windows 11 x64 tested (Windows 10 x64 intended/unverified), hardware virtualization, Windows Hypervisor Platform, Windows OpenSSH Client, local NTFS. The installer includes the provider-free VM runtime. It does not bundle provider clients or a project-cli tool image.
+
+**Verification:** R9 passed 785 Linux tests and 708 native Windows tests (0 failures; 2 and 65 ignored respectively), 36/36 non-VM integration, 58/58 native VM skill/evidence/archive, and 13/13 installer checks. Fresh installed VM boot, model-free Linux command, clean shutdown and saved project reopen passed. The preceding build received an independent security review, and the four identified nonblocking findings were fixed and regression-tested in R9. This is an alpha, not a whole-program formal proof or guarantee of security or universal compatibility. See the release notes for precise test scope and limitations.
 
 ## Early benchmark: matched task passes at lower token spend
 
@@ -60,6 +66,6 @@ If you build software or run agents at work, what's one coding, scheduled audit,
 
 To request an invite for the December 22–23 Windows beta, or to share a workload you want tested, [open an Issue](../../issues/new) in this repository. Tell me what harness you run today, where it gets expensive or risky, and what Baryframe would need to do to earn a slot alongside your current editor or outer agent.
 
-*This repository is currently README-only during private beta preparation; source is not yet public.*
+*The original Baryframe core is distributed in binary form under the repository license, [PolyForm Noncommercial 1.0.0](LICENSE). Commercial use outside the license grant requires written permission. Third-party components retain their respective licenses and rights; their matching runtime source and notices are provided with the release. Baryframe's proprietary core source is not public.*
 
 **Inspired by:** Microsoft Research’s Freehand: The Bitter Lesson Comes to Agent Harnesses. Baryframe was written independently. It is not a fork and contains no code copied, rewritten, or otherwise sourced from Freehand.
