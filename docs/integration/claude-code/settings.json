@@ -1,0 +1,35 @@
+{
+  "env": {
+    "BARYFRAME_HOME": "C:\\Baryframe",
+    "BARYFRAME_SUBSCRIPTION": "1",
+    "BARYFRAME_KEEP": "10m"
+  },
+  "permissions": {
+    "allow": [],
+    "ask": [
+      "Bash(baryframe-cli doctor *)",
+      "Bash(baryframe-cli status *)",
+      "Bash(baryframe-cli help *)",
+      "Bash(baryframe-cli project list *)",
+      "Bash(baryframe-cli project status *)",
+      "Bash(baryframe-cli session list *)",
+      "Bash(baryframe-cli session show *)",
+      "Bash(baryframe-cli session status *)",
+      "Bash(baryframe-cli file list *)",
+      "Bash(baryframe-cli run *)",
+      "Bash(baryframe-cli shell *)",
+      "Bash(baryframe-cli *--allow-network*)",
+      "Bash(baryframe-cli *--approve*)",
+      "Bash(baryframe-cli *--confirm*)",
+      "Bash(baryframe-cli config set *)",
+      "Bash(baryframe-cli timer *)",
+      "Bash(baryframe-cli command *)",
+      "Bash(baryframe-cli *)"
+    ],
+    "deny": [
+      "Bash(baryframe-cli *--unconfined*)",
+      "Bash(baryframe-cli provider *)",
+      "Bash(baryframe-cli trash purge *)"
+    ]
+  }
+}

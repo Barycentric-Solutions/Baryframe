@@ -1,0 +1,7 @@
+# Windows installation
+
+Tested Windows 11 x64 (Razer build 26300). Windows 10 x64 intended, unverified. No ARM64 support claim. Use hardware virtualization, Windows Hypervisor Platform and Windows OpenSSH Client; see Windows Optional Features and Optional Features > OpenSSH Client. Install Windows features yourself as administrator if needed and restart as Windows requests. This installer only extracts files into a new writable local NTFS folder; it never changes system features, paths, firewall, credentials or existing data.
+
+The exact provider-free VM runtime is bundled; the installer does not include any provider client or guest Project CLI tool image. Run baryframe-cli doctor in the new folder before using it. First model-free shell test: baryframe-cli project create InstallerTest; baryframe-cli shell --project InstallerTest "uname -s". See RUNTIME-SETUP.md and EXISTING-CLIENTS.md. Only approved and already installed official provider clients are detected; user chooses whether to check metadata. No automatic sign-in or update.
+
+The desktop and CLI share a data model; preserve important projects, do not overwrite a prior installation or use the same data folder for an acceptance test. Default VM mode is safer than explicit local mode. See LOCAL-MODE.md. Unsigned alpha, no automatic updater or installer uninstaller. Third-party notices and source inventory: ../LICENSES/runtime/SOURCE-STATUS.md. For deletion, back up your work and remove only your own known unused installation after shutdown.

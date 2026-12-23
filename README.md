@@ -4,7 +4,9 @@
 
 By Barycentric Solutions | Public Windows alpha
 
-**[Download Baryframe Alpha R9](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9)** (December 23, 2026).
+**[Download Baryframe Alpha](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9)** (December 23, 2026).
+
+[User guide](docs/USER-GUIDE.md) | [CLI guide](README-CLI.md) | [Agent integration](docs/integration/README.md) | [Agent skill](docs/integration/skills/baryframe/SKILL.md)
 
 The self-contained installer includes the native Rust desktop, headless CLI, isolated Linux runtime, and optional agent integration examples. Provider clients are not bundled; bring your own compatible official client or API connection. The matching third-party runtime source archive, component notices, release notes and SHA-256 checksums are supplied alongside the release. Baryframe's own source remains private.
 

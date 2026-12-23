@@ -1,0 +1,27 @@
+# For %USERPROFILE%\.codex\rules\baryframe.rules
+# baryframe-cli has to write into Baryframe's data folder and to start a VM, so it runs outside of Codex' own sandbox.
+# Optional owner-reviewed prompt-only rules. Do not auto-approve or weaken the outer sandbox.
+
+prefix_rule(
+    pattern = ["baryframe-cli", ["doctor", "status", "help", "version"]],
+    decision = "prompt",
+    match = ["baryframe-cli doctor --json --quiet"],
+)
+prefix_rule(
+    pattern = ["baryframe-cli", ["project", "session", "file", "model", "evidence"], ["list", "status", "show"]],
+    decision = "prompt",
+    match = ["baryframe-cli session show --json --quiet"],
+    not_match = ["baryframe-cli project trash Site"],
+)
+prefix_rule(
+    pattern = ["baryframe-cli", ["run", "shell", "keep", "stop", "config", "timer", "command", "chat", "serve", "completion"]],
+    decision = "prompt",
+    justification = "It gives work to another model or changes something in Baryframe. Look at the whole line, also for --allow-network, --approve and --execution local.",
+    match = ["baryframe-cli run --json --quiet --subscription -p Site --timeout 30m --file task.md"],
+)
+prefix_rule(
+    pattern = ["baryframe-cli", ["provider", "trash"]],
+    decision = "forbidden",
+    justification = "Keys, sign-ins and deletion are for the owner, in a window of their own.",
+    match = ["baryframe-cli provider set anthropic", "baryframe-cli trash purge Site"],
+)
