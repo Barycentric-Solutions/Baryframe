@@ -1,12 +1,33 @@
 # Baryframe
 
-**A Windows coding-agent harness I built to spend less on long build, test, and debug loops.**
+**Claude Code and Codex inside a Linux VM on Windows. One shell tool. ~200-token prompt. No Docker, no WSL.**
+
+A Windows coding-agent harness I built to spend less on long build, test, and debug loops — without handing an agent my host machine.
 
 By Barycentric Solutions | Public Windows alpha
 
 **[Download Baryframe Alpha](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9)** (December 23, 2026).
 
 [User guide](docs/USER-GUIDE.md) | [CLI guide](README-CLI.md) | [Agent integration](docs/integration/README.md) | [Agent skill](docs/integration/skills/baryframe/SKILL.md)
+
+<!-- Demo GIF/screenshot goes here: agent running tests in the VM, network/host access failing, tests passing. -->
+
+## Run a coding agent in a VM on Windows — without Docker
+
+| | Baryframe | Agent on your host | Docker | WSL2 |
+| --- | --- | --- | --- | --- |
+| Where commands run | Per-project Linux micro-VM | Your Windows machine | Container, host kernel | Linux VM, Windows drives usually mounted |
+| Host filesystem | No shell or filesystem mounts by default | Full access | Whatever you mount | `/mnt/c` by default |
+| Networking | Guest networking off by default | On | On unless you configure it off | On |
+| Tool / prompt overhead | One `shell` tool, ~200-token base prompt | The client's full tool schema and prompt prefix | The client's full tool schema and prompt prefix | The client's full tool schema and prompt prefix |
+| Setup | Installer includes the VM runtime | Nothing to install | Docker Desktop + image upkeep | Distro + Linux-side tooling upkeep |
+
+## Trust snapshot
+
+- **Unsigned alpha.** Windows SmartScreen may warn about an unknown publisher. Compare the download to the published SHA-256 — a match verifies file integrity, not publisher identity. Do not disable security protections.
+- **Binary-only core.** Baryframe's own source is private; third-party runtime source, notices, and checksums ship with the release. License is PolyForm Noncommercial 1.0.0.
+- **What the VM does and doesn't protect.** Guest networking is off by default and commands run in the guest, not on your host. If you use a cloud model, the host still sends conversation context and tool output to that provider — VM isolation protects your machine, it doesn't give you cloud inference privacy.
+- **Tested:** Windows 11 x64. Windows 10 x64 intended but unverified. No ARM64 support claimed.
 
 The self-contained installer includes the native Rust desktop, headless CLI, isolated Linux runtime, and optional agent integration examples. Provider clients are not bundled; bring your own compatible official client or API connection. The matching third-party runtime source archive, component notices, release notes and SHA-256 checksums are supplied alongside the release. Baryframe's own source remains private.
 
@@ -25,20 +46,27 @@ Guest networking is off by default. If you use a cloud model, the Windows host s
 ## What you could use it for
 
 - **Parallel build, test and fix loops.** Let multiple agent turns work through failing test suites, refactors, or heavy compiler builds in separate, appropriately sized Linux workspaces, while your main Windows checkout stays untouched.
+
 - **Trying risky patches away from your host.** Give an agent an unfamiliar repo, a dependency upgrade or a bounded change inside an offline VM, and then inspect what changed before anything touches your real working tree.
+
 - **Auditing and scheduled sweeps against pinned, read-only evidence.** Mount reference repos, logs or specs as read-only ext4 evidence disks, and use native cron plus subagents to run recurring drift checks, codebase maps, or verification queries without modifying the source.
+
 - **General-purpose batch work over local files.** Because the inner loop is a real Linux userspace (`bash`, Python, standard CLI tools) rather than a fixed IDE wrapper, the same airlock works beyond code patches — parsing messy filings or logs, running best-of-N experiments, or generating structured datasets and reports from staged inputs.
 
 ## Bring your own model
 
 - **Existing subscriptions.** Route turns through signed-in Claude Code or Codex CLI sessions where your Claude or ChatGPT plan permits, without taking on their built-in host tools or prompt overhead. Subscription and direct API billing stay separate.
+
 - **API keys and custom endpoints.** Connect Anthropic, OpenAI, Gemini, AWS Bedrock, or a compatible custom/saved HTTP endpoint. I've mostly exercised the current alpha with Claude Code subscriptions and AWS Bedrock — not every provider combination has been tested yet.
+
 - **Local models.** Point Baryframe at a local server (such as `llama-server`) over host loopback. Inference stays on your GPU while commands execute inside the offline guest VM. I've smoke-tested loopback connectivity, but end-to-end local coding runs haven't been benchmarked yet.
 
 ## What is available in the alpha
 
 - Native Rust Windows desktop and headless CLI. Default isolated per-project VM execution, plus explicitly selected local-repo CLI execution with a different trust boundary. Local mode is not VM isolation.
+
 - Interactive and parallel agent turns, scheduled work, Stop, session continuity, read-only evidence, archive/freeze and opt-in integration examples for outer agents. The CLI uses `baryframe-cli run`, `shell` and `serve`; the included stdin-only wrapper and `SKILL.md` are optional. They do not automatically grant provider permissions.
+
 - Existing official Claude Code and Codex clients are detected. Metadata recognition verified against Claude Code 2.1.354 and Codex 0.180.0-alpha.5. Unknown incompatible versions refuse the provider route rather than silently relaxing safeguards. Users install and authenticate their own clients under their provider terms.
 
 **Host requirements:** Windows 11 x64 tested (Windows 10 x64 intended/unverified), hardware virtualization, Windows Hypervisor Platform, Windows OpenSSH Client, local NTFS. The installer includes the provider-free VM runtime. It does not bundle provider clients or a project-cli tool image.
