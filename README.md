@@ -66,6 +66,14 @@ Guest networking is off by default. If you use a cloud model, the Windows host s
 
 **Host requirements:** Windows 11 x64 tested (Windows 10 x64 intended/unverified), hardware virtualization, Windows Hypervisor Platform, Windows OpenSSH Client, local NTFS. The installer includes the provider-free VM runtime. It does not bundle provider clients or a project-cli tool image.
 
+### Windows setup and troubleshooting
+
+- **Per-user installation:** Extract into a new writable local NTFS folder under your user account. The installer does not need a machine-wide Program Files install and does not enable Windows features itself.
+- **Virtualization:** Enable Intel VT-x or AMD SVM in firmware, and enable Windows Hypervisor Platform (WHPX) and Windows OpenSSH Client if missing. Windows feature changes may require administrator rights and a restart. Reboot if Windows requests it, then run `baryframe-cli doctor` in the install folder before trying a VM. See the [Windows setup guide](docs/SETUP_WINDOWS.md).
+- **Guest storage:** Default VM projects import files into their own sparse ext4 disks. Guest-side builds, tests and Git commands use the Linux filesystem rather than a WSL2 `/mnt/c` or host-drive mount. Read-only evidence uses separate ext4 disks. Explicit local-repo CLI mode runs outside the VM.
+- **Unsigned installer:** Compare the setup file against `RELEASE-SHA256SUMS.txt` on the release page. A matching hash verifies integrity, not publisher identity; only proceed if you can establish the download's authenticity. Do not disable SmartScreen or Defender. Report unexpected detections with the Windows version, filename, and detection name (omit private files and credentials). A trusted code-signing certificate is planned for a later release.
+- **Windows 10:** Neither installer acceptance nor WHPX VM boot has been verified on Windows 10 x64. If you try it, please report the Windows build, whether installation succeeded, the `doctor` result, and whether the first model-free VM shell command ran. In a fresh test profile, run `baryframe-cli project create InstallerTest`, then `baryframe-cli shell --project InstallerTest "uname -s"` (expected output: Linux). Windows 11 x64 is the tested platform.
+
 **Verification:** R9 passed 785 Linux tests and 708 native Windows tests (0 failures; 2 and 65 ignored respectively), 36/36 non-VM integration, 58/58 native VM skill/evidence/archive, and 13/13 installer checks. Fresh installed VM boot, model-free Linux command, clean shutdown and saved project reopen passed. The preceding build received an independent security review, and the four identified nonblocking findings were fixed and regression-tested in R9. This is an alpha, not a whole-program formal proof or guarantee of security or universal compatibility. See the release notes for precise test scope and limitations.
 
 ## Early benchmark: matched task passes at lower token spend
