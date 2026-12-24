@@ -6,6 +6,8 @@ A Windows coding-agent harness I built to spend less on long build, test, and de
 
 By Barycentric Solutions | Public Windows alpha
 
+**Works on Windows 11 Home x64:** uses Windows Hypervisor Platform (WHPX); Windows Pro and Hyper-V Manager are not required.
+
 **[Download Baryframe Alpha](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9)** (December 23, 2026).
 
 [User guide](docs/USER-GUIDE.md) | [CLI guide](README-CLI.md) | [Agent integration](docs/integration/README.md) | [Agent skill](docs/integration/skills/baryframe/SKILL.md) | [Build from source](docs/BUILD.md)
