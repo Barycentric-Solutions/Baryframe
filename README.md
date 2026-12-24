@@ -32,7 +32,7 @@ Guest networking is off by default. If you use a cloud model, the Windows host s
 ## Bring your own model
 
 - **Existing subscriptions.** Route turns through signed-in Claude Code or Codex CLI sessions where your Claude or ChatGPT plan permits, without taking on their built-in host tools or prompt overhead. Subscription and direct API billing stay separate.
-- **API keys and custom endpoints.** Connect Anthropic, OpenAI, Gemini, AWS Bedrock, or a compatible custom/saved HTTP endpoint. I've mostly exercised the current beta with Claude Code subscriptions and AWS Bedrock — not every provider combination has been tested yet.
+- **API keys and custom endpoints.** Connect Anthropic, OpenAI, Gemini, AWS Bedrock, or a compatible custom/saved HTTP endpoint. I've mostly exercised the current alpha with Claude Code subscriptions and AWS Bedrock — not every provider combination has been tested yet.
 - **Local models.** Point Baryframe at a local server (such as `llama-server`) over host loopback. Inference stays on your GPU while commands execute inside the offline guest VM. I've smoke-tested loopback connectivity, but end-to-end local coding runs haven't been benchmarked yet.
 
 ## What is available in the alpha
@@ -66,7 +66,7 @@ The published comparison rows used Opus 5.5 Max across multiple trials, with the
 
 If you build software or run agents at work, what's one coding, scheduled audit, or batch-processing loop you'd gladly hand to an isolated VM that you don't want running directly on your host machine (or paying 40M+ tokens to iterate through)?
 
-To request an invite for the December 22–23 Windows beta, or to share a workload you want tested, [open an Issue](../../issues/new) in this repository. Tell me what harness you run today, where it gets expensive or risky, and what Baryframe would need to do to earn a slot alongside your current editor or outer agent.
+To share feedback on the public Windows alpha or suggest a workload to test, [open an Issue](../../issues/new) in this repository. Tell me what harness you run today, where it gets expensive or risky, and what Baryframe would need to do to earn a slot alongside your current editor or outer agent.
 
 *The original Baryframe core is distributed in binary form under the repository license, [PolyForm Noncommercial 1.0.0](LICENSE). Commercial use outside the license grant requires written permission. Third-party components retain their respective licenses and rights; their matching runtime source and notices are provided with the release. Baryframe's proprietary core source is not public.*
 
