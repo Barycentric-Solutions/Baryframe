@@ -46,19 +46,14 @@ Guest networking is off by default. If you use a cloud model, the Windows host s
 ## What you could use it for
 
 - **Parallel build, test and fix loops.** Let multiple agent turns work through failing test suites, refactors, or heavy compiler builds in separate, appropriately sized Linux workspaces, while your main Windows checkout stays untouched.
-
 - **Trying risky patches away from your host.** Give an agent an unfamiliar repo, a dependency upgrade or a bounded change inside an offline VM, and then inspect what changed before anything touches your real working tree.
-
 - **Auditing and scheduled sweeps against pinned, read-only evidence.** Mount reference repos, logs or specs as read-only ext4 evidence disks, and use native cron plus subagents to run recurring drift checks, codebase maps, or verification queries without modifying the source.
-
 - **General-purpose batch work over local files.** Because the inner loop is a real Linux userspace (`bash`, Python, standard CLI tools) rather than a fixed IDE wrapper, the same airlock works beyond code patches — parsing messy filings or logs, running best-of-N experiments, or generating structured datasets and reports from staged inputs.
 
 ## Bring your own model
 
 - **Existing subscriptions.** Route turns through signed-in Claude Code or Codex CLI sessions where your Claude or ChatGPT plan permits, without taking on their built-in host tools or prompt overhead. Subscription and direct API billing stay separate.
-
 - **API keys and custom endpoints.** Connect Anthropic, OpenAI, Gemini, AWS Bedrock, or a compatible custom/saved HTTP endpoint. I've mostly exercised the current alpha with Claude Code subscriptions and AWS Bedrock — not every provider combination has been tested yet.
-
 - **Local models.** Point Baryframe at a local server (such as `llama-server`) over host loopback. Inference stays on your GPU while commands execute inside the offline guest VM. I've smoke-tested loopback connectivity, but end-to-end local coding runs haven't been benchmarked yet.
 
 ## What is available in the alpha
