@@ -8,7 +8,7 @@ By Barycentric Solutions | Public Windows alpha
 
 **Works on Windows 11 Home x64:** uses Windows Hypervisor Platform (WHPX); Windows Pro and Hyper-V Manager are not required.
 
-**[Download Baryframe Alpha](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9)** (December 23, 2026).
+**[Download Baryframe Alpha: Codex compatibility update](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat)** (December 24, 2026). [Original R9 alpha](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9).
 
 [User guide](docs/USER-GUIDE.md) | [CLI guide](README-CLI.md) | [Agent integration](docs/integration/README.md) | [Agent skill](docs/integration/skills/baryframe/SKILL.md) | [Build from source](docs/BUILD.md)
 
@@ -64,7 +64,7 @@ Guest networking is off by default. If you use a cloud model, the Windows host s
 
 - Interactive and parallel agent turns, scheduled work, Stop, session continuity, read-only evidence, archive/freeze and opt-in integration examples for outer agents. The CLI uses `baryframe-cli run`, `shell` and `serve`; the included stdin-only wrapper and `SKILL.md` are optional. They do not automatically grant provider permissions.
 
-- Existing official Claude Code and Codex clients are detected. Metadata recognition verified against Claude Code 2.1.354 and Codex 0.180.0-alpha.5. Unknown incompatible versions refuse the provider route rather than silently relaxing safeguards. Users install and authenticate their own clients under their provider terms.
+- Existing official Claude Code and Codex clients are detected. Metadata recognition verified against Claude Code 2.1.354 and Codex 0.180.0-alpha.5 and 0.180.0-alpha.5.1. Unknown incompatible versions refuse the provider route rather than silently relaxing safeguards. Users install and authenticate their own clients under their provider terms.
 
 **Host requirements:** Windows 11 x64 tested (Windows 10 x64 intended/unverified), hardware virtualization, Windows Hypervisor Platform, Windows OpenSSH Client, local NTFS. The installer includes the provider-free VM runtime. It does not bundle provider clients or a project-cli tool image.
 
@@ -77,6 +77,8 @@ Guest networking is off by default. If you use a cloud model, the Windows host s
 - **Windows 10:** Neither installer acceptance nor WHPX VM boot has been verified on Windows 10 x64. If you try it, please report the Windows build, whether installation succeeded, the `doctor` result, and whether the first model-free VM shell command ran. In a fresh test profile, run `baryframe-cli project create InstallerTest`, then `baryframe-cli shell --project InstallerTest "uname -s"` (expected output: Linux). Windows 11 x64 is the tested platform.
 
 **Verification:** R9 passed 785 Linux tests and 708 native Windows tests (0 failures; 2 and 65 ignored respectively), 36/36 non-VM integration, 58/58 native VM skill/evidence/archive, and 13/13 installer checks. Fresh installed VM boot, model-free Linux command, clean shutdown and saved project reopen passed. The preceding build received an independent security review, and the four identified nonblocking findings were fixed and regression-tested in R9. This is an alpha, not a whole-program formal proof or guarantee of security or universal compatibility. See the release notes for precise test scope and limitations.
+
+**Codex compatibility update (December 24):** adds the exact Codex 0.180.0-alpha.5.1 version after matching all 501 schema files. Exact hotfix Linux suite 785 passed (2 ignored); focused native Windows Codex tests 74 passed (26 ignored), isolated installer checks 12/12. A test-only no-tool synthetic subscription turn succeeded through the actual .5.1 adapter (GPT-6 Luna); the exact production CLI also refreshed its catalog. No new full Windows/VM acceptance or exact shipped EXE live inference claim. See the [hotfix release notes](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat).
 
 ## Early benchmark: matched task passes at lower token spend
 

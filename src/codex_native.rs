@@ -147,18 +147,21 @@ const KIND:&str="rust-codex-1";
 const LEGACY_VERSION:&str="0.179.0-alpha.5.1";
 const STABLE_VERSION:&str="0.179.0";
 const SCHEMA_0180_PREVIEW:&str="0.180.0-alpha.5";
+// Exact 0.180.0-alpha.5.1 exported 501 schema files byte-identical to admitted .5. Runtime gates unchanged.
+const SCHEMA_0180_PREVIEW_PATCH:&str="0.180.0-alpha.5.1";
 // Both profiles use the strict announced-tool, first-party, locked-permissions and usage checks.
 // A version that has not been explicitly admitted never falls through to the legacy profile.
 fn strict_profile(version:Option<&str>)->bool {
-    matches!(version, Some(STABLE_VERSION | SCHEMA_0180_PREVIEW))
+    matches!(version, Some(STABLE_VERSION | SCHEMA_0180_PREVIEW | SCHEMA_0180_PREVIEW_PATCH))
 }
-fn schema_0180(version:Option<&str>)->bool { version==Some(SCHEMA_0180_PREVIEW) }
+fn schema_0180(version:Option<&str>)->bool { matches!(version,Some(SCHEMA_0180_PREVIEW | SCHEMA_0180_PREVIEW_PATCH)) }
 fn verified_version(agent: &str) -> Option<&'static str> {
     let (_, version) = agent.split_ascii_whitespace().next()?.rsplit_once('/')?;
     match version {
         LEGACY_VERSION => Some(LEGACY_VERSION),
         STABLE_VERSION => Some(STABLE_VERSION),
         SCHEMA_0180_PREVIEW => Some(SCHEMA_0180_PREVIEW),
+        SCHEMA_0180_PREVIEW_PATCH => Some(SCHEMA_0180_PREVIEW_PATCH),
         _ => None,
     }
 }
@@ -426,7 +429,7 @@ impl Connection {
         let agent = hi["userAgent"].as_str().unwrap_or("");
         let version = verified_version(agent).ok_or_else(|| {
             let said = agent.split_ascii_whitespace().next().and_then(|a|a.rsplit_once('/')).map_or("",|(_,v)|v);
-            Fail::Error(format!("Codex{} has not been verified with Baryframe, which works with {STABLE_VERSION}, {LEGACY_VERSION}, and {SCHEMA_0180_PREVIEW}. \
+            Fail::Error(format!("Codex{} has not been verified with Baryframe, which works with {STABLE_VERSION}, {LEGACY_VERSION}, {SCHEMA_0180_PREVIEW}, and {SCHEMA_0180_PREVIEW_PATCH}. \
                 Set codex_exe in Settings to a copy of one of them.", named(said)))
         })?;
         self.send(json!({"method":"initialized"}), Instant::now() + SETUP)?;
@@ -840,7 +843,7 @@ impl Codex {
         };
         let saved=|version:&str|resume(old,&self.binding_for(version,model),msg);
         // Which client is installed is known only once it has started. The status is for the owner to read meanwhile.
-        let likely=[STABLE_VERSION,LEGACY_VERSION,SCHEMA_0180_PREVIEW].into_iter().any(|v|saved(v).is_some());
+        let likely=[STABLE_VERSION,LEGACY_VERSION,SCHEMA_0180_PREVIEW,SCHEMA_0180_PREVIEW_PATCH].into_iter().any(|v|saved(v).is_some());
         self.tell(Ev::Status(if likely {"Resuming Codex"} else {"Starting Codex"}.into()));
         let mut c=connect()?;
         let version=c.version.expect("successful initialize pins version");
@@ -1335,8 +1338,11 @@ pub(crate) mod tests {
         assert_eq!(verified_version("codex_cli_rs/0.179.0-alpha.5.1 fixture"),Some(LEGACY_VERSION));
         assert_eq!(verified_version("codex_cli_rs/0.180.0-alpha.5 fixture"),Some(SCHEMA_0180_PREVIEW));
         assert!(strict_profile(Some(SCHEMA_0180_PREVIEW)));
+        assert_eq!(verified_version("codex_cli_rs/0.180.0-alpha.5.1 fixture"),Some(SCHEMA_0180_PREVIEW_PATCH));
+        assert!(strict_profile(Some(SCHEMA_0180_PREVIEW_PATCH)));
+        assert!(schema_0180(Some(SCHEMA_0180_PREVIEW_PATCH)));
         assert!(!strict_profile(Some(LEGACY_VERSION)));
-        for other in ["0.179.1","0.179.0-alpha.5.2","0.180.0","0.180.0-alpha.6","0.179.0+other"] {
+        for other in ["0.179.1","0.179.0-alpha.5.2","0.180.0","0.180.0-alpha.6","0.180.0-alpha.5.2","0.180.0-alpha.5.1+other","0.179.0+other"] {
             assert_eq!(verified_version(&format!("codex_cli_rs/{other} fixture")),None);
         }
         let (mut c,sent)=conn(vec![json!({"id":1,"result":{"userAgent":"codex_cli_rs/0.179.0 stable"}})]);
@@ -1345,8 +1351,8 @@ pub(crate) mod tests {
         assert_eq!(c.version,Some(STABLE_VERSION));
         assert_eq!(sent.lock().unwrap().len(),2);
         let (mut blocked,sent)=conn(vec![json!({"id":1,"result":{"userAgent":"codex_cli_rs/0.179.1 unsupported"}})]);
-        assert_eq!(blocked.hello().unwrap_err().msg(), "Codex 0.179.1 has not been verified with Baryframe, which works with 0.179.0, 0.179.0-alpha.5.1, and \
-            0.180.0-alpha.5. Set codex_exe in Settings to a copy of one of them.");
+        assert_eq!(blocked.hello().unwrap_err().msg(), "Codex 0.179.1 has not been verified with Baryframe, which works with 0.179.0, 0.179.0-alpha.5.1, \
+            0.180.0-alpha.5, and 0.180.0-alpha.5.1. Set codex_exe in Settings to a copy of one of them.");
         assert!(blocked.version.is_none());
         assert_eq!(sent.lock().unwrap().len(),1);
     }
@@ -2714,9 +2720,14 @@ pub(crate) mod tests {
     /// Schema-compatibility synthetic replay; not evidence of a real 0.180 provider turn.
     #[test]
     fn current_codex_schema_profile_keeps_strict_tools_usage_and_resume() {
+        for version in [SCHEMA_0180_PREVIEW,SCHEMA_0180_PREVIEW_PATCH] {
+        check_current_codex_schema_profile(version);
+        }
+    }
+    fn check_current_codex_schema_profile(version:&'static str) {
         let mut runs=signed_in(include_str!("codex_live_0179.json"));
         for run in &mut runs {
-            run[0]["result"]["userAgent"]=json!("codex_cli_rs/0.180.0-alpha.5 synthetic");
+            run[0]["result"]["userAgent"]=json!(format!("codex_cli_rs/{version} synthetic"));
             for f in run {
                 if f["method"]=="thread/tokenUsage/updated" {
                     for part in ["last","total"] {
@@ -2730,18 +2741,18 @@ pub(crate) mod tests {
         }
         let (c,said)=played(runs[0].clone(),None,&[1,2]);
         assert_eq!(said.unwrap(),["delta-22","delta-32"]);
-        assert_eq!(c.version,Some(SCHEMA_0180_PREVIEW));
+        assert_eq!(c.version,Some(version));
         assert!(c.state==ThreadState::Live && c.pending.is_none());
         let (d,said)=played(runs[1].clone(),Some((c.turn.clone(),c.last_usage.clone())),&[0]);
         assert_eq!(said.unwrap(),["delta-43"]);
         assert!(d.state==ThreadState::Live && d.cold_usage.is_none());
         // Embedded schema default is permitted only for a missing field, never malformed or negative usage.
         let p=runs[0].iter().find(|f|f["method"]=="thread/tokenUsage/updated").unwrap()["params"].clone();
-        assert!(stable_usage(&p,Some(SCHEMA_0180_PREVIEW)).is_some());
+        assert!(stable_usage(&p,Some(version)).is_some());
         let mut bad=p.clone(); bad["tokenUsage"]["last"]["cacheWriteInputTokens"]=json!(-1);
-        assert!(stable_usage(&bad,Some(SCHEMA_0180_PREVIEW)).is_none());
+        assert!(stable_usage(&bad,Some(version)).is_none());
         bad=p.clone(); bad["tokenUsage"]["last"].as_object_mut().unwrap().remove("outputTokens");
-        assert!(stable_usage(&bad,Some(SCHEMA_0180_PREVIEW)).is_none());
+        assert!(stable_usage(&bad,Some(version)).is_none());
         // The exact schema profile must not skip stable announced-call validation.
         let mut foreign=runs[0].clone();
         let call=foreign.iter_mut().find(|f|f["method"]=="item/tool/call").unwrap();

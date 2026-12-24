@@ -1,8 +1,8 @@
 # Build Baryframe Windows alpha from source
 
-This is the original application source for the December 23, 2026 Windows alpha, plus the installer bootstrap and packaging recipe. It is source-available under [PolyForm Noncommercial 1.0.0](../LICENSE), not an OSI-approved open-source license. Third-party components retain their own terms.
+This is the December 24, 2026 Codex compatibility update to the original December 23 Windows alpha, plus the installer bootstrap and packaging recipe. It is source-available under [PolyForm Noncommercial 1.0.0](../LICENSE), not an OSI-approved open-source license. Third-party components retain their own terms.
 
-The 113 application files (Cargo.toml, Cargo.lock, src/) are unchanged from the shipped source archive, SHA-256 f7cddfce763561d232858743c37b82eb8ad00fd6a8cf160d407f537fd79e2d4a. [SOURCE-SHA256SUMS.txt](../SOURCE-SHA256SUMS.txt) pins each original file. The separate [SOURCE-PACKAGE-SHA256SUMS.txt](../SOURCE-PACKAGE-SHA256SUMS.txt) covers the full source publication snapshot, including the installer and documentation (excluding the manifest itself). The two R9 executables were freshly rebuilt on December 24 with a new Cargo target directory and the exact pinned Ubuntu toolchain; both hashes matched the published binaries. This is a verified same-toolchain rebuild, not a guarantee that other compilers, operating systems or installation packages produce identical bytes.
+The 113 application files (Cargo.toml, Cargo.lock, src/) are the exact shipped hotfix source archive, SHA-256 18e07277663c61e18fd8b1a3743b2e55d4503e6a511755df25adde52b470c272. Only src/codex_native.rs differs from R9. [SOURCE-SHA256SUMS.txt](../SOURCE-SHA256SUMS.txt) pins each original file. The separate [SOURCE-PACKAGE-SHA256SUMS.txt](../SOURCE-PACKAGE-SHA256SUMS.txt) covers the full source publication snapshot, including the installer and documentation (excluding the manifest itself). The two R9 executables were freshly rebuilt on December 24 with a new Cargo target directory and the exact pinned Ubuntu toolchain; both hashes matched the published R9 binaries. The hotfix was built from its exact pinned source and toolchain; a separate matching hotfix rebuild is not claimed. Other compilers, operating systems or installation packages may produce different bytes.
 
 ## 1. Build the desktop and CLI
 
@@ -27,7 +27,7 @@ set -eu
 REPO="$PWD"
 sha256sum -c SOURCE-SHA256SUMS.txt
 WORK="$(mktemp -d)"
-SOURCE_ID=f7cddfce763561d232858743c37b82eb8ad00fd6a8cf160d407f537fd79e2d4a
+SOURCE_ID=18e07277663c61e18fd8b1a3743b2e55d4503e6a511755df25adde52b470c272
 mkdir -p "$WORK/builds/$SOURCE_ID" "$WORK/cargo" "$WORK/tmp"
 cp -a Cargo.toml Cargo.lock src "$WORK/builds/$SOURCE_ID/"
 cd "$WORK/builds/$SOURCE_ID"
@@ -59,8 +59,8 @@ You may obtain the runtime without executing the distributed setup EXE: it has a
 On Windows PowerShell, with Python 3.12+ installed:
 
 ~~~powershell
-$installer = 'C:\path\to\Baryframe-Alpha-f7cddfce-MinimalRuntime-Setup.exe'
-$expected = '2cba2d2dc5ebff386726fe7d823f499ef59bbe27716dde92835b437a481f6e65'
+$installer = 'C:\path\to\Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe'
+$expected = '0c4df73f9553a1a47b24724b0744c5baf3f750bc23b1e04173c60241c2ea6a31'
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $installer).Hash.ToLower() -ne $expected) { throw 'Installer hash mismatch' }
 $dest = Join-Path $env:LOCALAPPDATA 'Baryframe-Alpha-SourceBuild'
 if (Test-Path -LiteralPath $dest) { throw 'Choose a new empty directory' }

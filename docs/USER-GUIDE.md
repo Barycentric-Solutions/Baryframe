@@ -4,14 +4,14 @@ Baryframe is a Windows harness for working with coding agents. You can run a mod
 
 ## 1. Install Baryframe
 
-Download the setup executable from the [Windows alpha release](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9). Windows 11 x64 has been tested; Windows 10 x64 is intended but not verified. ARM64 is not supported by this release.
+Download the setup executable from the [Windows alpha Codex compatibility update](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat). Windows 11 x64 has been tested; Windows 10 x64 is intended but not verified. ARM64 is not supported by this release.
 
 For isolated Linux execution, enable hardware virtualization and **Windows Hypervisor Platform**, and install **OpenSSH Client** through Windows Optional Features if needed. Restart if Windows requests it. Use a private local NTFS folder, not a network share or a redirected folder.
 
 This alpha is unsigned. To verify the installer, open PowerShell in the download folder and run:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Baryframe-Alpha-f7cddfce-MinimalRuntime-Setup.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe
 ```
 
 Compare the value with the installer entry in the release's `RELEASE-SHA256SUMS.txt`. The checksum checks integrity, not publisher identity. Windows may show an unsigned/untrusted-publisher warning. If you cannot establish authenticity, do not run the installer or bypass security protections.

@@ -19,8 +19,8 @@ static class Setup
     const long PayloadLength = @PAYLOAD_LENGTH@L;
     const string ManifestHash = "@MANIFEST_HASH@";
     const string RuntimePinsHash = "@RUNTIME_PINS_HASH@";
-    const string DesktopHash = "9f248a99a354c0a0d740622b1a31fa47f09d8137f5a452f681d187d835b9d403";
-    const string CliHash = "6113cc26488f9b8cd9cda7a63b33d1202f1b5a1a63af34bb807da12564816feb";
+    const string DesktopHash = "b6e8d73eac111188ad50d93126d2ed7882f600a694f5ec3caccf5f3cc5a48705";
+    const string CliHash = "9e876be2531d733114db3f9ec9c1b870aa3dc3d538ef1a0b0aeb474465f03329";
 
     static string Hash(Stream input)
     {
@@ -277,7 +277,7 @@ static class Setup
             var text = new StringBuilder("Existing clients detected by this Baryframe build (default discovery, no overrides):\n");
             foreach (var route in new string[] {"claude", "codex"})
                 text.AppendLine(route + ": " + (paths.ContainsKey(route) ? paths[route] : "Not found"));
-            text.AppendLine("\nVersion pins: Claude 2.1.354 or 2.1.337; Codex 0.179.0, 0.179.0-alpha.5.1 or 0.180.0-alpha.5 (schema-tested, no live acceptance).");
+            text.AppendLine("\nVersion pins: Claude 2.1.354 or 2.1.337; Codex 0.179.0, 0.179.0-alpha.5.1, 0.180.0-alpha.5 or 0.180.0-alpha.5.1 (schema-tested, no live acceptance).");
             text.AppendLine("Only approve probes if you recognize these as your official installed clients. No install, update, sign-in or model request.");
             if (interactive && MessageBox.Show(text.ToString() + "\nRun version and readiness checks?", "Existing provider clients",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2) != DialogResult.Yes) return false;
@@ -303,7 +303,7 @@ static class Setup
                 }
                 catch (Exception) { /* Report no version rather than exposing provider output. */ }
                 bool pinned = route == "claude" ? found == "2.1.337" || found == "2.1.354" :
-                    found == "0.179.0" || found == "0.179.0-alpha.5.1" || found == "0.180.0-alpha.5";
+                    found == "0.179.0" || found == "0.179.0-alpha.5.1" || found == "0.180.0-alpha.5" || found == "0.180.0-alpha.5.1";
                 summary.AppendLine(route + ": " + (found.Length > 0 ? found : "version not established") +
                     (pinned ? " (pinned version)" : " (unverified version; no downgrade or override performed)"));
                 ready &= pinned;
