@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FreeHand remote</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;margin:0;background:#f7f8f6;color:#192e2b;display:flex;flex-direction:column;height:100vh;height:100dvh}
+header{background:#182c2b;color:#fff;padding:8px 12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+header b{margin-right:auto}select,button,textarea,input{font:inherit}
+#auth{display:none;gap:8px;padding:8px 12px;background:#fff;border-bottom:1px solid #bfcec7;align-items:center;flex-wrap:wrap}
+#auth input{flex:1;min-width:160px;border:1px solid #bfcec7;padding:6px 8px}
+#info{font-size:12px;color:#687673;padding:4px 12px}
+#log{flex:1;overflow:auto;padding:8px 12px;white-space:pre-wrap;word-break:break-word}
+.you,.scheduled{color:#116753;font-weight:600;margin-top:12px}.ai{font-weight:600;margin-top:12px}
+.shell{font:13px Consolas,monospace;background:#e7eee9;padding:6px 8px;margin:4px 0}.note{color:#687673}
+footer{display:flex;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #bfcec7}
+textarea{flex:1;height:64px;border:1px solid #bfcec7;padding:6px}button{background:#116753;color:#fff;border:0;padding:8px 14px}
+#halt{background:#97473e}
+</style>
+<header><b>FreeHand</b><select id="project"></select><select id="chat"></select></header>
+<div id="auth"><input id="tok" type="password" autocomplete="off" placeholder="Access token (type &quot;remote token&quot; in Settings)"><button type="button" id="unlock">Connect</button></div>
+<div id="info">Connecting…</div><div id="log"></div>
+<footer><textarea id="box" placeholder="Message, or /wake in 30m …"></textarea><button type="button" id="go">Send</button><button type="button" id="halt">Stop</button></footer>
+<script>
+const $=id=>document.getElementById(id);let token=sessionStorage.getItem('t')||'',seen=0,chat='',live=null,timer=null,paused=false,delay=1500;
+function showAuth(msg){paused=true;clearTimeout(timer);timer=null;$('auth').style.display='flex';$('info').textContent=msg}
+function schedule(ms){clearTimeout(timer);timer=null;if(!paused)timer=setTimeout(tick,ms)}
+async function api(path,body){
+  if(!token){showAuth('Enter access token (type "remote token" in FreeHand Settings).');throw Object.assign(new Error('Access token required.'),{status:401,paused:true})}
+  const r=await fetch(path,{method:body?'POST':'GET',headers:Object.assign({'Authorization':'Bearer '+token},body?{'Content-Type':'application/json'}:{}),body:body?JSON.stringify(body):undefined});
+  let data={};try{data=await r.json()}catch(_){}
+  if(r.status==401){token='';sessionStorage.removeItem('t');showAuth(data.error||'Access token required.');throw Object.assign(new Error(data.error||'Access token required.'),{status:401,paused:true})}
+  if(r.status==429){showAuth(data.error||'Too many wrong tokens. Wait a minute, then click Connect.');throw Object.assign(new Error(data.error||'Too many wrong tokens.'),{status:429,paused:true})}
+  if(!r.ok){throw Object.assign(new Error(data.error||('HTTP '+r.status)),{status:r.status,data})}
+  return data}
+function add(cls,text){const d=document.createElement('div');d.className=cls;d.textContent=text;$('log').appendChild(d);$('log').scrollTop=1e9;return d}
+function fill(sel,items,current){const want=JSON.stringify(items);if(sel.dataset.v==want+current)return;sel.dataset.v=want+current;sel.textContent='';
+  for(const i of items){const o=document.createElement('option');o.value=i.id;o.textContent=i.name;o.selected=i.id==current;sel.appendChild(o)}}
+async function tick(){
+  timer=null;if(paused)return;
+  try{const s=await api('/api/state');
+    delay=1500;$('auth').style.display='none';
+    if(s.chat!=chat){chat=s.chat;seen=0;$('log').textContent='';live=null}
+    if(Array.isArray(s.projects))fill($('project'),s.projects,s.project_id);
+    if(Array.isArray(s.chats))fill($('chat'),s.chats,s.chat);
+    $('info').textContent=(s.busy?'Working · ':'Idle · ')+s.status+' · '+s.model+' · '+s.vm+(s.timers?' · timers '+s.timers:'');
+    if(s.events>seen){const e=await api('/api/events?after='+seen);if(live){live.remove();live=null}
+      for(const i of (e.items||[])){if(i.who=='ai'){add('ai','FreeHand');add('',i.text);for(const c of (i.scripts||[]))add('shell','$ '+c)}
+        else if(i.who=='shell')add('shell',i.text);else if(i.who=='note')add('note',i.text);
+        else{add(i.who,i.who=='you'?'You':'Scheduled task');add('',i.text)}}
+      seen=e.total}
+    if(s.partial){if(!live)live=add('note','');live.textContent=s.partial}else if(live){live.remove();live=null}
+  }catch(e){if(e&&e.paused)return;$('info').textContent='Not connected. '+(e&&e.message?e.message:'Error');delay=Math.min(delay*2,15000)}
+  schedule(delay)}
+function submitAuth(){const v=$('tok').value.trim();if(v){token=v;sessionStorage.setItem('t',token);$('tok').value=''}else if(!token)return;paused=false;delay=1500;$('auth').style.display='none';$('info').textContent='Connecting…';tick()}
+$('unlock').onclick=submitAuth;
+$('tok').onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();submitAuth()}};
+$('go').onclick=async()=>{const text=$('box').value.trim();if(!text)return;
+  try{const r=await api('/api/send',{text});$('box').value='';if(r.reply)add('note',r.reply)}catch(e){if(!e||!e.paused)add('note',e&&e.message?e.message:'Request failed.')}};
+$('halt').onclick=()=>api('/api/stop',{}).catch(e=>{if(!e||!e.paused)add('note',e&&e.message?e.message:'Stop failed.')});
+$('project').onchange=e=>api('/api/open',{project:e.target.value}).catch(e=>{if(!e||!e.paused)add('note',e&&e.message?e.message:'Switch failed.')});
+$('chat').onchange=e=>api('/api/open',{project:$('project').value,chat:e.target.value}).catch(e=>{if(!e||!e.paused)add('note',e&&e.message?e.message:'Switch failed.')});
+if(token)tick();else showAuth('Enter access token (type "remote token" in FreeHand Settings).');
+</script></html>

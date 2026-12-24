@@ -1,0 +1,44 @@
+Package: mingw-w64
+Format: 3.0 (quilt)
+Binary: mingw-w64-common, mingw-w64-i686-dev, mingw-w64-x86-64-dev, mingw-w64, mingw-w64-tools
+Architecture: any all
+Version: 11.0.1-3build1
+Priority: extra
+Section: universe/devel
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Original-Maintainer: Stephen Kitt <skitt@debian.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Build-Depends-Indep: gcc-mingw-w64-i686 | gcc-mingw-w64-bootstrap (>= 4.6.0), gcc-mingw-w64-x86-64 | gcc-mingw-w64-bootstrap (>= 4.6.0)
+Testsuite: autopkgtest
+Testsuite-Triggers: gcc-mingw-w64-x86-64, slapd, wine, wine64
+Homepage: http://mingw-w64.sf.net
+Vcs-Browser: https://salsa.debian.org/mingw-w64-team/mingw-w64
+Vcs-Git: https://salsa.debian.org/mingw-w64-team/mingw-w64.git
+Directory: pool/universe/m/mingw-w64
+Package-List:
+ mingw-w64 deb devel optional arch=all
+ mingw-w64-common deb devel optional arch=all
+ mingw-w64-i686-dev deb devel optional arch=all
+ mingw-w64-tools deb devel optional arch=any
+ mingw-w64-x86-64-dev deb devel optional arch=all
+Files:
+ 3798da95bd2fd5f555ae655d0d7a097d 2737 mingw-w64_11.0.1-3build1.dsc
+ 853ecc858dd080d2b390d845f2804796 10057401 mingw-w64_11.0.1.orig.tar.bz2
+ 518c41ab314aab69f3c3b91042576035 269 mingw-w64_11.0.1.orig.tar.bz2.asc
+ 60271937ee197e50fe5094167342368a 108804 mingw-w64_11.0.1-3build1.debian.tar.xz
+Checksums-Sha1:
+ 7bf80d099add89827c734d08d929debc658ac2da 2737 mingw-w64_11.0.1-3build1.dsc
+ ab23c9af10fb38388ac75145dd9ffed3c64d1eeb 10057401 mingw-w64_11.0.1.orig.tar.bz2
+ 72c1c5c8b150ca433a5503ae44a3a17f34c71e89 269 mingw-w64_11.0.1.orig.tar.bz2.asc
+ 89486e5f3d5eec04e9d9f66145644cff5102fa28 108804 mingw-w64_11.0.1-3build1.debian.tar.xz
+Checksums-Sha256:
+ a9c601ae428084b0d4d1685e41fad9d5aaa4c67ab8a3ac99d3dae0ec2999db4f 2737 mingw-w64_11.0.1-3build1.dsc
+ 3f66bce069ee8bed7439a1a13da7cb91a5e67ea6170f21317ac7f5794625ee10 10057401 mingw-w64_11.0.1.orig.tar.bz2
+ 2d0fbff66504777860c5970b2dd1699159721d030566e928e2b730abb3e049e2 269 mingw-w64_11.0.1.orig.tar.bz2.asc
+ 8c182708e1b329bb6d5b6ea95f5cafeb7681027604b89dfb3e2031a73bc90576 108804 mingw-w64_11.0.1-3build1.debian.tar.xz
+Checksums-Sha512:
+ ca17403172290c6bd2b38175829a336e3d80ad5929d3bbd699996339c45aca5628773970f271fb91a98a44766bf2cf246cd581a06906096af87c62f24718dd93 2737 mingw-w64_11.0.1-3build1.dsc
+ 568702100bbbb11f7f9c9596dd70df3fb2577492459cf55da38691af1504b91127cb5f3eff268850dcbaa461fdc72e4e2379f7a576fd4a0e537ee1fe42531c01 10057401 mingw-w64_11.0.1.orig.tar.bz2
+ 7042a815b32ab7c5452f1f1dafd2ab06549bea3bf745e86a9928310fddf964506cc4f50a8a373faa8f1330f74dd95722c43ee54d2438e2fd19ce650fffccc000 269 mingw-w64_11.0.1.orig.tar.bz2.asc
+ 1f3c37fcd519513a615e77153455d6e4f296700e038bb426be4ceaf7a7da00483c557881fe8aca5270f883748a05a821f07cea8876b9ddc3a3bb2d5d4d33d273 108804 mingw-w64_11.0.1-3build1.debian.tar.xz

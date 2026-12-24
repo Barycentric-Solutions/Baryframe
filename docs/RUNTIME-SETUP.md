@@ -1,6 +1,6 @@
 # Minimal provider-free runtime setup
 
-This alpha includes exact 12-file minimal runtime: QEMU upstream 11.1.0 Windows x64 executable independently crosslinked with WHPX, q35 and static libslirp; six exact non-system DLLs; three source-matched firmware files; Alpine Linux kernel and provider-free initramfs. All are checksum-pinned by docs/runtime-pins.sha256. No prior user's files, provider clients, CLI guest tool image or proprietary core source. QEMU not the third-party 113-file vendor bundle. No extra runtime download/import is needed.
+This alpha includes exact 12-file minimal runtime: QEMU upstream 11.1.0 Windows x64 executable independently crosslinked with WHPX, q35 and static libslirp; six exact non-system DLLs; three source-matched firmware files; Alpine Linux kernel and provider-free initramfs. All are checksum-pinned by docs/runtime-pins.sha256. No prior user's files, provider clients or CLI guest tool image. The original alpha source is published separately in this repository. QEMU not the third-party 113-file vendor bundle. No extra runtime download/import is needed.
 
 Windows 11 x64 tested application/installer; Windows 10 x64 intended but unverified; no ARM64 claim. Hardware virtualization enabled, Windows Hypervisor Platform and OpenSSH Client required; local NTFS folder. Configure Windows features yourself, setup does not alter system settings, install provider clients or start the VM. Use recognized official already installed compatible clients only after your own consent.
 

@@ -1,0 +1,26 @@
+[package]
+name = "freehand"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "baryframe"
+path = "src/main.rs"
+
+[[bin]]
+name = "baryframe-cli"
+path = "src/bin/baryframe-cli.rs"
+
+[dependencies]
+serde = "1"
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[target.'cfg(windows)'.dependencies]
+winapi = { version = "0.3", features = ["winuser", "wingdi", "libloaderapi", "dpapi", "wincrypt", "winbase", "fileapi", "ioapiset", "winioctl", "handleapi", "winhttp", "bcrypt", "sysinfoapi", "minwinbase", "errhandlingapi", "minwindef", "windef", "winnt", "winerror", "winreg", "processthreadsapi", "commctrl", "combaseapi", "objbase", "shobjidl", "shobjidl_core", "shtypes", "wtypesbase", "unknwnbase", "objidl", "timezoneapi", "consoleapi", "wincon", "processenv", "jobapi2", "synchapi", "namedpipeapi", "userenv", "aclapi", "accctrl", "securitybaseapi", "sddl", "shlobj", "knownfolders"] }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ["cfg(fh_selflink)", "cfg(fh_fixture_route)"] }
+
+# The table of function names is not loaded when the program runs, and it changes with the tests.
+[profile.release]
+strip = true

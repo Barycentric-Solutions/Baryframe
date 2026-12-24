@@ -1,0 +1,372 @@
+[
+  {
+    "origin": "alpine-base",
+    "commit": "9ab452d70bdd82da9bb573e02c95d5ef0ba45892",
+    "repo": "main",
+    "archive": "alpine-base-9ab452d70bdd82da9bb573e02c95d5ef0ba45892.tar.gz",
+    "sha256": "e7a6151520b02a3e846d4ae478487dc2aea4366647e569a0ce8cf69f86417380",
+    "size": 1072,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=9ab452d70bdd82da9bb573e02c95d5ef0ba45892&path=main%2Falpine-base",
+    "files": 1
+  },
+  {
+    "origin": "alpine-baselayout",
+    "commit": "5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65",
+    "repo": "main",
+    "archive": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+    "sha256": "d94c4d8d03a55ba6dc322f56b255e3d30d4b1d39e977a64c9e4bac4f02c043ce",
+    "size": 10880,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65&path=main%2Falpine-baselayout",
+    "files": 16
+  },
+  {
+    "origin": "alpine-keys",
+    "commit": "b9f23becced4d7b3ccc0fa0f28530243ccd314a0",
+    "repo": "main",
+    "archive": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+    "sha256": "e26cb8d1a189f06aebdfec13969dec73c730deb22057c9b3b9e6c8cdf862b7f0",
+    "size": 10527,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=b9f23becced4d7b3ccc0fa0f28530243ccd314a0&path=main%2Falpine-keys",
+    "files": 19
+  },
+  {
+    "origin": "apk-tools",
+    "commit": "2352a603e541c6c9f08c6099c8c101178779fb7d",
+    "repo": "main",
+    "archive": "apk-tools-2352a603e541c6c9f08c6099c8c101178779fb7d.tar.gz",
+    "sha256": "8bc22c4cb337e74873df6d35a6e46b153f306a51db2594a00a09259a86034fa5",
+    "size": 2792,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=2352a603e541c6c9f08c6099c8c101178779fb7d&path=main%2Fapk-tools",
+    "files": 2
+  },
+  {
+    "origin": "bash",
+    "commit": "052899da729dfcd14a202ddd63e5d5cc5e2fb533",
+    "repo": "main",
+    "archive": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+    "sha256": "17e8ce9cb84354adfffb6f4175b4e4ff64c67c52b2e59d3cc9f353f599fa8998",
+    "size": 3689,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=052899da729dfcd14a202ddd63e5d5cc5e2fb533&path=main%2Fbash",
+    "files": 6
+  },
+  {
+    "origin": "brotli",
+    "commit": "0555dfaca900c89acfda49a7dd7decc547dcd6a6",
+    "repo": "main",
+    "archive": "brotli-0555dfaca900c89acfda49a7dd7decc547dcd6a6.tar.gz",
+    "sha256": "e7ed3424a10abc37cce98f8dd50fe0f4677b3285a157f9f10e93134487355520",
+    "size": 2759,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=0555dfaca900c89acfda49a7dd7decc547dcd6a6&path=main%2Fbrotli",
+    "files": 3
+  },
+  {
+    "origin": "busybox",
+    "commit": "670c4c332e98ff2e88db95867c088c82161d1cf5",
+    "repo": "main",
+    "archive": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+    "sha256": "7d6079972ca2dbef594219427d9314970071ee789447ceb26f5ccb619b60978b",
+    "size": 77714,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=670c4c332e98ff2e88db95867c088c82161d1cf5&path=main%2Fbusybox",
+    "files": 79
+  },
+  {
+    "origin": "bzip2",
+    "commit": "33283848034c9885d984c8e8697c645c57324938",
+    "repo": "main",
+    "archive": "bzip2-33283848034c9885d984c8e8697c645c57324938.tar.gz",
+    "sha256": "b94368762de89bdadfc145c40ce937795d29a265eb3d28a7b1c0d7e9d1bb36d7",
+    "size": 4422,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=33283848034c9885d984c8e8697c645c57324938&path=main%2Fbzip2",
+    "files": 7
+  },
+  {
+    "origin": "c-ares",
+    "commit": "863067b6a03960f8a8c52f4b8f668f71601ea706",
+    "repo": "main",
+    "archive": "c-ares-863067b6a03960f8a8c52f4b8f668f71601ea706.tar.gz",
+    "sha256": "3062dca95f536a09e36d8ac6ab5c3645ad7ed9b98212cb2df1c89894f3a9b061",
+    "size": 1082,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=863067b6a03960f8a8c52f4b8f668f71601ea706&path=main%2Fc-ares",
+    "files": 1
+  },
+  {
+    "origin": "ca-certificates",
+    "commit": "1c5642bff0a86736a8ae3a78f13977867add64ff",
+    "repo": "main",
+    "archive": "ca-certificates-1c5642bff0a86736a8ae3a78f13977867add64ff.tar.gz",
+    "sha256": "fc5dc5654c31903bbb643b6dca8db3b350b9b41e04f2ae2e78d6faf2e0409dac",
+    "size": 1634,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=1c5642bff0a86736a8ae3a78f13977867add64ff&path=main%2Fca-certificates",
+    "files": 3
+  },
+  {
+    "origin": "curl",
+    "commit": "b92ab102bb2a752ea3f69911889ebd462b801121",
+    "repo": "main",
+    "archive": "curl-b92ab102bb2a752ea3f69911889ebd462b801121.tar.gz",
+    "sha256": "7c124e6a8c30a433e3c03f1dfba495de97fe68abeae5fd80055a15c7bb5e66c0",
+    "size": 2581,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=b92ab102bb2a752ea3f69911889ebd462b801121&path=main%2Fcurl",
+    "files": 1
+  },
+  {
+    "origin": "dropbear",
+    "commit": "5391e6ad7784726136122287cbc0f7681e445e99",
+    "repo": "main",
+    "archive": "dropbear-5391e6ad7784726136122287cbc0f7681e445e99.tar.gz",
+    "sha256": "c53c706000d36483b98b978b1046a27c063237026c7c1652fe4a36b22b2bbe38",
+    "size": 5312,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=5391e6ad7784726136122287cbc0f7681e445e99&path=main%2Fdropbear",
+    "files": 8
+  },
+  {
+    "origin": "e2fsprogs",
+    "commit": "8683a6972cb245fbbdb535dad6435a9930bb9374",
+    "repo": "main",
+    "archive": "e2fsprogs-8683a6972cb245fbbdb535dad6435a9930bb9374.tar.gz",
+    "sha256": "52b662053c7e79556b8c38f99d293022b80b42aeafc012f5f249bf83515c1f42",
+    "size": 1563,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=8683a6972cb245fbbdb535dad6435a9930bb9374&path=main%2Fe2fsprogs",
+    "files": 1
+  },
+  {
+    "origin": "expat",
+    "commit": "17a850105cb64f89503b8f0735b3330a65830387",
+    "repo": "main",
+    "archive": "expat-17a850105cb64f89503b8f0735b3330a65830387.tar.gz",
+    "sha256": "104e8898cee33c83ac4ad956a7abc3f42a991be6b1984e66a39d74e4e2a433b1",
+    "size": 1265,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=17a850105cb64f89503b8f0735b3330a65830387&path=main%2Fexpat",
+    "files": 1
+  },
+  {
+    "origin": "gcc",
+    "commit": "21530a8b7b00b34c648a6b3744d461f32203a885",
+    "repo": "main",
+    "archive": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+    "sha256": "68aaa4633133574a1930b2b1379464cfeda4fce95de2e8c36488c57bad6e6bfc",
+    "size": 45380,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=21530a8b7b00b34c648a6b3744d461f32203a885&path=main%2Fgcc",
+    "files": 46
+  },
+  {
+    "origin": "git",
+    "commit": "f2a107417b574d025cbde2a6631fbc54017d6a85",
+    "repo": "main",
+    "archive": "git-f2a107417b574d025cbde2a6631fbc54017d6a85.tar.gz",
+    "sha256": "58b6e83dec577ce6ca6c2ca010548b593f3e7f7d34bd22ca7ddf7db45d5758a4",
+    "size": 4212,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=f2a107417b574d025cbde2a6631fbc54017d6a85&path=main%2Fgit",
+    "files": 3
+  },
+  {
+    "origin": "libeconf",
+    "commit": "5eca3b0c3affd6256661bd6c5e1ba83e705b4f9a",
+    "repo": "main",
+    "archive": "libeconf-5eca3b0c3affd6256661bd6c5e1ba83e705b4f9a.tar.gz",
+    "sha256": "280b66cb55bd85e7b2feb1e14500f1be4da74145126d85e62b60eadc16c5e94d",
+    "size": 1277,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=5eca3b0c3affd6256661bd6c5e1ba83e705b4f9a&path=main%2Flibeconf",
+    "files": 2
+  },
+  {
+    "origin": "libffi",
+    "commit": "d99c3fd8c7f7a57b42ca1d1dca5638879aac924c",
+    "repo": "main",
+    "archive": "libffi-d99c3fd8c7f7a57b42ca1d1dca5638879aac924c.tar.gz",
+    "sha256": "6230dcca18fb2f7d6e7ed4103125a4bc903a6a18a921f6d2b9a7eed96ac7fb0e",
+    "size": 1977,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=d99c3fd8c7f7a57b42ca1d1dca5638879aac924c&path=main%2Flibffi",
+    "files": 3
+  },
+  {
+    "origin": "libidn2",
+    "commit": "8240e09aa2fdd8f9979b2016be082273965aff0c",
+    "repo": "main",
+    "archive": "libidn2-8240e09aa2fdd8f9979b2016be082273965aff0c.tar.gz",
+    "sha256": "f66cd5e781db67541cda0f3744713484a01ab86633ec101209c4efc989e7d3d2",
+    "size": 1035,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=8240e09aa2fdd8f9979b2016be082273965aff0c&path=main%2Flibidn2",
+    "files": 1
+  },
+  {
+    "origin": "libpsl",
+    "commit": "6bd45b53fb316dc01bda59f5feaf1e127eb64f22",
+    "repo": "main",
+    "archive": "libpsl-6bd45b53fb316dc01bda59f5feaf1e127eb64f22.tar.gz",
+    "sha256": "e6b793559c7682b5ff28b2220004e6d172e1bfe924ac88e39284831d6fe97265",
+    "size": 1036,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=6bd45b53fb316dc01bda59f5feaf1e127eb64f22&path=main%2Flibpsl",
+    "files": 1
+  },
+  {
+    "origin": "libunistring",
+    "commit": "30d9f19340385b2cd16eaf1cc6a9a8b30c4afe1c",
+    "repo": "main",
+    "archive": "libunistring-30d9f19340385b2cd16eaf1cc6a9a8b30c4afe1c.tar.gz",
+    "sha256": "5ca318612177f34f7f6fe635c3a65cefafd0339bfb85682a00a232a2e736faf8",
+    "size": 932,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=30d9f19340385b2cd16eaf1cc6a9a8b30c4afe1c&path=main%2Flibunistring",
+    "files": 1
+  },
+  {
+    "origin": "mpdecimal",
+    "commit": "c0519b85456e9b838e3142e1d233aab0b433b476",
+    "repo": "main",
+    "archive": "mpdecimal-c0519b85456e9b838e3142e1d233aab0b433b476.tar.gz",
+    "sha256": "551a973614f830123f1264eff704b5564df44561fd80daac0e89de1f43d30633",
+    "size": 947,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=c0519b85456e9b838e3142e1d233aab0b433b476&path=main%2Fmpdecimal",
+    "files": 1
+  },
+  {
+    "origin": "musl",
+    "commit": "68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac",
+    "repo": "main",
+    "archive": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+    "sha256": "1840ebc7ac56593dd6de1ebf2ae859dcc9c06870d3b9ccf515b240eb00f472cf",
+    "size": 21942,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac&path=main%2Fmusl",
+    "files": 15
+  },
+  {
+    "origin": "ncurses",
+    "commit": "ab3642382454a22a21319ef99ee271d18233b069",
+    "repo": "main",
+    "archive": "ncurses-ab3642382454a22a21319ef99ee271d18233b069.tar.gz",
+    "sha256": "7d93ef3da26d9e27f81a7399a9c851dbff94183aa4a9a525ef3b2d2756577474",
+    "size": 2690,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=ab3642382454a22a21319ef99ee271d18233b069&path=main%2Fncurses",
+    "files": 2
+  },
+  {
+    "origin": "nghttp2",
+    "commit": "f1de02360edd4c640f0661262a930f4cad6c2c2f",
+    "repo": "main",
+    "archive": "nghttp2-f1de02360edd4c640f0661262a930f4cad6c2c2f.tar.gz",
+    "sha256": "75d030c33f0893f193a38e8bc06f272994a5fa822ec946c4569e2c95f52f2d12",
+    "size": 1328,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=f1de02360edd4c640f0661262a930f4cad6c2c2f&path=main%2Fnghttp2",
+    "files": 1
+  },
+  {
+    "origin": "openssl",
+    "commit": "50ad5d792191f346db948d0ca6614c561e3d3b4b",
+    "repo": "main",
+    "archive": "openssl-50ad5d792191f346db948d0ca6614c561e3d3b4b.tar.gz",
+    "sha256": "90dee0bcd6260fbcfb4feb852c6ffc5544d6335597686a25a76b5103fd7ab115",
+    "size": 3985,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=50ad5d792191f346db948d0ca6614c561e3d3b4b&path=main%2Fopenssl",
+    "files": 3
+  },
+  {
+    "origin": "pax-utils",
+    "commit": "b52be3442ea62ff9338745ccac4792fd4c57ab46",
+    "repo": "main",
+    "archive": "pax-utils-b52be3442ea62ff9338745ccac4792fd4c57ab46.tar.gz",
+    "sha256": "c757717807e2e7e69834935ef4095f61d61855d39db375b0570fa9c1871eac17",
+    "size": 1241,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=b52be3442ea62ff9338745ccac4792fd4c57ab46&path=main%2Fpax-utils",
+    "files": 1
+  },
+  {
+    "origin": "pcre2",
+    "commit": "da48785f59e5dda94cfe8e5017f13499dbde6e8d",
+    "repo": "main",
+    "archive": "pcre2-da48785f59e5dda94cfe8e5017f13499dbde6e8d.tar.gz",
+    "sha256": "f37209d4f46a118dff828672fa437aa11b79575f604f6dce76dde0b225dc2893",
+    "size": 1225,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=da48785f59e5dda94cfe8e5017f13499dbde6e8d&path=main%2Fpcre2",
+    "files": 1
+  },
+  {
+    "origin": "python3",
+    "commit": "30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3",
+    "repo": "main",
+    "archive": "python3-30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3.tar.gz",
+    "sha256": "04a98ce7474a91e2b566fe1b59e76be08114f9c011e3c73e0fe6fa2b392e8844",
+    "size": 5224,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3&path=main%2Fpython3",
+    "files": 4
+  },
+  {
+    "origin": "readline",
+    "commit": "a854c03acdac188901fb012f7acbee70a36e8041",
+    "repo": "main",
+    "archive": "readline-a854c03acdac188901fb012f7acbee70a36e8041.tar.gz",
+    "sha256": "73f6e2a8a6ffb9cc13a8ff2a02e4be8916b908486e149045c17e086327990008",
+    "size": 2661,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=a854c03acdac188901fb012f7acbee70a36e8041&path=main%2Freadline",
+    "files": 3
+  },
+  {
+    "origin": "skalibs",
+    "commit": "b37afefa12a610b37018c8e62e5f52bd57951932",
+    "repo": "main",
+    "archive": "skalibs-b37afefa12a610b37018c8e62e5f52bd57951932.tar.gz",
+    "sha256": "03c26f3169af469d17fac6e471401bf44715c3fcab4d714ccfde569b8087dee1",
+    "size": 1138,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=b37afefa12a610b37018c8e62e5f52bd57951932&path=main%2Fskalibs",
+    "files": 1
+  },
+  {
+    "origin": "sqlite",
+    "commit": "f8081b25590214e2695a4faa77c7892bd902a4e8",
+    "repo": "main",
+    "archive": "sqlite-f8081b25590214e2695a4faa77c7892bd902a4e8.tar.gz",
+    "sha256": "eca92d1d148745f40171b4bea0f7d29a75010799fe04121eeaaaecb96421c959",
+    "size": 1862,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=f8081b25590214e2695a4faa77c7892bd902a4e8&path=main%2Fsqlite",
+    "files": 1
+  },
+  {
+    "origin": "util-linux",
+    "commit": "087ea48145e24307010ba91f403c5ff8f402568c",
+    "repo": "main",
+    "archive": "util-linux-087ea48145e24307010ba91f403c5ff8f402568c.tar.gz",
+    "sha256": "7b34eb78d4712de108ef88ae4fbbf90f72d8a3f2b93ac38e3160a5380a1e3553",
+    "size": 7403,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=087ea48145e24307010ba91f403c5ff8f402568c&path=main%2Futil-linux",
+    "files": 10
+  },
+  {
+    "origin": "utmps",
+    "commit": "70e2e5769c11eff1784e7dc16be166c23f0c13e2",
+    "repo": "main",
+    "archive": "utmps-70e2e5769c11eff1784e7dc16be166c23f0c13e2.tar.gz",
+    "sha256": "e87b3fd64b728f8ec7fc584023dc68f1f006fcc77518b3eeed25ebcd523d3a91",
+    "size": 3385,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=70e2e5769c11eff1784e7dc16be166c23f0c13e2&path=main%2Futmps",
+    "files": 10
+  },
+  {
+    "origin": "xz",
+    "commit": "9d880e4d52b41141cc81ecd3e4ad39d7eb607923",
+    "repo": "main",
+    "archive": "xz-9d880e4d52b41141cc81ecd3e4ad39d7eb607923.tar.gz",
+    "sha256": "d665a76814158ae0c8275247f8491bd5a9b692d46d3bbff7cb2bc92c6e91f670",
+    "size": 1211,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=9d880e4d52b41141cc81ecd3e4ad39d7eb607923&path=main%2Fxz",
+    "files": 1
+  },
+  {
+    "origin": "zlib",
+    "commit": "b2950bb0ed4be3c96c018350a4d1848316bf211c",
+    "repo": "main",
+    "archive": "zlib-b2950bb0ed4be3c96c018350a4d1848316bf211c.tar.gz",
+    "sha256": "af06f6279492fd4f597b1faf4e955a09f73df89ad35b0c69c319ee0327ea0705",
+    "size": 852,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=b2950bb0ed4be3c96c018350a4d1848316bf211c&path=main%2Fzlib",
+    "files": 1
+  },
+  {
+    "origin": "zstd",
+    "commit": "feb6f46f38c5a25cb9b9cebb594733e9edea6be1",
+    "repo": "main",
+    "archive": "zstd-feb6f46f38c5a25cb9b9cebb594733e9edea6be1.tar.gz",
+    "sha256": "987ecff65cb1cd6a28a9c46a25333306bbfa8947b9b4fbcd92fa58c27a436003",
+    "size": 2040,
+    "url": "https://gitlab.alpinelinux.org/api/v4/projects/alpine%2Faports/repository/archive.tar.gz?sha=feb6f46f38c5a25cb9b9cebb594733e9edea6be1&path=main%2Fzstd",
+    "files": 2
+  }
+]

@@ -1,0 +1,14 @@
+/target/
+/runtime/
+/data/
+/build-staging/
+*.dpapi
+*.pem
+*.pfx
+*.p12
+*.key
+*.exe
+*.dll
+*.log
+.env
+.env.*

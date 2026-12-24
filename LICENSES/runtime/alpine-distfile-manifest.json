@@ -1,0 +1,1837 @@
+{
+  "rows": [
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "crontab",
+      "sha512": "6e169c0975a1ad1ad871a863e8ee83f053de9ad0b58d94952efa4c28a8c221445d9e9732ad8b52832a50919c2f39aa965a929b3d5b3f9e62f169e2b2e0813d82",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "color_prompt.sh.disabled",
+      "sha512": "558071efdce2fe92afe4277006235b1a6368b070337c7567e5632a1a3fe531f87ca692eb36f3dda498d4d29d1f834fc8f7139f2985669ae3400b6d103d6f4c5e",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "20locale.sh",
+      "sha512": "03361d912cf29c127608697ee14bfa5972f82a5c475e653378ca5f7670cbd8183efc7c8c339ff046ff6537944fe00c4a732bb6b552aecaecd1214ed3e11bdf90",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "usr_merge_nag.sh",
+      "sha512": "a3783aaebd3df882c3b946cd79cfca5cbe5e830bbaf4347ca66c5af51c803db70684f5ae3fe91b34d966f43b3979074200ddfb0cad24e94e0cca3516acc9cecb",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "aliases.conf",
+      "sha512": "bfe947bdd69e7d93b32c8cb4e2cabe5717cb6c1e1f49a74015ac2cfb13e96d1f12c4be23ae93a1d61aaa3760d33a032fa9bd99f227fb21223a76b5f5908acc65",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "blacklist.conf",
+      "sha512": "b5a098097592612d244e03c295d660701c15deba25b6da6c32817d562a1c0b7e1c4f5ed260979780251b2e66a640324b1819469beb8cd2687a61fb789d81afd3",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "i386.conf",
+      "sha512": "49109d434b577563849c43dd8141961ca798dada74d4d3f49003dac1911f522c43438b8241fa254e4faacdd90058f4d39a7d69b1f493f6d57422c1f706547c95",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "group",
+      "sha512": "e71850ae6d77cf9c8f5380d6a557fd99ba63130ad3b4c776610c82055474933d956f413b32f3f38dc2b5af70a298c9365bc229e91ecadbf185c4519992a27896",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "inittab",
+      "sha512": "37d7b8348e604b12c055d9d7e79afb568ededea7153ff552c9f383cffd537d9c78cfd9facd612d2a6753fc626ff608a6d22d62637585a33166aa28f59fabed22",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "passwd",
+      "sha512": "f0d12f365839e7e262ec91e151119de7f2f253e9d0443157de4d52e183f421fbbb9eb0a83b9267a9ee850bebe41bff3c3cef553f9bda6e70d59a754a955be57d",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "profile",
+      "sha512": "4eb857ed59c2edb257636d2bf196989e514a273e9701e9f076c9ae8c1589b4898269180569960acf072c0981ec7ea54014fd230f014401d6bb92314285d1e6aa",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "protocols-6.4",
+      "sha512": "3a00083bcdf5a9e884c9d07877d52311e3d99e79cbee656e236ba06e08ba0dddb7ba76494fdc9dd1a826c48e197a790a69e6bb458e9df64832d6b5e904e9fd15",
+      "status": "verified",
+      "archive": "3a00083bcdf5a9e8-protocols-6.4",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/protocols-6.4",
+      "bytes": 3144
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "services-6.4",
+      "sha512": "47b0f3ee73af2d259bd206a026204be0ea25531a895a0b035a904b38fe5407bc3dd2beab7f8fcb3d760587e6159702ebdb9cbc4f508942befdf7f10c10c87888",
+      "status": "verified",
+      "archive": "47b0f3ee73af2d25-services-6.4",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/services-6.4",
+      "bytes": 12813
+    },
+    {
+      "recipe": "alpine-baselayout-5b1304f9d08f9bd7f8780f7d0cf47f99518b6a65.tar.gz",
+      "filename": "hier.7",
+      "sha512": "1088668c3bad677c47ef772f2d3af6cd23edfe95c6aeb3b83434a4c767ceccda56b9ffe98a002de49c2642d08b6468c1491913d1c017ec457ca20f7bb7019550",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "apk-tools-2352a603e541c6c9f08c6099c8c101178779fb7d.tar.gz",
+      "filename": "apk-tools-v3.0.11.tar.gz",
+      "sha512": "2da8d8057f88363665732ec8091bb76fc4d6f032a1b9d8931e9c9cb18ea447da5ae9be88dfc2be1654639c897b3d5578d4eabdcf4e26baf72f3146798786b99b",
+      "status": "verified",
+      "archive": "2da8d8057f883636-apk-tools-v3.0.11.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/apk-tools-v3.0.11.tar.gz",
+      "bytes": 406958
+    },
+    {
+      "recipe": "apk-tools-2352a603e541c6c9f08c6099c8c101178779fb7d.tar.gz",
+      "filename": "repo-hash-sha1.patch",
+      "sha512": "6f6442d73d994964d78f06433a611902cbb066a457f3532544278b1422aa0aa276ccec1f2438ea7e93a8a048d3fdbf72ccd9a79d210f44870fda467bc43cb9fd",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash-5.3-1.tar.gz",
+      "sha512": "426702c8b0fb9e0c9956259973ce5b657890fd47f4f807a64febf20077bb48d0b91474ed6e843d2ef277186b46c5fffa79b808da9b48d4ec027d5e2de1b28ed8",
+      "status": "verified",
+      "archive": "426702c8b0fb9e0c-bash-5.3-1.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bash-5.3-1.tar.gz",
+      "bytes": 11355854
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bashrc",
+      "sha512": "a9ff38b7a11c7a4935726dddcdde320a0d9616f50bae390f149e23d47bdf07a4c6e09ade2eea2dd9fa8dc449f3d1992a327e19cd57af1b8aad77b39d681c7dff",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash-noinfo.patch",
+      "sha512": "9d8845491d0fe335bdd8e9a2bd98bda54bfed2ae3c35b2196c6d5a38bdf96c4d97572ba7d6b19ab605ef4e8f001f64cf3312f87dedebb9e37a95ad2c44e33cdb",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "profile-bashrc.sh",
+      "sha512": "9b44e2fc4a37fb97bdd75f1563a7b472c3f1260f2da5542f8f063b7647cf751006e70c683c573d0eea4c4bd64863b90997472f5fbc3f9c1ee775cd662b6eab31",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash53-001",
+      "sha512": "66d0987f1a8951974c3a707a1980ef391a1f2a2938f0fa46adb77fcdcef6a3ca49e67182b9640ece3e59bb289e5b4a17eb870aa2a525a03e829a7be158d020a6",
+      "status": "verified",
+      "archive": "66d0987f1a895197-bash53-001",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bash53-001",
+      "bytes": 1531
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash53-002",
+      "sha512": "05caea1c1f5a3d27f2aa351c24f324f9d544ded89db4183ae2872e0283dde62dd6166ca4e780304398935b4aa3fb4db77ecf57acd0f0e295d279ffe40b772158",
+      "status": "verified",
+      "archive": "05caea1c1f5a3d27-bash53-002",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bash53-002",
+      "bytes": 2635
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash53-003",
+      "sha512": "3d4004653cb3f2cba984e67b8e7ae54c19351e176b62bb415f88fdd482ae04be063dacf6303c8343ab6c8bf4f2388026c1742ac603a5cd5c330db22a4b76f4cb",
+      "status": "verified",
+      "archive": "3d4004653cb3f2cb-bash53-003",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bash53-003",
+      "bytes": 2683
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash53-004",
+      "sha512": "d3c7c83ae0742f2a4e1bc96e8fdb3f05c8c0a7e631d3473922ac245f83194925ae443e761269fa6a519298b1123ee4008bcbcdaf9180dff0a0df7fbe5e029bbb",
+      "status": "verified",
+      "archive": "d3c7c83ae0742f2a-bash53-004",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bash53-004",
+      "bytes": 1266
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash53-005",
+      "sha512": "e81b43b084c1e9d59acd174d0792a93053780bdef61e7f4072d90b425d99a3fb7d35ef4c0ab79c4fb24bb6b38a8d9e99aad2fceac6efddf723a2cd123b32f0ea",
+      "status": "verified",
+      "archive": "e81b43b084c1e9d5-bash53-005",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bash53-005",
+      "bytes": 1072
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash53-006",
+      "sha512": "f7e303405571635e20c26507c46f9ae0a61ea1328fa0492f2eba2095d398f799e62c1dbf0c07b440c290244f2c54186691ef4aaa2d65f2de101f9888386e2391",
+      "status": "verified",
+      "archive": "f7e303405571635e-bash53-006",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bash53-006",
+      "bytes": 1346
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash53-007",
+      "sha512": "5f9419b34c759b92a29f25d97e5da3f02603b3138afc11523c7bd304139db0cd02ff82a093cf78a338a7f9d88cb50a880fa6a105be83f8ca85ea8ff7d5c5d80b",
+      "status": "verified",
+      "archive": "5f9419b34c759b92-bash53-007",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bash53-007",
+      "bytes": 1437
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash53-008",
+      "sha512": "094b7dc2abe6fc41c62494c6b69640fbd8c6bd93e7cde0618504bb8589fc51fec2fb1686b2729c37e430d336d93ec174233d78f23c82026aca49a240a00477c1",
+      "status": "verified",
+      "archive": "094b7dc2abe6fc41-bash53-008",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bash53-008",
+      "bytes": 5717
+    },
+    {
+      "recipe": "bash-052899da729dfcd14a202ddd63e5d5cc5e2fb533.tar.gz",
+      "filename": "bash53-009",
+      "sha512": "07f37cee118e510ae58ea408f9d97b942017e1378532d4e3cd5a4d7405994ddadaba5d3ddb4bbda6b375760967faa51add7f46914ba919a27c14e7036f64f3be",
+      "status": "verified",
+      "archive": "07f37cee118e510a-bash53-009",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bash53-009",
+      "bytes": 2468
+    },
+    {
+      "recipe": "brotli-0555dfaca900c89acfda49a7dd7decc547dcd6a6.tar.gz",
+      "filename": "brotli-1.2.1.tar.gz",
+      "sha512": "460591287d428c8b5a8a2766b5b424d14501fcda12c7118b8f3cc4bfae44b90ac75ca156557f07b6e22542612724d904533e5f70019be07dbbb604c46f03ab69",
+      "status": "verified",
+      "archive": "460591287d428c8b-brotli-1.2.1.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/brotli-1.2.1.tar.gz",
+      "bytes": 646598
+    },
+    {
+      "recipe": "brotli-0555dfaca900c89acfda49a7dd7decc547dcd6a6.tar.gz",
+      "filename": "optimize-mips.patch",
+      "sha512": "73b1fc67d7680d9841d90be020d224b158bab047e0641d129ce3f9cafe0d39a375b803ace3b3e0e0dc94b982dc566367b2c1407c120edaa32ab8f3bdf83740d7",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "brotli-0555dfaca900c89acfda49a7dd7decc547dcd6a6.tar.gz",
+      "filename": "fix-lp64.patch",
+      "sha512": "6fa19d521a50ba473be2b2cd6b13c3f9b9b988420b51a515823bd61db1b5142b51d2043c394feb815ba3ddab6e6cdc7b9c49acfe6efab59a58714cf29532fe6d",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "busybox-1.38.0.tar.bz2",
+      "sha512": "ba3866f0a9ceabafe8c4d43afaf031bc5554742903b3d08e59a8592351dc09c6e091bb0cd2852b3ed1e79e841de871bac4dc48d9bb1cef9309c3f8495aba0d00",
+      "status": "verified",
+      "archive": "ba3866f0a9ceabaf-busybox-1.38.0.tar.bz2",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/busybox-1.38.0.tar.bz2",
+      "bytes": 2695723
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0001-ash-exec-busybox.static.patch",
+      "sha512": "3e56f8854b64a32621757492b3c8170ba33b07084f4bbfed2c0921fd474d87925899a5781366a97a289e71ef393458f5c033055d5ff503ac236f958662463de5",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0002-awk-fix-handling-of-literal-backslashes-in-replaceme.patch",
+      "sha512": "f33ebf9cc7c002bcac9679a1525baad77eff5ba8e7a6ea9e25818de10285ca3fffd268a4f9ae797a016260acd0bf1f79b1d0d38c42ff2c133411ae3ccb9b257e",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0003-blkdiscard-ship-link-to-sbin-instead-of-usr-bin.patch",
+      "sha512": "d837429bd3058fe2d3b09be845787154ccef8f8ffb1347ff338e8a73d5b17dcc5e4d5550fa23a6deb31ae798613a3064f955b84bceec58b1bb9c9f2434f28df6",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0004-hexdump-fix-regression-with-n4-e-u.patch",
+      "sha512": "b0d99e46b350287bb2ca2c8ac0b0cb5e1d7b8070ab67932da3fde32c1219808e599dfe2acf7eee235f1f8fe5d371d66769fb182fdd37b165d889f8c6aa60d796",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0005-init-add-support-for-separate-reboot-action.patch",
+      "sha512": "b23f11208704a9f3535cbee1df7a18d59f1c15fc941a2e4dbbb477bf8123bd02dbb4ca21c3688c3d0eb2cfc6bc9fd509b5035f8c6aa90a8af164ffa7139e99cf",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0006-mount-fix-parsing-proc-mounts-with-long-lines.patch",
+      "sha512": "c4e96396e8874899bd301305169902d6f28b9f40623526e048c2c55374a565c500f420e41967263b6501ee479e2b21492e1c89f1c2bab53db85d8412604e0cbd",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0007-tar-fix-TOCTOU-symlink-race-condition.patch",
+      "sha512": "35fc444eeed26c3a70c1abbe3b8a7ba0c7f737a5460245314c0be268f0dfcf21bc81fd083ce3bf854f04ee83836279bb53f516214243448224298f18a67a6241",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0008-tunctl-fix-segfault-on-ioctl-failure.patch",
+      "sha512": "b23decc42b67941fb4166f29f28eff6e7a9837e42d3486f575216a55c4782b4209286e3dfadae7ea7a69ec690dcb9ce5dda59691a0e7d4fd71fcf514b6f44f1a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0009-wget-add-header-Accept.patch",
+      "sha512": "4a6a0b065e65210dae1214bf9311efcf4aa0174a7fb28cb0a746aadefd06d52a5e1defb0e2cecc22ea4a5989a5f9cf42baa9cab9f56a000bea67effa771429ed",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0010-adduser-default-to-sbin-nologin-as-shell-for-system-.patch",
+      "sha512": "785d231f28cc476116d633b52dfd49f66ccd0c50fff28e4baaf0fad202504341563f201f33b58c0d55d8394e0ae7c02cb76e92b797815e88b72d18b0b9773611",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0011-ash-add-built-in-BB_ASH_VERSION-variable.patch",
+      "sha512": "1f3a18b5fa772b011990a280c023be3b8de67c712424488daaa2ef45f64d2dc61d17b2de8de33263dd118bf018aae4823750375927aa2aa24a758bd8a2a33178",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0012-Avoid-redefined-warnings-when-buiding-with-utmps.patch",
+      "sha512": "e285112252dd6b7e20fa324490c989b186fff38731375aff8bcf4b45daca3f4c60bc66c2600b7381df1c3c45036290698bb0ed708eca07e1d792fb676f307f95",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0013-libbb-sockaddr2str-ensure-only-printable-characters-.patch",
+      "sha512": "a3a6b77e5ee76183cae230d3e9b6abc0e23d11b7967f0b4b8146c09e76ae8ef1986abf6dd07bd1050f67b67e08534623589ae25a942255c6b9eeb390ff8829f2",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0014-modinfo-add-k-option-for-kernel-version.patch",
+      "sha512": "d39f55e0b629fa0ef5668d4ba8f1758fd9fb3fec4137102f0e72f4dc69daf30c352ab5751689f478277a4c8704b98b6ed9a9615df187124e945171a6071b8d31",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0015-nologin-Install-applet-to-sbin-instead-of-usr-sbin.patch",
+      "sha512": "b50ae37eba3fe06368fae49a053796156a4e8f1ecc775bf3328d8105fca1ba2ae10246146ce92b44df845b4250660aca3e613177dda8330b7b6621a2a8017362",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0016-pgrep-add-support-for-matching-against-UID-and-RUID.patch",
+      "sha512": "b434b370937768c08c723fe025269f17eecc84780d931718ec43c1064c9068fb99b453062a4532e573f4869db98dcc0a9902580148d3901e3ef629a779cae68f",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0017-properly-fix-wget-https-support.patch",
+      "sha512": "697ece602ed3252a50c7185ed2432059fd1cd777cd280e8b3026ea2f25c303e6833cce1e7db0f075227aeddbc99223b1fa9aab61fb35e0ece44290a397b16553",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0018-fsck-resolve-LABEL-.-UUID-.-spec-to-device.patch",
+      "sha512": "4209527e55975eeadde8328ccb5b0d131e4ae058db375aaaa7614308edc0995561ef3115550ea8b39a7b334de557d5efc811aa0decd80893fe22c71290b1fea0",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0019-nslookup-sanitize-all-printed-strings-with-printable.patch",
+      "sha512": "c22f3c8fafdae6bb84e896122cb5ad2c066fe47bcbaf739588467f274b68ba7a4969d1dab76f24fac6e2be2448758847a8fcf8d84ef07f318a2f264e560d6a46",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0020-app-location-for-cpio-vi-and-lspci.patch",
+      "sha512": "a3813834ab36d080ca4de1bb1f8a59f53951f0cfdcf68684d8eb1b73f6de353170d804207e96d1fc1a8694447ac6a27672baf22132ee0f65485f14b238346040",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0021-udhcpc-set-default-discover-retries-to-5.patch",
+      "sha512": "07ca83a30987dfd2d9975453ffd7db1fbf7df676fbc77bd2d827f206c2d1502b41e0e4a9bc603213a7f4a9942bfddf09015ac9889499c24db2ea63e86df7fb2f",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0022-ping-make-ping-work-without-root-privileges.patch",
+      "sha512": "97c8a257d4788399f709a18e7c824f3fd95b8f389b42a91bc757b098264865f91b83639d79444f4d7679cdd5ac58e9f70f7b1bedb8d5934d092ee7fd114664de",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0023-fbsplash-support-console-switching.patch",
+      "sha512": "6d8e3c061e6f276cb1054a673c1634ecbeecd5c40a692b39452a8351fdf21e04a07f42c365b8aec44a16cd7d47993c20c6410631f16f014b3cc0dc50d02eed80",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0024-fbsplash-support-image-and-bar-alignment-and-positio.patch",
+      "sha512": "cee1fd91286b610a2340dc6cb780b4d4868b8c65e28c7447b0881bebd50453b06595c73020b09a9658dc1c1dec13f3b2234f1f3d2e393326b8dbc369eb838955",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0025-depmod-support-generating-kmod-binary-index-files.patch",
+      "sha512": "618de33cbc2931e302c9edc6e2b2ea619869e3d4928e4a0c1055d58b6143522f77f61e42ab54870191c9b27abe971d5c69dd8636995237196ab0efbe8f599792",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0026-Add-flag-for-not-following-symlinks-when-recursing.patch",
+      "sha512": "14461300e96d4dae6e84d35b95bf8a579c6226de55d724103b9a4b2d844bb187b65920af8c81297a4af442eb6c718ec3e97b8640df1aded9ccb6e5bfa88a0fb8",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0027-udhcpc-Don-t-background-if-n-is-given.patch",
+      "sha512": "66493b2b13864879fe74fa717085e50d36d691ac1ef84a6c2f2d77604ec40e420a850ce3bb145b16dcfd7a7a7c81f2ed3eb9534986edf52abe1b6af152ecf940",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0028-tests-fix-tarball-creation.patch",
+      "sha512": "00f9ac92ea49ca23b817100234d299bc307e28425292063bf2501fd53f7d67b3c0b441a6f4320a4bda8620cb7c978d67f5f65fc8b9d4fb9cbcdbba640e9f4ac4",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0029-tests-musl-doesn-t-seem-to-recognize-UTC0-as-a-timez.patch",
+      "sha512": "2265f53109de032cd3e14f15394169a0545e1f22a0e2e6213a4dd1a91f122feb74e0aa887bdaf3347ede5d5c427c85f3f11a6f9efc2a8403d97f291d041b1762",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0030-Hackfix-to-disable-HW-acceleration-for-MD5-SHA1-on-x.patch",
+      "sha512": "33f560f8d7bff95b9d1c4db6fb61d786269bc884e6ced2ee740c1ce783d66666a6f61cc7dcba9b7373b17e882a8921c8a0a0eff528d2eb3a5d1170626c05846e",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0031-umount-Implement-O-option-to-unmount-by-mount-option.patch",
+      "sha512": "cc97840ca1b3f04c253ae9dde543f703841cf982570565f3c2d0ea47346531d99993f6508d0bf1c3f54a60b3730226af77a2142fb47b5ea01c180a13b19afa68",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0032-find-fix-xdev-depth-and-delete.patch",
+      "sha512": "6d5ad2dad11382cba30e53bfe1be64407e3d7056a49b0ca9ed73117b9de21112753f88600ea93977fbf8b32a22983590e614b566f43a2cacc27fd41e3fb77fa7",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0033-awk.c-fix-CVE-2023-42366-bug-15874.patch",
+      "sha512": "076171546f488e59c069ea49512d2851d3401cb9af624139b62432d4218e1ed5fc6d9dbbab6c3273a79965ee8bf09afd5deba1444fda6bd34875596aeedd5150",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0034-awk-Mark-test-for-handling-of-start-of-word-pattern-.patch",
+      "sha512": "788d17e524d95c9f52cc67a3357d457f196cd3a9bf24a45f16a5e1ac9931c878d300aa65d35bf0751367f7540a17e4ced73e9adc683924783e998c0788f4daa6",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0035-syslogd-fix-wrong-OPT_locallog-flag-detection.patch",
+      "sha512": "bb97a718e4882a6c87a32b63feab352e443c43b958c9f996b1df4e37f71177d5ef9651e096eb4456d395f48d7b3746d4dfd9a8a472d6edc3c6e0c21ac6dd932a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0036-Fix-CVE-2024-58251-sanitize-process-names-when-calli.patch",
+      "sha512": "871f38ad67c6a98237687bc8c8f3b2eacafa1e8d8483c9fda9ebe1c0ca33941881c3b991ef7ddfb5c787ea71cea76ee9f978f78109e4f5d6df95c730d5767c20",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0037-Skip-additional-hexdump-test-on-big-endian-systems.patch",
+      "sha512": "567bf9e57f7c4cc5731d50af7726501f27afe9b56dc3a2793b694e831cc2ebe964dc3b7986dfc1e8bcc6746f6f3adac7f7078a17783a9af80fb27164182eecb9",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0038-ash-clear-bb_got_signal-for-non-interactive-shell.patch",
+      "sha512": "91d3575ea87ff93de50c79268753136780b1796b5c6dabc61bfec292f50621a4013513d66ca92390d3205e39f4cacdea8a713ce64168f0bae19559b6bf5e0cda",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0039-Install-lsblk-to-bin-instead-of-usr-bin.patch",
+      "sha512": "46bcad2d297847cf3c2be3f49b85502bb643fa1aebe4eefd064b2f077da8b990e7a136b8af8a73e8a694fc2e0945849c7fdeb60b76d1b3325a286775a29a355c",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0040-ash-fix-out-of-bounds-read-in-ifsbreakup.patch",
+      "sha512": "c06c83698e54a62ba9bc4ecedfaf9a7bf4794d870d2c9d5e649e4b190b69bfc8e25fdb35deb2ecd376d8d74b9e62ec3ee8ea9817d8faaeb93c02b6cb7c9643bf",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0041-less-Support-the-T-option.patch",
+      "sha512": "7aaefe3b78756a130d9efdc4c6045655e73f047e9b5c31726ca6c34b783df03294e81302a82a715ae3b32ad6bea07d22db47f9e1218b91f14ea7271af4103844",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "0042-modprobe-Check-for-ELF-header-to-determine-if-module.patch",
+      "sha512": "e00589e1de81af7a64c5716a376b14cbb4a693128aedb04995a01ea07dfdfaa941f201747f897bc91c4786e799418f7bf1c1014e2af70f46bab07eb24c4b9e9a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "acpid.logrotate",
+      "sha512": "aa93095e20de88730f526c6f463cef711b290b9582cdbd8c1ba2bd290019150cbeaa7007c2e15f0362d5b9315dd63f60511878f0ea05e893f4fdfb4a54af3fb1",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "busyboxconfig",
+      "sha512": "d84416b9f78c82f389ff0e810187083b11a632b081265fa63eda264296c90b87e77d5b6f2b3344bb37e67e690b5fcbcf28e119cd637b5a58cc9c77e48ffb145a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "busyboxconfig-extras",
+      "sha512": "33dbba1a23ae4f15a1c778f7cdbe2edb1d8ac39d6617ce4d2421237fe87ec2facba7ad45716ffb6ebaf12c99bd6ee216d2ea1be101aa7a973a92dd140baecfa6",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "bbsuid.c",
+      "sha512": "0becc2186d6c32fb0c401cf7bc0e46268b38ce8892db33be1daf40273024c1c02d518283f44086a313a2ccef34230a1d945ec148cc173f26e6aa9d88a7426e54",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "dad.if-up",
+      "sha512": "afc27da5f95bec3e3ccb5b1fcb5bd80a8317d8753e6c70cc0750d0875313e44bf2e487472c8499d7bbe5afba3e583c75548ccdcff4dcadc94bb791f53fb77ba3",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "ssl_client.c",
+      "sha512": "1c7c78afb274d1316725b22585452efd7de9a80ad326f099f25e34d0877c5d81ced579e2dc795314221e316f58071374f61ee22c6ffd34072266525f65d3614c",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "default.script",
+      "sha512": "6a34185447d48537317379181abc703f47f93f6a5399d8dcb33fcb0d9247c8659ef739b011ec9e16052505d9a5e4950d557d7f5a8236f5744be0b206390e9a10",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "udhcpc.conf",
+      "sha512": "5f9ff70f99a970e88460c0de81a6637d8a82252fba6715e259833f16ed8cbfc3440972b1fa454eb77dbbcd1e244774c96b4eef96f71a2b67a9039a0dd5e6fc1e",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "securetty",
+      "sha512": "38d6ce0dfff65ce7ec644f5d7aca70de943f4d5fb8820c772f5d945926b678de280f19831d3f3d0dc0dcda16812841748b57eaa745b784a5e216a59657afbd71",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "acpid-poweroff.sh",
+      "sha512": "95187d7f4f91a1be353d9c5922238da6ff1f688a1a7366678c10163c683ba7fd82b3fecc71e86e04197aa322322e0152a3cf86b4ceca19dd04e9a9c763fede2f",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "acpid.initd",
+      "sha512": "fcb532233fd7ba8cad302d037b88cff00ee8b96b37c90b34fc823479208cf7cdda48818c972ce2c4703b7283fd58e99ba8a724818f884f3b09eaa7e2d6ffad21",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "crond.confd",
+      "sha512": "34c6f3197064bb91619b899b28a201bd4d920b18bded3845440b2cb36dc6f16cabf447c96878349b16e46c30184cbe48bac00a01c5f7cf1be038c0b7136064c5",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "crond.initd",
+      "sha512": "0e8266b1bf1d533de7531f32b27c815db00378df6e9ee98232ba3b9cb4f3e1770db65290d338ac0745aca52dd99c3c128dde3fa81ed110dd02c4a298a2f62b1b",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "klogd.confd",
+      "sha512": "f9bf43b72142bbb4c0665c1268a3d91586ef8a057dfe64c53b6923815d2db1f669b8080a38311ad89cda0b783a8628700fc5414d834a21d8e48515760bb910f7",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "klogd.initd",
+      "sha512": "50b975ac94722e8584249a73b7f36134cb954ad19716b7f3437a6e2cde2a81465ef153b04a0b8e734fc7971320df71cd8c75e669bb4da86233c1991bc516260f",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "ntpd.confd",
+      "sha512": "b0ba67585f39d83320ed6de183d7463a0e163807b9f3dc6f0baa212236056f22aeb2c5399dfdcd54929eb5ae06a15714c2fed133b5888869ed9d9cf589cef843",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "ntpd.initd",
+      "sha512": "49d3b84e7f3fde1fe4f8d38e74fa175c55e6edd1c82e3e41c5ea368abdeea359207c984c644550bc6f96949e09cd4a8da6a473c495287a163a0248a9bb452411",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "rdate.confd",
+      "sha512": "11b2a71c38c87d95cd19307481b5f05d9aa980f1ee8348a90b14d698a78b5d0109974fef782ae6538177bcf8bb9fc9cd6f8e4a368ff6b6266276745f1394c2e0",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "rdate.initd",
+      "sha512": "a95d03564712803fc58c48534f2fbbf23dd8418ffd3a6a06f840e969627892eea518b4fe17f059850665fc056cedf972c26aee52c309805987fb5c59a710bd30",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "syslog.confd",
+      "sha512": "bf8173ee33a5d2b61cbdbc1b070e599a17a21e5433a0d8aa9beef71e4ac831304076af8e7e58dc594cdee61562329793afdc57af91e5496bf5fffb9b734a3d9c",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "syslog.initd",
+      "sha512": "a13a6add6f7fb10a3a2563391b6f8b68161249147e9f50e6d857c5689123f6d974368ce4f13b8d93312fa38d05f604d67c4c976d8a7eef301af50a3a6ad50c23",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "loadkmap.confd",
+      "sha512": "acbba3385fb2c416362eb9176f24146b617a2e394ee0e00b9eff89350f82468a5ab8396f4f52b0aaf03d341ac6150c73182e808fa3f29a2dc71c69271cdfb811",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "loadkmap.initd",
+      "sha512": "d01dcfcf721cd6cd7ec13c53108745f55c9d3427a6d5b394dd047d2327f48fd145c8364deaff24005723b168b5a33b6528abbcd5d1d8d2e61b37de78133ee4d7",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "watchdog.confd",
+      "sha512": "359af0a4a1841dd6557eaf3e71d39f0d7a2687bad6a8fc6ef436eccf72a40f85c6400a3b7880c7f64d8e460b6af8a0ff3dd5ffc3a4b1aa8eb0d8f7eaf99ee3e4",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "watchdog.initd",
+      "sha512": "53d19009e571dcd3920890c88da815709bfadfffc6946e2dec347d80291622475381a61e9b5cccc15f69f15c0778c192c0112a9f70f379205490b1924ad44a20",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "mdev.initd",
+      "sha512": "6ce0b2a8fe69cc7ea657c5b9076aba51c8f0beeaafa4a887d8673bcc9f9cf8ee40f4b07d2d901ec7a1a1e4f29c150c496559559e803595d0bd487dec56b530a2",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "dnsd.initd",
+      "sha512": "8af4a5652c418274c3f9ea2698d5026ebea78cd6cbd78e7779125d039aa5807fe92a44e70062b53fe6b830c3fe479f0e6d6ee4a61f37cf4814e895cf1b6ea215",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "httpd.confd",
+      "sha512": "814f7fd5bae85881f28c928c68d508abea863689c12b9a003ccd4b7e9994f0bea7744ae3bf84b5932e6d8bc8e9ad1325a56a484ce80e2ac451faf79a960228e1",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "httpd.initd",
+      "sha512": "e1f7a53923858ff4ce0c2ef2cee7b2f48362c03cc4afb99f546d002ff92509c8dc61cb38a1a307394fdb8f4263ace6e0dc6d2a2acf11860301965d0c5f1b3b0d",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "inetd.initd",
+      "sha512": "7b286eaba66a4c86366eec38cd94d8547a15bff72923456edf8c683d4e02bf55d85628adbdb7c1c44f3b16b545ea0ca238afa14a73fc1ade0c33ed7e9fcf2b49",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "busybox-670c4c332e98ff2e88db95867c088c82161d1cf5.tar.gz",
+      "filename": "udhcpd.initd",
+      "sha512": "4a8d1e924284fca730a262fedc3cb76b4f4689a6c650b0c5544b65eeab6cfd9e8eb91f448d9ebbba6efbb056695428c1b26e5eaeb7233bae090676d1789954cc",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "bzip2-33283848034c9885d984c8e8697c645c57324938.tar.gz",
+      "filename": "bzip2-1.0.8.tar.gz",
+      "sha512": "083f5e675d73f3233c7930ebe20425a533feedeaaa9d8cc86831312a6581cefbe6ed0d08d2fa89be81082f2a5abdabca8b3c080bf97218a1bd59dc118a30b9f3",
+      "status": "verified",
+      "archive": "083f5e675d73f323-bzip2-1.0.8.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/bzip2-1.0.8.tar.gz",
+      "bytes": 810029
+    },
+    {
+      "recipe": "bzip2-33283848034c9885d984c8e8697c645c57324938.tar.gz",
+      "filename": "bzip2-1.0.4-makefile-CFLAGS.patch",
+      "sha512": "d0430ae96d7a2d4e658a101c84262ba11048e3e3110ae9d7855b36792abc7827c0daba3cdcdec629130a9d3beb128052de458242e494a35962e903e50eddfe45",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "bzip2-33283848034c9885d984c8e8697c645c57324938.tar.gz",
+      "filename": "bzip2-1.0.4-man-links.patch",
+      "sha512": "2d9a306bc0f552a58916ebc702d32350a225103c487e070d2082121a54e07f1813d3228f43293cc80a4bee62053fd597294c99a1751b1685cd678f4e5c6a2fe7",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "bzip2-33283848034c9885d984c8e8697c645c57324938.tar.gz",
+      "filename": "bzip2-1.0.2-progress.patch",
+      "sha512": "b6810c73428f17245e0d7c2decd00c88986cd8ad1cfe4982defe34bdab808d53870ed92cb513b2d00c15301747ceb6ca958fb0e0458d0663b7d8f7c524f7ba4e",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "bzip2-33283848034c9885d984c8e8697c645c57324938.tar.gz",
+      "filename": "bzip2-1.0.3-no-test.patch",
+      "sha512": "aefcafaaadc7f19b20fe023e0bd161127b9f32e0cd364621f6e5c03e95fb976e7e69e354ec46673a554392519532a3bfe56d982a5cde608c10e0b18c3847a030",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "bzip2-33283848034c9885d984c8e8697c645c57324938.tar.gz",
+      "filename": "saneso.patch",
+      "sha512": "dd624110ce06426d2990ad1de96f5b6a2790c599030fb8848e26b64aa847cf956806f7a539fe61c6005d99bfc135920fc704f274862d2557ab1861adb7391d45",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "bzip2-33283848034c9885d984c8e8697c645c57324938.tar.gz",
+      "filename": "bzip2.pc.in",
+      "sha512": "e17c6f8f88a89d38667a68cd1397c863663c7996a9f18481f3f6ed35902044220c01e5fe19f114159fceac068a4dd32c2ddc903f0d0901cdf722c841dd9f2b93",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "c-ares-863067b6a03960f8a8c52f4b8f668f71601ea706.tar.gz",
+      "filename": "c-ares-1.34.9.tar.gz",
+      "sha512": "f4be5818d14cec48e96cc66d3f7dea3de60e3ae3d990972cf2e055140ad995a3bbf38f2a6ffd5c671f04b5f105f28ef022af721477a2d126be0803355c7c297a",
+      "status": "verified",
+      "archive": "f4be5818d14cec48-c-ares-1.34.9.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/c-ares-1.34.9.tar.gz",
+      "bytes": 1083895
+    },
+    {
+      "recipe": "ca-certificates-1c5642bff0a86736a8ae3a78f13977867add64ff.tar.gz",
+      "filename": "ca-certificates-20261020.tar.bz2",
+      "sha512": "d28eb01751b1a914ffb5d8cb99e662f0a35a95148c21dcf98de1ab3108b54db9714a99472d07715023867f4f76a21f2a79a2bc1c7e9876ce5167fdd865ad2dd7",
+      "status": "verified",
+      "archive": "d28eb01751b1a914-ca-certificates-20261020.tar.bz2",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/ca-certificates-20261020.tar.bz2",
+      "bytes": 230531
+    },
+    {
+      "recipe": "curl-b92ab102bb2a752ea3f69911889ebd462b801121.tar.gz",
+      "filename": "curl-8.23.0.tar.xz",
+      "sha512": "69cf0feafdc79fbad007cf2fc977b777ce6ccb05d01afd17b5a42f8bedbfcc342fc3a48193faa7f3eafe6800cd7d07948916e8733db1b9de60287ed06219b840",
+      "status": "verified",
+      "archive": "69cf0feafdc79fba-curl-8.23.0.tar.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/curl-8.23.0.tar.xz",
+      "bytes": 2990916
+    },
+    {
+      "recipe": "dropbear-5391e6ad7784726136122287cbc0f7681e445e99.tar.gz",
+      "filename": "dropbear-2026.94.tar.bz2",
+      "sha512": "f69017908533353740167450f678659990d28534a1524efca578ab378ab3ff03e43fe0f9a6f74d9acd4c7f16187c074373009f1cd231efe9865e337e03ce0d51",
+      "status": "verified",
+      "archive": "f690179085333537-dropbear-2026.94.tar.bz2",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/dropbear-2026.94.tar.bz2",
+      "bytes": 2386978
+    },
+    {
+      "recipe": "dropbear-5391e6ad7784726136122287cbc0f7681e445e99.tar.gz",
+      "filename": "dropbear.initd",
+      "sha512": "55af2b9ece9845f30e07f707474c81d78921b17abfe614669fcefa600868d4ecef007a1e2276b74db8675ba5562c78397da6ae8de8717a2ca9c425384dc519d5",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "dropbear-5391e6ad7784726136122287cbc0f7681e445e99.tar.gz",
+      "filename": "dropbear.confd",
+      "sha512": "83f2c1eaf7687917a4b2bae7d599d4378c4bd64f9126ba42fc5d235f2b3c9a474d1b3168d70ed64bb4101cc251d30bc9ae20604da9b5d819fcd635ee4d0ebb0f",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "dropbear-5391e6ad7784726136122287cbc0f7681e445e99.tar.gz",
+      "filename": "dropbear.nft",
+      "sha512": "fb0b444be13d5ca62a2f6de3e7ba3980b14b2fa1c50e4dd5b7f2bf49fd75b2fcda8e2304210ba8078aff82e4dc227035973cbff6985e5c4ebe57fa5aa55a434d",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "dropbear-5391e6ad7784726136122287cbc0f7681e445e99.tar.gz",
+      "filename": "dropbear-options_sftp-server_path.patch",
+      "sha512": "0f2507826f0f28d054d58c11d51359e493047a192e4511fb6476da637c7cd297f9db909c1450f95a5217d3da1b2ba12db198f60a380e5d8eecadd25816341cf8",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "dropbear-5391e6ad7784726136122287cbc0f7681e445e99.tar.gz",
+      "filename": "dropbear-options_ssh_config.patch",
+      "sha512": "75d17e9a340c4ecb903b3ff29ffc2795ba2ce69f57def3c56d2e3427dd176902f7e31a53799007fcc551c8c477fcd02781e9347912ca39308c9b6769ed71e468",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "dropbear-5391e6ad7784726136122287cbc0f7681e445e99.tar.gz",
+      "filename": "dropbear-fix-utmp.patch",
+      "sha512": "8c07e302735d90218864d1085c65838b3d0cdcbe7f34e3b6eb6bf98f92259e4a2b62ba63e6951dabe52cb1a6f85158f39f8b2a9eebebb0aa794f979cc8101d51",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "dropbear-5391e6ad7784726136122287cbc0f7681e445e99.tar.gz",
+      "filename": "new-config.h-location.patch",
+      "sha512": "18ddf7671b36448a668f3418fa407c8bbf01b100838e97de562b50de48d99a77c28fd3756d544cf8f4d820f68c675ba9c6dd63ef89b96c713e0cb8c5e694c22c",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "e2fsprogs-8683a6972cb245fbbdb535dad6435a9930bb9374.tar.gz",
+      "filename": "e2fsprogs-1.47.4.tar.gz",
+      "sha512": "923c1ba52cf48557e190ee936be47ff3e43e4798950499e3c663f0f077470caefbb69ee845ebe1f969b3e7c1bb0c22e507188f1daca24649c54c5843c835b2f9",
+      "status": "verified",
+      "archive": "923c1ba52cf48557-e2fsprogs-1.47.4.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/e2fsprogs-1.47.4.tar.gz",
+      "bytes": 10152465
+    },
+    {
+      "recipe": "expat-17a850105cb64f89503b8f0735b3330a65830387.tar.gz",
+      "filename": "expat-2.11.0.tar.xz",
+      "sha512": "9a820eba2d2fc966d891e60e38c832a1477e16aa2f35c2f0e9cec36b10a70cccbf6b94dd2750b74925b74210543c57acb22b344ce522b7d03bfdadeeacbcca03",
+      "status": "verified",
+      "archive": "9a820eba2d2fc966-expat-2.11.0.tar.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/expat-2.11.0.tar.xz",
+      "bytes": 559812
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "gcc-15.2.0.tar.xz",
+      "sha512": "89047a2e07bd9da265b507b516ed3635adb17491c7f4f67cf090f0bd5b3fc7f2ee6e4cc4008beef7ca884b6b71dffe2bb652b21f01a702e17b468cca2d10b2de",
+      "status": "verified",
+      "archive": "89047a2e07bd9da2-gcc-15.2.0.tar.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/gcc-15.2.0.tar.xz",
+      "bytes": 101056276
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0001-posix_memalign.patch",
+      "sha512": "fd5cebc5deb1d588583424acbc1b5a6d8d6f5b1bfa9f4bdbc082cfd406723f423d87011ee30e04ed18128a7ed8021cbfc9262becff5419125dc1afb6f407defa",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0002-gcc-poison-system-directories.patch",
+      "sha512": "6634004cb9feea9ee0d063d6b6984d7db3b10c692b6139bb99169a4f2d74f0e10b5ca0ab31ce346ffef34b8eb9c3f536aa4d94bce1b27f8e0b8a9fc5cc4b7057",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0003-specs-turn-on-Wl-z-now-by-default.patch",
+      "sha512": "37e089791dbcbad73af866b662cda611dc0970d93e28251c7a9aa898db3b96446654e8b778d7866eb8550ba7f4a57cf22e8514d562bfed0c66613e65550d9c85",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0004-Turn-on-D_FORTIFY_SOURCE-2-by-default-for-C-C-ObjC-O.patch",
+      "sha512": "d4d5bfeb20a9fac968f37497d86d7eff4a9ac863e015dadbffae24c08236f5efde69b615d95191e2546672ce2d4b30d3627528c64a83fc64b715e8fa6fd4c372",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0005-On-linux-targets-pass-as-needed-by-default-to-the-li.patch",
+      "sha512": "4806687c806154dd3d5423ea9ef1203db344dfb8fd21f3eb3543d9f05f4dc01aacc4f012f45db8e890eeddc7b1c75ec06a6b29e29a1ef7b9ec6f853d1854cfd0",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0006-Enable-Wformat-and-Wformat-security-by-default.patch",
+      "sha512": "6b225df0dd76339b06d5efbe07edd6648391a7b9415a219041189c35c084ceffe8fb96b2660d60d62099e7afdfeb8e053622a2b6660d2e8a13adb924f4bc8c8a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0007-Enable-Wtrampolines-by-default.patch",
+      "sha512": "e419b7f20a74384bfb1ac792e3625f9bfe69f8031c2c0beb23f4015df9d48a6c6f107d89bea3c20fa56309b022637863c13e90c1565d027eb47c08154389b7a0",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0008-gcc-disable-SSP-on-ffreestanding-nostdlib-and-nodefa.patch",
+      "sha512": "e6307eec09196900bcd2c0154a62d6694576b4da48a1cf901750b97b4603cd694c4daee2476c33bce09f10bee92a72749face835eb18fbf2c2a50aa1dd251572",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0009-gcc-params-set-default-ssp-buffer-size-to-4.patch",
+      "sha512": "969797f99602c119e1632f0c5be02a566be5fb4c7e59affefb5eb6084a06b97120d99d5ee63fef0dab6c0278c7cecf1d8caa53521cc5b6622de2aaa7deabf86e",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0010-Ensure-that-msgfmt-doesn-t-encounter-problems-during.patch",
+      "sha512": "c15f062790367c9e786a4933deec33931438680176ec752b172c2a0504463a23d588ead4350d32e474603750ceb130ba0ccadfcde601bcf8e2eabca5af8322d0",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0011-Don-t-declare-asprintf-if-defined-as-a-macro.patch",
+      "sha512": "03a1012f1022cd68cf08440428e7d6cbf65ea2184e4a088a55976f34af627d80f42f15f713841ec9cbfc4afa39117d4fc384c3f27a4f9ad0ff3947bd45b71c4a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0012-libiberty-copy-PIC-objects-during-build-process.patch",
+      "sha512": "8f098de9fcf4bbece0923dc4a2acfc67cf751c1d5c007535c5d88b8637a4482c1a42d5721a2760127498e327f6983bbc865a592a8e0db9ef7efc0e36b6d4102f",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0013-libgcc_s.patch",
+      "sha512": "bbe2b561b5288ca724af37353e17b413df8bf247bce724391e75373aee5cdcdb85e6489d51622c11f4041ed8f317278cf687aee14dfc8756398f03f1a796feb9",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0014-nopie.patch",
+      "sha512": "ae34ca2bc5a53ed1c832651e3f6425ca29b5873f1e112b45613277fb9611693be41986d5879593f09149777e3e57d04ba17b142c43eaa990375d31e4e0b4adde",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0015-ada-fix-shared-linking.patch",
+      "sha512": "2c91a1eadf7236efff42eb53037862a342807596e37c6cc3c270d25c2d89078bf8db68bb2e93e57a8ad39b3af825e33db72e2f48a6311951fff53776933bc48c",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0016-build-fix-CXXFLAGS_FOR_BUILD-passing.patch",
+      "sha512": "1366d696a952ed35e5e56ab5bd1eba67e58a8ce752c0ef7e7fe4ad3eef44f25ce6016342d11add9548f9e719dc9ee0772064dda68784257a1a3234ae5957f3fb",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0017-add-fortify-headers-paths.patch",
+      "sha512": "af739373285e89a4ab0000042b537ff7197b0b366019b56991008c43f3d2b76709d472841cda40e9fb61e6f0dacc0fe8c6b888abb31f393ec1a87acc1c0585b3",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0018-Alpine-musl-package-provides-libssp_nonshared.a.-We-.patch",
+      "sha512": "c18f3eef4d7d6fcbfa64570edb71157a62dad1f3d7276f10fe3424e49caa33f57a0a5952f03189199472802a2dd966e4832789685a94911fe9a86bb1fd6c1d50",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0019-DP-Use-push-state-pop-state-for-gold-as-well-when-li.patch",
+      "sha512": "341d39a40ffd896db152863c717798c6885bdde44c9ac645c5d099c2364cbd8f6f526f97cc98302c420682cb5d6d88bbe28d838c7141456f2ba5581f3edfd64f",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0020-aarch64-disable-multilib-support.patch",
+      "sha512": "e603652f341909820789a2cec173b8e547ee607b040863f1745b998b8a69d51cb412a4ac55d2c9e3c5192cc298f6288f9dd48fa06fe53ba8f6b1cabbe61c997a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0021-s390x-disable-multilib-support.patch",
+      "sha512": "26819f3c3a5844c96cee89fc9766a4f8153e7bb22f6296c6c9fd6a13d45648e3f6c7059397ad7e5be66f55addc21054614b38f480b52a7c9a967cf389735644a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0022-ppc64-le-disable-multilib-support.patch",
+      "sha512": "8e6e6ed84c8cb39ecc35ad0986a91168fedbae2426c8ec1c83dec85a293777e0ec29eac13130193b1bdc2d98b6ffa180abf574dad70740d4720b4bfdab992ab8",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0023-x86_64-disable-multilib-support.patch",
+      "sha512": "264eaa54a76ec5a12294d91ad2f995eddac9210a569ba85aef27176cb015354aa427840bb22f1e3ba2f7761f6f85cc98ddb3b00584b295c6a10a9770c59a2607",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0024-riscv-disable-multilib-support.patch",
+      "sha512": "47a1a407298b6c259d7faff774f26e4843c9d3764362d74230e7d3f77c46ea8bb51211e09a66bb51c04a9f276ea5b07570fb52312fdb1d354c72a0343bc40c57",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0025-always-build-libgcc_eh.a.patch",
+      "sha512": "b86fcf40e75861bdffb00069d3a0c9cec3fe8042d49d6ce2beae48ffeadccc576b8ab36e5a85421db5cffeb080a75f3a66dbcbb825d7f4462d40ec621964efe3",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0026-ada-libgnarl-remove-use-of-glibc-specific-pthread_rw.patch",
+      "sha512": "1425543ce064bfd8e33d7e6e07f45cc16d94f156adcfe190c842722652d5ea0c9ba60f6a3e1b444bb0e5bc906ec4f9ca54720b306f274b441600b79bff47dc57",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0027-ada-libgnarl-use-posix_openpt-instead-of-glibc-speci.patch",
+      "sha512": "b8851d0e7fc66201e323007f7c1d702ea8a0d0405aa5945621128ebfb93afd967ec8b3ab6fd4ea779ec10dca2a32e1797f7a2622124ccf8ace2a7596f66ff0bf",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0028-ada-libgnarl-adaint-fix-sched.h-inclusion-for-musl.patch",
+      "sha512": "12b09a171d61406a2bfa10bb25398cee8c92676b12506afe7aace7028e94cbf8d7df25f62ff7af07e8ed471c6edd3ab7811fa51dfaf3a221a6b367858b1f032c",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0029-configure-Add-enable-autolink-libatomic-use-in-LINK_.patch",
+      "sha512": "15bed06ee74a36e9f21f4b29d7bce9c4188769abb6391560e13ea6b165da51f5ae908e141de7510d3d7eec6b998d0fc53de1042fdb7bd056efa703d230a683b4",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0030-configure-fix-detection-of-atomic-builtins-in-libato.patch",
+      "sha512": "4c5501256669fd33527a5394eaa4b84451ee341a943dd24a179b661d3c53ef70e87ed5d5f3e76c6c3f9cb79cb5d120ea40101278a7b9d04a55d9405e4cbf9796",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0031-libstdc-do-not-throw-exceptions-for-non-C-locales-on.patch",
+      "sha512": "eecc77e2a9cf956fd752693ad7f8ff8253a7bb557e00564bb488bbc1deac895e63104cc1182a0bdd700e440763f4a72e29876f560e13e4f5e6de2a1d9438c2f6",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0032-gdc-unconditionally-link-libgphobos-against-libucont.patch",
+      "sha512": "2b09f90d9cb417170060c8ce198bd4aa2e4ef163286c8f24f6e6c5a673ae80f5a883b078b1a5dd5fa71bc1502e08c886687072694da039eb82baa1ea1948ac2c",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0033-druntime-link-against-libucontext-on-all-platforms.patch",
+      "sha512": "99c74242b6d79e6a814f1199b9fb0b56c6a43eb93e5d1a79b674cea750bb025363cdd1505d05cd2195a43c918831fa586c427556ee5bc826aa79cd82e7ee1c24",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0034-libgnat-time_t-is-always-64-bit-on-musl-libc.patch",
+      "sha512": "4f8f7876bf8647cda47cbd2b145ff31efe2a7ac21c012c4134174f93482aad1fbab2592c66aacc3b05fccd1a694ff97511b794139db4aac719e243c114373240",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0035-libphobos-do-not-use-LFS64-symbols.patch",
+      "sha512": "0069da1d8cb9adb9bab081a34fec680a9ebb1236e606a2497e4565e99bef434518a0f06474a9a1fdfa70811ed3da5d35ca95d267268328f2764bf41c50e924de",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0036-libgo-fix-lfs64-use.patch",
+      "sha512": "1cbe85b63ef13bdf2804bfd3173998a6e86752d8ffc09d4cc75a9ba80b98aec5a04efa732bce97a2f50a90c84b92c442ca8f6639841fe7d6618f928ea65916a6",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0037-loongarch-disable-multilib-support.patch",
+      "sha512": "98fcd5b893a1646edab961a5d00246151c47b449f8eca99c51f4026ffdb53f60b5b9f6426437c0a6411342da10db8983e20337a29cd46ed22b70e0478573ea30",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0038-static-PIE-ensure-static-reaches-the-linker.patch",
+      "sha512": "1ad48e39dab351b7bb3e17d9b4b8b78e7de7c736e212638c9d6874b1dde0360dcfc85586c39f515fbd2a6d9910fedc4f0c6ad7ff652b10a5c288c47173671ec7",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0039-except-Don-t-use-the-cached-value-of-the-gcc_except_.patch",
+      "sha512": "9f4c3fa0d17cfcd72626bdbaf51992ff3018f878d673ab19b9056047ee2630b581e5a5a4d4857444f08ba9bcdb0fc94f90dcda6180816e39690d1652843f0d8a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0040-ada-libgnat-use-stub-symbolic-module-name-functions.patch",
+      "sha512": "d166475e340c91bbb24cf257240aab37129b04f2609e5ce323b530ab83853a4c34c525e0072c15732717f1681db07e6b3b0a4d268720c31f460435ccf4c99b7f",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0041-ada-libgnat-recognize-linux-musleabi-and-linux-muslg.patch",
+      "sha512": "c717764ef52c0226a23cbf434654cdefa6cbf38ec625648575d9143c5513b16d8914c25015db743033b8a46ac5b2c33ab75e1b67076128d67bb1319e5a83dd85",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0042-libsanitizer-struct_sock_fprog_sz.patch",
+      "sha512": "5dd452a80c496a587a8826b04a4917045e4028631606e85cabd8e87e0460642d188a2156c4e0cf37a5d88e66ebd08a08393d48a6065045178c69eaba2edd063e",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0043-libsanitizer-Fix-up-build-against-latest-kernel-head.patch",
+      "sha512": "aff3b00b6244b361a5936ca37823cfde3aa6824ab1845a9c5c8b69bbd93d4bffc9b581802d1f365dcf834d042688068551fa27a181bcf85fe3aeea92afd306af",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0001-tree-object-size.cc-Fix-assert-constant-offset-in-ch.patch",
+      "sha512": "c3b64b05332bd4dd7fad3fff3cacd4f9de0512943f1548c6f1205fab1a74c83622024f30471805f57d625198cc32f647b32172914528fd5605d0bf61cb0c3ff1",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "gcc-21530a8b7b00b34c648a6b3744d461f32203a885.tar.gz",
+      "filename": "0001-LoongArch-Only-allow-valid-binary-op-when-optimize-c.patch",
+      "sha512": "e91873055550eba051d9297bec5c6acd27abb9ee6ce8911cdd04b5faf37d77b6b2a7607ec588d2863f13f14b48af9398cb4ac42443d8567bfa5037dc6bd50404",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "git-f2a107417b574d025cbde2a6631fbc54017d6a85.tar.gz",
+      "filename": "git-2.56.1.tar.xz",
+      "sha512": "61b657e0b852f4e0a6a84af77d1e296b60bd6308a75014fc49fc83fda17052143d05bb4bfb521b3aceca7aa32a2f3a98cee6b4852c8dcc7ae481645480671a4c",
+      "status": "verified",
+      "archive": "61b657e0b852f4e0-git-2.56.1.tar.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/git-2.56.1.tar.xz",
+      "bytes": 8494608
+    },
+    {
+      "recipe": "git-f2a107417b574d025cbde2a6631fbc54017d6a85.tar.gz",
+      "filename": "git-daemon.initd",
+      "sha512": "89528cdd14c51fd568aa61cf6c5eae08ea0844e59f9af9292da5fc6c268261f4166017d002d494400945e248df6b844e2f9f9cd2d9345d516983f5a110e4c42a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "git-f2a107417b574d025cbde2a6631fbc54017d6a85.tar.gz",
+      "filename": "git-daemon.confd",
+      "sha512": "fbf1f425206a76e2a8f82342537ed939ff7e623d644c086ca2ced5f69b36734695f9f80ebda1728f75a94d6cd2fcb71bf845b64239368caab418e4d368c141ec",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "libeconf-5eca3b0c3affd6256661bd6c5e1ba83e705b4f9a.tar.gz",
+      "filename": "libeconf-0.8.8.tar.gz",
+      "sha512": "08202f5eca45cab970a6a0718f526e7d89716224a76116e316a574dc0f98cad5eb496fe929b40b2bc737f03555f9a4ed7eb7cbeb3333c88e11e6fc050a49b1e0",
+      "status": "verified",
+      "archive": "08202f5eca45cab9-libeconf-0.8.8.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/libeconf-0.8.8.tar.gz",
+      "bytes": 340456
+    },
+    {
+      "recipe": "libeconf-5eca3b0c3affd6256661bd6c5e1ba83e705b4f9a.tar.gz",
+      "filename": "musl-tests.patch",
+      "sha512": "28431c1f80ee7815991584ef6307dabe593b4da58b9406e6f1a9cb30bfba3e925a48c83b0d3824427631bede5b1249b0c87e0d9fb55971d4ecf90805076b25dd",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "libffi-d99c3fd8c7f7a57b42ca1d1dca5638879aac924c.tar.gz",
+      "filename": "libffi-3.8.3.tar.gz",
+      "sha512": "893b89cb647e2b7384fd75261513124b594637e7c9e228e9797cb9dda70f35516b8797e7240ab4d4c27c9dc64243b76bcf2287f34174572a8a9d738f1f4f0cc4",
+      "status": "verified",
+      "archive": "893b89cb647e2b73-libffi-3.8.3.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/libffi-3.8.3.tar.gz",
+      "bytes": 1773474
+    },
+    {
+      "recipe": "libffi-d99c3fd8c7f7a57b42ca1d1dca5638879aac924c.tar.gz",
+      "filename": "fix-tests-fortify.patch",
+      "sha512": "8575b74cca8838a36e7a286d478de5d6c7887fde7a8aacc284ee2754e953122e4558bec1c0c833a448220d1dd1977ebc5991a1c289bbe221197b3f713a05bd2f",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "libffi-d99c3fd8c7f7a57b42ca1d1dca5638879aac924c.tar.gz",
+      "filename": "test-cls-struct-overaligned.patch",
+      "sha512": "5813df66ee7b4f0e0b265821f41cd2fd8b3661054fd93214fc675b46518880cb541046cf0db55714b647b5a3fe534289f0f81be7ee9b5365c0396a4d58146684",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "libidn2-8240e09aa2fdd8f9979b2016be082273965aff0c.tar.gz",
+      "filename": "libidn2-2.3.8.tar.gz",
+      "sha512": "4d8427c0f115268132f7544e80a808c883ab1406338f6c529b1a586b016d57aedb0857f66166eb8d9f37d70efc9dccf907b673b43b17bcf258c8797db1e829ce",
+      "status": "verified",
+      "archive": "4d8427c0f1152681-libidn2-2.3.8.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/libidn2-2.3.8.tar.gz",
+      "bytes": 2234804
+    },
+    {
+      "recipe": "libpsl-6bd45b53fb316dc01bda59f5feaf1e127eb64f22.tar.gz",
+      "filename": "libpsl-0.21.5.tar.gz",
+      "sha512": "c14d575cecc0f1693894dd79565b6b9220084ddfa43b908a1cefe16d147cdd5ec47796eb0c2135e2f829a951abaf39d8a371ab5c1352f57b36e610e25adf91f5",
+      "status": "verified",
+      "archive": "c14d575cecc0f169-libpsl-0.21.5.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/libpsl-0.21.5.tar.gz",
+      "bytes": 7624251
+    },
+    {
+      "recipe": "libunistring-30d9f19340385b2cd16eaf1cc6a9a8b30c4afe1c.tar.gz",
+      "filename": "libunistring-1.4.2.tar.xz",
+      "sha512": "0215f7f40f426227eca5174140654a3fa43ac1520eeb212c2ba08043470f905687b2703afdda12e9635359a6187643900136b6bb11b422bd7567d17ca71b555f",
+      "status": "verified",
+      "archive": "0215f7f40f426227-libunistring-1.4.2.tar.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/libunistring-1.4.2.tar.xz",
+      "bytes": 2786084
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "patch-7.3.7.patch.xz",
+      "sha512": "58b4b038541925c7fec0569162007e2061edcdb8fece582247b4691766da35ca3e7aa91043b33d686dc15347a134a2990e6cd521595e96e242a7acf87370be72",
+      "status": "verified",
+      "archive": "58b4b038541925c7-patch-7.3.7.patch.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/patch-7.3.7.patch.xz",
+      "bytes": 1873476
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "linux-7.3.tar.xz",
+      "sha512": "14b99ea7cc2adc0798a183ac5f3e184587f2496c3b2d1d53b625574389891c69e8be375b5d03875fe859b09ac9314aa15da604087274ba815671135bd6a0e590",
+      "status": "verified",
+      "archive": "14b99ea7cc2adc07-linux-7.3.tar.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/linux-7.3.tar.xz",
+      "bytes": 162399360
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "0002-x86-Compress-vmlinux-with-zstd-19-instead-of-22.patch",
+      "sha512": "13de75abaf01ff80be191f80af647f55af6056068aa8e9557de4a3b45d2c6669d7c9c8d3bf5ee67254839988ddf8674a203555fd4d41f56eb3bfabb1a230b8f5",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "0003-kexec-add-kexec_load_disabled-boot-option.patch",
+      "sha512": "72a61f9d24d61948e040b7ff3982e9895d6b3cff92bd8c67bfef74507f8178b863365f6dcdad4e083ca6aae173f02da4df75857269c01ecb7724390e081222cd",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "0004-objtool-respect-AWK-setting.patch",
+      "sha512": "38f1947531389a83fd41d7827c10b1bc563f219331f3dd65df8df1ad5f7323f79415bba481e5a2bbd80ff0edb4699c6cfc612f6447061801c5a0993a74167875",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "0005-powerpc-config-defang-gcc-check-for-stack-protector-.patch",
+      "sha512": "bdde4341c92d24419136c7acfaf5d88672b38d19ca910a8db6deb816fd61a24efddc4109425c7766b6b5b0c49c78cd47d8e3ac7eef2e5d140fff5739bf1c75d2",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "0001-x86-CPU-AMD-avoid-printing-reset-reasons-on-Xen-domU.patch",
+      "sha512": "4e72af8e77a555d2a850837b64a525a51d5d118048584dc3ea0d0e8620bb56bf56b69a94aa67dac879b841c9ba033e33d94610da0028fde7b6602ad2fe63f02f",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "0006-FROMLIST-x86-tools-Scope-uapi-include-dirs-to-vdso2c.patch",
+      "sha512": "55f0045f3dfb3ea71c32cde95e219ae41674219dee677d19841a509ace5337919b974feb2ae47c89b4f3de769bf35eef3a7c13364ecf37c693db8d0702259312",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "0007-FROMLIST-resolve_btfids-preserve-tag-and-parameter-n.patch",
+      "sha512": "84df2d6df9524925a973f401e2a27faf23533bf9f99445570d925936bbbc3d54cf7f5673724a1c7e19b4e89ba765dd1bf06e0a972f1b7032c2f37a846ca598da",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "spacemit-k1-bpi-f3-usb-power.patch",
+      "sha512": "bb0a76d15311762a414e48740c43a003a074bead1b26161ffac2e45cfa947465e2430e3adf2201aef78dd31daef3a9d2b21a1534be664a064d79d01bb8d86197",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "lts.aarch64.config",
+      "sha512": "fad3399ade3679c518eaff37ce36188ba27299e9bd1d37d94e05b1da9e085d8701ebcbb75aae4f4ae59f6b6043abc6d3d37edbb3d1b0a6d2f174faf55c6e0dd0",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "lts.armv7.config",
+      "sha512": "51d02c610c68cd6cc6b878c3126c3bf1860f0c08fcb32535a181e58eefdff535fc9cb821188d269778c088e9dd6356b821b1d6ada6995bdcf3ed7062d97815e5",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "lts.loongarch64.config",
+      "sha512": "2132dbffedf8acb51827b734ce9458f742f450bede95601ec73ae36935bf4efe1663535619e786e257c5e9de650083f141addeb655e9c40f30cc246ac37190cd",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "lts.ppc64le.config",
+      "sha512": "906905022d13119764ea3957c11a5e549481cbd9d74cf136e862042eeb2548ae34992d63db022cd437bef452094fb5a12fcf90abb8bd5067a7adf44c4d162c77",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "lts.riscv64.config",
+      "sha512": "a58892eb98866b8aa2c6ef90c0cac985c41c3d299e271f32955756387cbf9bf8e2183a593dfc1edb9a711d304327519be6bc872f422122450b911e0600372bad",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "lts.s390x.config",
+      "sha512": "f67942a699df602b84da5b26feed16acd803884cc34afd9bcc9bb8c2056c101538df634d7ce1898a4e09653a6a78a49569c175b7ce6ac3df56725e5b42b19e37",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "lts.x86.config",
+      "sha512": "86defbca88e265642a4d62987405fc9708a5b7a5b8ee4a2edd915b9818179a94b351e2f5f98296ca9f726cc3188dae159e07e64046b3f0d058a2167cd9affe79",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "lts.x86_64.config",
+      "sha512": "b7e145d527476cedc49c021a91c256f7edc30a297ba58deb5d1b54896a879d9168f55fb5c0f32a109d0bcd5e5371b87564906ff87519b14b7ade9aa9edab602b",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "virt.aarch64.config",
+      "sha512": "487020d346944648d9d7c67d0c760f61be22a9ba2d6d962d6ef438d4c4b4a878fd5593a23c87bffd1410214ded81902b6edc82ad182f034720085692a61840d1",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "virt.armv7.config",
+      "sha512": "50d560e55fbf23769c7cc6ee607853f0bc17f806b44bdb781ea9b7f6464ee79fb9d67981e7fa87c030bfa7467fd529bd9ad0cb601b1e75717acec5975d56d73c",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "virt.ppc64le.config",
+      "sha512": "f37ce8b26071c2c626c0ee9adbd06f9298d664cbbee4104badbe096f8cce39fca4859eda8ddf9c6a0ee0d20d862a82b5ad5ce89e3518948e7970041fd67d4ba2",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "virt.x86.config",
+      "sha512": "b00016340c4630e78db5d3702f78c1ccd9eae116eedf778aa40db4265c80fe42981017e70d5279dfb18b27d14cca0c9900733466503bfe31fd1ea94ccec4487b",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "linux-lts-7ba5de4f8939d233176ea71e74de166f78c13dcd.tar.gz",
+      "filename": "virt.x86_64.config",
+      "sha512": "a6cf54a2dc959ad31a1455882c2378fe5f46e439248e48001facb1aeccd81c284576cf5ebb6d143319df6e5d40dabfd073705708679a202ca0002a4ac683a650",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "mpdecimal-c0519b85456e9b838e3142e1d233aab0b433b476.tar.gz",
+      "filename": "mpdecimal-4.0.1.tar.gz",
+      "sha512": "431fa8ab90d6b8cdecc38b1618fd89d040185dec3c1150203e20f40f10a16160058f6b8abddd000f6ecb74f4dc42d9fef8111444f1496ab34c34f6b814ed32b7",
+      "status": "verified",
+      "archive": "431fa8ab90d6b8cd-mpdecimal-4.0.1.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/mpdecimal-4.0.1.tar.gz",
+      "bytes": 316268
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "musl-1.2.6.tar.gz",
+      "sha512": "1adad96eddb3a2eb0cacb3e363b0046568925fcdd75cf8b0503f2139df1f693d64730779ca0ce8131b7624ab2d37f4247bb1d3393c523de6e30d2b1d7732555c",
+      "status": "verified",
+      "archive": "1adad96eddb3a2eb-musl-1.2.6.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/musl-1.2.6.tar.gz",
+      "bytes": 1082499
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "handle-aux-at_base.patch",
+      "sha512": "a76f79b801497ad994746cf82bb6eaf86f9e1ae646e6819fbae8532a7f4eee53a96ac1d4e789ec8f66aea2a68027b0597f7a579b3369e01258da8accfce41370",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "0001-add-stub-for-pthread_mutexattr_setprioceiling.patch",
+      "sha512": "83ec0f774dbb5d4f4d4b917d149ea0ef609d028d18ae7624e90fedda6e3174c91ade93751bfd376adfa2848155110fc4dd02b6790363b98e5395c4787e8731e8",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "0001-fix-toctou-race-in-popen-children-s-closing-of-other.patch",
+      "sha512": "9ef51d5ac37fb24cdd0a86952d88c9f0dcbb318a71762ac0cee44db8c35b5197fd14d5b61059a476d46da79389f002ba29ab5ab2773c4fe256efb1ea6616b448",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "fix-loongarch64-zero-len-extcontext.patch",
+      "sha512": "6eae45aa82db69bc96386aedf3d1bfe83dfa0a7b4b824326c1c7e1bab31100d635ed0e8930c26a1694697fad59167a42e2b5f3a2ac51b07e36d85f047e268cff",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "CVE-2026-6042.patch",
+      "sha512": "f7849abeab0e4eab992a80464afa07b9c8aae5cee76040523b9dbc0931435f28ea8f5792b8a4a0cd6d608ac2f37e3225e89afcb3171a0a6df44450ed57cee83b",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "CVE-2026-40200.patch",
+      "sha512": "a64ab7688d1a85e560b5687783df482d2467a79a74400da5a1601382847d6b4e6a79b7529a8dc80c46ddda8dc2a812f2261557fc8ee98dc3bdf7322761bd6d9c",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "fstatat-null.patch",
+      "sha512": "f30b0c54150d71ef3250d9683c33447777a1853d61e32f2bff8bb506a11f74c2afab46f17f977de216197f5268dd931c722447e086d6c8967113fab6be18fe75",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "adjust-paths.patch",
+      "sha512": "639bc8d43e063460e0f7316e3e8239453ceaec5ad1d3f72c997c351c32aedffa16026f7e1d8ce692ebc3df96f3b53dee40ed36f8db2231f4843bb1099fbbe949",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "CVE-2026-107891.patch",
+      "sha512": "df73a35b9da531021ad5b1a6aad12b9d8d69de2bed7fc91b1156d9727476ab25c0d3c2341d60488152ee8ccbddb83786e91fff950cdb177b9b04673da98fdc4e",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "ldconfig",
+      "sha512": "29da5e89358103846a42987c2a5ff26ec131e29a6a7a714cd0e2941baf1f1e5cd9b1ee66f488c8e222135031bf2de507d7d05b037ab65c30482147dba63d2e52",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "__stack_chk_fail_local.c",
+      "sha512": "062bb49fa54839010acd4af113e20f7263dde1c8a2ca359b5fb2661ef9ed9d84a0f7c3bc10c25dcfa10bb3c5a4874588dff636ac43d5dbb3d748d75400756d0b",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "getconf.c",
+      "sha512": "0d80f37b34a35e3d14b012257c50862dfeb9d2c81139ea2dfa101d981d093b009b9fa450ba27a708ac59377a48626971dfc58e20a3799084a65777a0c32cbc7d",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "getent.c",
+      "sha512": "48732b0a4eac10446321f285767e1d9a1ae8ff71b934333408f12c7347e3c4640956dacaf7c018134659f68e2431283b900cc89481d8cd7fb1a8dfdccea35811",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "musl-68e3a21a1aa6cc7d2b493f6dcf2e3489d85bccac.tar.gz",
+      "filename": "iconv.c",
+      "sha512": "9d42d66fb1facce2b85dad919be5be819ee290bd26ca2db00982b2f8e055a0196290a008711cbe2b18ec9eee8d2270e3b3a4692c5a1b807013baa5c2b70a2bbf",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "ncurses-ab3642382454a22a21319ef99ee271d18233b069.tar.gz",
+      "filename": "ncurses-6.6-20261114.tgz",
+      "sha512": "5bb8693961b049a3287d7b422f2021e6b754356507d024a7efd638b7ff46009551cc0d29bb5dcabb87cdd5521d44be9acdef99a0cd616358d3ce82561fa78cd8",
+      "status": "verified",
+      "archive": "5bb8693961b049a3-ncurses-6.6-20261114.tgz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/ncurses-6.6-20261114.tgz",
+      "bytes": 3829146
+    },
+    {
+      "recipe": "ncurses-ab3642382454a22a21319ef99ee271d18233b069.tar.gz",
+      "filename": "cleanup-pkgconfig-ldflags.patch",
+      "sha512": "201ef1876655101cedabc83a0ce46f75079b08f565ca8de4cf96fd69e41332a2d0597b77fe360dc58b10772586fa39bd52ac9ee670a912fef84840278356065a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "nghttp2-f1de02360edd4c640f0661262a930f4cad6c2c2f.tar.gz",
+      "filename": "nghttp2-1.71.0.tar.xz",
+      "sha512": "3e8702d86ce7fd85e578bf04fcf1283a090d369e9d6530144212726c07c70a5efc53afde16bac877ffc7e8ea7eabc65868e9156e67ce7c424ab5849f4f79cac0",
+      "status": "verified",
+      "archive": "3e8702d86ce7fd85-nghttp2-1.71.0.tar.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/nghttp2-1.71.0.tar.xz",
+      "bytes": 1995680
+    },
+    {
+      "recipe": "openssl-50ad5d792191f346db948d0ca6614c561e3d3b4b.tar.gz",
+      "filename": "openssl-3.5.10.tar.gz",
+      "sha512": "49493c3a39e46275140dba404d6f0130a5c9a55523284ac2982954fb4797eeb04ae5bccd01efc86f97444cff2416b3a1f684a664be8d7ca098455d9a741987dd",
+      "status": "verified",
+      "archive": "49493c3a39e46275-openssl-3.5.10.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/openssl-3.5.10.tar.gz",
+      "bytes": 53337293
+    },
+    {
+      "recipe": "openssl-50ad5d792191f346db948d0ca6614c561e3d3b4b.tar.gz",
+      "filename": "auxv.patch",
+      "sha512": "b2541075148fd5af4552d34158deb1a325f5adced90626dc03fd126f47323cde949b15b2657523c34b26530b322312a43bd42ada7295b4f2dd1d3b5d11892c62",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "pax-utils-b52be3442ea62ff9338745ccac4792fd4c57ab46.tar.gz",
+      "filename": "pax-utils-1.3.11.tar.xz",
+      "sha512": "c4c437c89735bacb7a81581eb73b04507c12b62bcf4c3508fe8a5b31ef78718b79028788bfedd3426d36285fe9fa7a94555c590a21b5eb65b1187e33c7384754",
+      "status": "verified",
+      "archive": "c4c437c89735bacb-pax-utils-1.3.11.tar.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/pax-utils-1.3.11.tar.xz",
+      "bytes": 123608
+    },
+    {
+      "recipe": "pcre2-da48785f59e5dda94cfe8e5017f13499dbde6e8d.tar.gz",
+      "filename": "pcre2-10.49.tar.bz2",
+      "sha512": "eb8351788a479cb24bcc263243d6a00d28cc7285f26901d7f6001826aba7f7171a5bb3e7c944725432df6f303c10a794fd3a398429483bf4c1104df3de159687",
+      "status": "verified",
+      "archive": "eb8351788a479cb2-pcre2-10.49.tar.bz2",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/pcre2-10.49.tar.bz2",
+      "bytes": 2185271
+    },
+    {
+      "recipe": "python3-30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3.tar.gz",
+      "filename": "Python-3.14.11.tar.xz",
+      "sha512": "73312fae8029ac6c1717eac8cb56260810da3ac7820ef5f47df9feb0fba802b515e92a2fb313ba2c7aa7da44a55e7b783a88c9cb922dc1c5c92310b1264456e5",
+      "status": "verified",
+      "archive": "73312fae8029ac6c-Python-3.14.11.tar.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/Python-3.14.11.tar.xz",
+      "bytes": 24249692
+    },
+    {
+      "recipe": "python3-30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3.tar.gz",
+      "filename": "idle.desktop",
+      "sha512": "f1ecb004871dc7e0c794eebe94ca1084b211924ecc97edc57f32a7c8df5d572e9ca6cdc45d6fc08009e480eb9a2c9f3d359d46989dc72c03679eb94ad97a2916",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "python3-30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3.tar.gz",
+      "filename": "externally-managed",
+      "sha512": "46dd8230ee2ab66e9c4157c10b2bd9c414fd7f30be0bee73e21a9eea88f63fff362d47828e0fc77ddc59df097b414b21505f8b5f98bc866381115c58ae3f4862",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "python3-30e4c1c626052d2b05c8db4e5f6b56cb00a5bcd3.tar.gz",
+      "filename": "musl-find_library.patch",
+      "sha512": "ab8eaa2858d5109049b1f9f553198d40e0ef8d78211ad6455f7b491af525bffb16738fed60fc84e960c4889568d25753b9e4a1494834fea48291b33f07000ec2",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "readline-a854c03acdac188901fb012f7acbee70a36e8041.tar.gz",
+      "filename": "readline-8.3.tar.gz",
+      "sha512": "513002753dcf5db9213dbbb61d51217245f6a40d33b1dd45238e8062dfa8eef0c890b87a5548e11db959e842724fb572c4d3d7fb433773762a63c30efe808344",
+      "status": "verified",
+      "archive": "513002753dcf5db9-readline-8.3.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/readline-8.3.tar.gz",
+      "bytes": 3419642
+    },
+    {
+      "recipe": "readline-a854c03acdac188901fb012f7acbee70a36e8041.tar.gz",
+      "filename": "fix-ncurses-underlinking.patch",
+      "sha512": "3fa096385feee5f6c01866ef220a92ba646dcebf59c6bba701bc5a3d234df899c37c8f7954b900aa2738c70697b7444da2c9b76dc64ba33c68dec02ac2244371",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "readline-a854c03acdac188901fb012f7acbee70a36e8041.tar.gz",
+      "filename": "inputrc",
+      "sha512": "5dbe872e94166aaed7ca2edec5a34ef9b13b254381e252cc6d851877b461579903cbb5b5dc588eabececcf1ebe636f6cb4da406cd01b64757f8c7e7f62e9a276",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "readline-a854c03acdac188901fb012f7acbee70a36e8041.tar.gz",
+      "filename": "readline83-001.patch",
+      "sha512": "ced50af353ed527f6ec0eac5f65261f2ed208825ec72fe2acf5f0217f34f84f33dcbf01b895325f6b33664b5a426bac99506193e2ddb6eea8c79ccad37364b89",
+      "status": "verified",
+      "archive": "ced50af353ed527f-readline83-001.patch",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/readline83-001.patch",
+      "bytes": 1846
+    },
+    {
+      "recipe": "readline-a854c03acdac188901fb012f7acbee70a36e8041.tar.gz",
+      "filename": "readline83-002.patch",
+      "sha512": "e45ad6443bd4e271ec8e8ab883de561b6420aec362b0b7f0256086cb5a023d946df55994ed99c76ceb191e8a25e8059ae9b553ef1d546626d671b80af292f04d",
+      "status": "verified",
+      "archive": "e45ad6443bd4e271-readline83-002.patch",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/readline83-002.patch",
+      "bytes": 1613
+    },
+    {
+      "recipe": "readline-a854c03acdac188901fb012f7acbee70a36e8041.tar.gz",
+      "filename": "readline83-003.patch",
+      "sha512": "6b3ebffe994d0cd4d3466b15e3aee9a73613109283a4442f3bf10e28edcd1204df824c71356d66d01ac21014a806023a101fedf94526a19f6f590d9ffdc864cd",
+      "status": "verified",
+      "archive": "6b3ebffe994d0cd4-readline83-003.patch",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/readline83-003.patch",
+      "bytes": 2284
+    },
+    {
+      "recipe": "skalibs-b37afefa12a610b37018c8e62e5f52bd57951932.tar.gz",
+      "filename": "skalibs-2.16.0.0.tar.gz",
+      "sha512": "1eb8d49b22efdeae39507dc8d54dc434fb18519d021e12bb888d714d1833a4ef96a111c371979ef7dac564642da2a82f3ad3261c569d37388f7ae731351c7fa5",
+      "status": "verified",
+      "archive": "1eb8d49b22efdeae-skalibs-2.16.0.0.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/skalibs-2.16.0.0.tar.gz",
+      "bytes": 269049
+    },
+    {
+      "recipe": "sqlite-f8081b25590214e2695a4faa77c7892bd902a4e8.tar.gz",
+      "filename": "sqlite-autoconf-3540100.tar.gz",
+      "sha512": "3df4348f54f5cd0554eec6d91e1d08a70535b7b78f497b2c6f24910b5087f6ef70483c9e35fa388bd8f38483cb8d1cb84e98ccdd58b9f525a10e0cf48c8c6742",
+      "status": "verified",
+      "archive": "3df4348f54f5cd05-sqlite-autoconf-3540100.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/sqlite-autoconf-3540100.tar.gz",
+      "bytes": 3332984
+    },
+    {
+      "recipe": "sqlite-f8081b25590214e2695a4faa77c7892bd902a4e8.tar.gz",
+      "filename": "sqlite-src-3540100.zip",
+      "sha512": "1c728b93da228d2c135096a5896728934d7d3eda4bdaa2dd05bb02812691ed56c8a4a9181b3b00215f5849d5cd8a191a7cbbc132f11b1fa2ebb6f8abaa92c677",
+      "status": "verified",
+      "archive": "1c728b93da228d2c-sqlite-src-3540100.zip",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/sqlite-src-3540100.zip",
+      "bytes": 14899528
+    },
+    {
+      "recipe": "util-linux-087ea48145e24307010ba91f403c5ff8f402568c.tar.gz",
+      "filename": "util-linux-2.42.4.tar.xz",
+      "sha512": "3aea9ebd835b353e0c73356f0e4543ba4c3ad448e4f50a386c35cfaac81cbf45425b1a6c7552ed5673580acf2b58f8af2792f5b3019ffe478edd77c7ebf444dc",
+      "status": "verified",
+      "archive": "3aea9ebd835b353e-util-linux-2.42.4.tar.xz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/util-linux-2.42.4.tar.xz",
+      "bytes": 10729748
+    },
+    {
+      "recipe": "util-linux-087ea48145e24307010ba91f403c5ff8f402568c.tar.gz",
+      "filename": "utmps.patch",
+      "sha512": "c1c9cd816d20582438cda75a9c0ea4e687eee124e657172729aff410f52558be19cc5d649dae07c03f7618411e5aa6c23bcebc3fdf25529517a61b6b343966ef",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "util-linux-087ea48145e24307010ba91f403c5ff8f402568c.tar.gz",
+      "filename": "ttydefaults.h",
+      "sha512": "876bb9041eca1b2cca1e9aac898f282db576f7860aba690a95c0ac629d7c5b2cdeccba504dda87ff55c2a10b67165985ce16ca41a0694a267507e1e0cafd46d9",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "util-linux-087ea48145e24307010ba91f403c5ff8f402568c.tar.gz",
+      "filename": "rfkill.confd",
+      "sha512": "401d2ccbdbfb0ebd573ac616c1077e2c2b79ff03e9221007759d8ac25eb522c401f705abbf7daac183d5e8017982b8ec5dd0a5ebad39507c5bb0a9f31f04ee97",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "util-linux-087ea48145e24307010ba91f403c5ff8f402568c.tar.gz",
+      "filename": "rfkill.initd",
+      "sha512": "b0e11226c611fd52d54f599a40d23c4f748d5bd6971732dba2d25581aedaf5d2c62bcb49515d175569ff9aa1cf49a3dff25d1a5d4dcd89428c7020fc7ea3a581",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "util-linux-087ea48145e24307010ba91f403c5ff8f402568c.tar.gz",
+      "filename": "su-l.pamd",
+      "sha512": "0c8e764308ac1d084ebb4246eb97203de983bc0170066c958a56b412d9fd2f98da7f78f059e59512542c56a2639d6b2da35eff6469a48ebce6b2c406e94a96a7",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "util-linux-087ea48145e24307010ba91f403c5ff8f402568c.tar.gz",
+      "filename": "fix-login.c.patch",
+      "sha512": "bc05278acbe585bfc00c9ee8b898d7765273c2dec68be1d86cd93a9e939b9c41941d56420552f7197d4b785761d97f83c22128fa8de5bb14e6170d79e7f0ff10",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "util-linux-087ea48145e24307010ba91f403c5ff8f402568c.tar.gz",
+      "filename": "fix-nsenter.c.patch",
+      "sha512": "c0b66fb44512f10e15ede9f20dec9156234c957543f9761137e1ee307cf8238da475fb445affa5f12084ae2bcf47d4e58360b41d6b298043a03f6e8fe272d897",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "util-linux-087ea48145e24307010ba91f403c5ff8f402568c.tar.gz",
+      "filename": "PATCH-test_enosys-Handle-musl-libc-error-strings.patch",
+      "sha512": "9a08cbd209fd7699d7494a1b786ba3a7f2f08dd02ef4d3655a0acec7b8e5252dc3b78074c8183f237620428a7f0c3eae0c4cbe763b5d7740ea05cabf3b8470d4",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "utmps-70e2e5769c11eff1784e7dc16be166c23f0c13e2.tar.gz",
+      "filename": "utmps-0.1.3.4.tar.gz",
+      "sha512": "e0878a69fb6c25637eadefc96041034a13ae9393ddb369d23f75dde96382a89d18e3f2920e17309d1be58fe4d4e0c0c471f8be766feccca4dd3081318e0928da",
+      "status": "verified",
+      "archive": "e0878a69fb6c2563-utmps-0.1.3.4.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/utmps-0.1.3.4.tar.gz",
+      "bytes": 35835
+    },
+    {
+      "recipe": "utmps-70e2e5769c11eff1784e7dc16be166c23f0c13e2.tar.gz",
+      "filename": "utmp-prepare.initd",
+      "sha512": "05d730a7ac770e91617a9db2b250c818f7733a3cbba3e539dbea23efeea71f65b059ec7778648bbedc2a6ac3b7907ac49d786cdadcfb716b29d8e9ce514d0f3a",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "utmps-70e2e5769c11eff1784e7dc16be166c23f0c13e2.tar.gz",
+      "filename": "utmpd.initd",
+      "sha512": "9c38e3fa6cac5d94eaa284adf21f47c01aa166c694a013c11c072727a3558b197a0de4c64e96e2f53991e3a485a68fd866fafd21e551ae00c3efbc6eed715f93",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "utmps-70e2e5769c11eff1784e7dc16be166c23f0c13e2.tar.gz",
+      "filename": "wtmpd.initd",
+      "sha512": "98473acb96cb647867c2c09779cfea15629d1f5baab3b122298a57c061a044746c514b883bb012065aeab217c856fb8713e0baad1c0f708973a9a4980de1d461",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "utmps-70e2e5769c11eff1784e7dc16be166c23f0c13e2.tar.gz",
+      "filename": "btmpd.initd",
+      "sha512": "974a21693f811cc7ad284e73644040cf43ffbedfaa77c91e4c822b5f8f184cf59b2a5ec15263880157bf7334bbf61a746b85bb5f2fa5c983b00a983f831c90dc",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "utmps-70e2e5769c11eff1784e7dc16be166c23f0c13e2.tar.gz",
+      "filename": "utmp-init.initd",
+      "sha512": "d817c43b47893777b88f8e7c20fa6294a096cfa060f22f6355add4202c86c420fe2a8be83982786c05410add5268e5d8e558105ef4105f40b83e0ce00dcc46f1",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "utmps-70e2e5769c11eff1784e7dc16be166c23f0c13e2.tar.gz",
+      "filename": "setup-utmp",
+      "sha512": "b6249ae817641b93aaa37842efe4fe6f9055f1fe4581edbc94f037e5d63b01ebd31136fb3cbf563c887ecd8f4764a5a92d351ca6f63e24e8e6bb423a2d5196ff",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "utmps-70e2e5769c11eff1784e7dc16be166c23f0c13e2.tar.gz",
+      "filename": "wtmpd.logrotate",
+      "sha512": "5ade986bbed30ea82b8806a3d7a0ab09a7203fb8e4c9b8785e2d549973b33644a51c522cc8891a09d5016d4b47bf848224d10d0b9834a4c77929e68c7b95d293",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "utmps-70e2e5769c11eff1784e7dc16be166c23f0c13e2.tar.gz",
+      "filename": "btmpd.logrotate",
+      "sha512": "e085ca6d4ad3817dccb7de7f7feafad586ef567b7f81fcb7ffaf1cec75a0bc18a2023cfe0761f125d4a21975e4754d235e9bd54ed2246f9c1f17607fc0cb00de",
+      "status": "recipe-local"
+    },
+    {
+      "recipe": "xz-9d880e4d52b41141cc81ecd3e4ad39d7eb607923.tar.gz",
+      "filename": "xz-5.8.5.tar.gz",
+      "sha512": "7b1f6439cf69fac45cc5a70e038a6794eb0cbcbe00717e33da93ba20d01d01339d237dd3a8a6d683ffe111566a4d3d977ba2099ca4c76e7e861651b860252481",
+      "status": "verified",
+      "archive": "7b1f6439cf69fac4-xz-5.8.5.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/xz-5.8.5.tar.gz",
+      "bytes": 1859135
+    },
+    {
+      "recipe": "zlib-b2950bb0ed4be3c96c018350a4d1848316bf211c.tar.gz",
+      "filename": "zlib-1.4.tar.gz",
+      "sha512": "13f02285da85956ff722d814695b96807aff7a511ebf4b6d98cf708c353920666093cc18b6653cd7992c8e75c103f7b4baf2de3a105c2db9dcd62bab2c940859",
+      "status": "verified",
+      "archive": "13f02285da85956f-zlib-1.4.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/zlib-1.4.tar.gz",
+      "bytes": 1507140
+    },
+    {
+      "recipe": "zstd-feb6f46f38c5a25cb9b9cebb594733e9edea6be1.tar.gz",
+      "filename": "zstd-1.6.0.tar.gz",
+      "sha512": "da2c039eae103c6c4d1be89601af5a097b46d1598d4b749fe10903b78c5eb797c820869eaa2ef4f4694e70d5f01a44621cd2a0a12050ef69b3e0e4b7e3fcc309",
+      "status": "verified",
+      "archive": "da2c039eae103c6c-zstd-1.6.0.tar.gz",
+      "url": "https://distfiles.alpinelinux.org/distfiles/v3.25/zstd-1.6.0.tar.gz",
+      "bytes": 2583537
+    },
+    {
+      "recipe": "zstd-feb6f46f38c5a25cb9b9cebb594733e9edea6be1.tar.gz",
+      "filename": "fix-32bit-multithread-tests_patch",
+      "sha512": "0dd23197fb6a4b4b64473e5a550e99dd4524117816cb084576c0e799d3dc947697e1966064c49c37e570c74b04691ac8c425610f087370ec0fca4db997dea97b",
+      "status": "recipe-local"
+    }
+  ],
+  "manual": [
+    {
+      "recipe": "alpine-base-9ab452d70bdd82da9bb573e02c95d5ef0ba45892.tar.gz",
+      "reason": "no explicit SHA512 rows (inspect manually)"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-58199dcc.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-616ae350.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-524d27bb.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-616adfeb.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-616a9724.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-5243ef4b.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-61666e3f.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-4a6a0840.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-5261cecb.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-6165ee59.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-58cbb476.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-616abc23.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-58e4f17d.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-616ac3bc.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-5e69ca50.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-60ac2099.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-616db30d.rsa.pub",
+      "reason": "non-simple filename"
+    },
+    {
+      "recipe": "alpine-keys-b9f23becced4d7b3ccc0fa0f28530243ccd314a0.tar.gz",
+      "filename": "alpine-devel@lists.alpinelinux.org-66ba20fe.rsa.pub",
+      "reason": "non-simple filename"
+    }
+  ]
+}

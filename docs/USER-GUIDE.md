@@ -99,4 +99,4 @@ If setup works but a model refuses to run, check the connection, chosen route, a
 
 This is an alpha. The installer, desktop, CLI and isolated VM workflow have been tested, but not every Windows configuration or live provider/account combination has. [Report issues on GitHub](https://github.com/Barycentric-Solutions/Baryframe/issues/new). Include your Windows version, Baryframe version, reproduction steps and the exact error, without credentials or private project data.
 
-The [release page](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9) contains the technical release notes, third-party runtime source archive and verification files. The original Baryframe core remains private.
+The [release page](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9) contains the technical release notes, third-party runtime source archive and verification files. The exact released alpha application and installer source is available in the repository; see [Build Baryframe from source](BUILD.md).

@@ -1,0 +1,137 @@
+[
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst.BUILDINFO",
+    "file": "06620bec36d7a4a0--any.pkg.tar.zst.BUILDINFO",
+    "sha256": "d8159d405cd147cac443669facb5deedf54e73b80679905de66ad819758d702e"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-libffi-3.8.3-1-any.pkg.tar.zst.BUILDINFO",
+    "file": "14faa73e4d125795--any.pkg.tar.zst.BUILDINFO",
+    "sha256": "15c6ab67ddaf6e6e0e9c59c1f6ce2f7f3d4b9703883f03dec4ee2656f9286f40"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-zlib-1.4-3-any.pkg.tar.zst.notices/LICENSE",
+    "file": "858ab8562d72f6b1-LICENSE",
+    "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-headers-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst.PKGINFO",
+    "file": "79dd3247ff24f9c9--2-any.pkg.tar.zst.PKGINFO",
+    "sha256": "300925228645f58a8abb70aa0725f95fae7724788c5744aad62d066e4aa4af56"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-glib2-2.90.2-2-any.pkg.tar.zst.notices/COPYING",
+    "file": "6212d4154f4f556b-COPYING",
+    "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-pcre2-10.50-2-any.pkg.tar.zst.notices/LICENSE.md",
+    "file": "b8c6278447f06d56-LICENSE.md",
+    "sha256": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-gettext-runtime-1.0-1-any.pkg.tar.zst.BUILDINFO",
+    "file": "30a93c1607b5256d--any.pkg.tar.zst.BUILDINFO",
+    "sha256": "098abf252a0b9f82c57d2812fdb6f6f42d047bafa7c16d850e2c1d15956fbe3b"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-libffi-3.8.3-1-any.pkg.tar.zst.notices/LICENSE",
+    "file": "f2abe9fd0a46dc57-LICENSE",
+    "sha256": "17b64dc60f3b6897a60f971e288b973f655c2edcdf08b25f3c3dd5549857881c"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-headers-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst.BUILDINFO",
+    "file": "15feacf21440d7f0--any.pkg.tar.zst.BUILDINFO",
+    "sha256": "ec7881466dbd171abac8b1a6d4ccbc885885d38fd8c38d82eeac2bf2e3396135"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-gettext-runtime-1.0-1-any.pkg.tar.zst.PKGINFO",
+    "file": "e859fe339b29ada4--1-any.pkg.tar.zst.PKGINFO",
+    "sha256": "7ecd86325ab8577ef74b9c18be402eb84d1f8f1f2e8864d7a4dc56dde98399ee"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-pcre2-10.50-2-any.pkg.tar.zst.PKGINFO",
+    "file": "3fff1b0027a4a451--2-any.pkg.tar.zst.PKGINFO",
+    "sha256": "06fafdf0b80c03d1ecc28bde70fb1264761352bb16b3dc11374ae46b640e6aba"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-headers-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst.notices/COPYING.MinGW-w64-runtime.txt",
+    "file": "847aff7aa53dc269-YING.MinGW-w64-runtime.txt",
+    "sha256": "1db8da07b436c68833c0673ffee3d9fcb2526047f3820b81661865dfedc79a1f"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-headers-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst.notices/COPYING",
+    "file": "b19c22eb206cdc31-COPYING",
+    "sha256": "99a69660981156c21336fdb5661f89341b013c94e4bf9e1c7467b4745718397f"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-headers-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst.notices/ddk-readme.txt",
+    "file": "5f483c24bca64921-ddk-readme.txt",
+    "sha256": "8d8f9924e4ea5466932000bdb9a4104da1d8ca3e4c979bb8207225522ba63826"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-headers-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst.notices/COPYING.MinGW-w64.txt",
+    "file": "6945f6a0b6337b1a-COPYING.MinGW-w64.txt",
+    "sha256": "f38e6194bd3bfa1b654f118e5acefe0aead437bbe669eee43957ccc65a7127f1"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst.PKGINFO",
+    "file": "5f68c1e6282e3304--1-any.pkg.tar.zst.PKGINFO",
+    "sha256": "80755ad21d0fa1cbc427e1bdde1d4e1ee27dd42b71f94b59381613e17c765500"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst.notices/COPYING",
+    "file": "ed921c131ea3b414-COPYING",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst.notices/COPYING.LIB",
+    "file": "02a07887f575a9a3-COPYING.LIB",
+    "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst.notices/README",
+    "file": "ffe970d0521f784c-README",
+    "sha256": "ff0400ffb0c3dace1a64012f4125f292a3fef58c5b8486c7f9ba0c01a0637f3c"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-zlib-1.4-3-any.pkg.tar.zst.BUILDINFO",
+    "file": "54927738f5b01a19--any.pkg.tar.zst.BUILDINFO",
+    "sha256": "be32875c553723d65c92768dd67aede3f7e6eeba18c17ccbb50f33d9eade7650"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-zlib-1.4-3-any.pkg.tar.zst.PKGINFO",
+    "file": "39fb162dd274647f--3-any.pkg.tar.zst.PKGINFO",
+    "sha256": "ecea011ff0345f96a030c2eb1ae0742ccb57e12a40d50bdf85ac2a1fbb4c917b"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-gettext-runtime-1.0-1-any.pkg.tar.zst.notices/COPYING",
+    "file": "f4db30f5c0256446-COPYING",
+    "sha256": "03133addae5b99a6148c538300e6d97074453089be1423b741bd081f18e2b298"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-gettext-runtime-1.0-1-any.pkg.tar.zst.notices/COPYING.LIB",
+    "file": "1285cc211e689e52-COPYING.LIB",
+    "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-glib2-2.90.2-2-any.pkg.tar.zst.BUILDINFO",
+    "file": "681a6441b1f90944--any.pkg.tar.zst.BUILDINFO",
+    "sha256": "594be62cef5bf374f4ce70b0e7beb9de9429276e61ab181b3cb7a6697d8080af"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-pcre2-10.50-2-any.pkg.tar.zst.BUILDINFO",
+    "file": "538bad3adfeeaa08--any.pkg.tar.zst.BUILDINFO",
+    "sha256": "6bfe01211a6431943e1c31289b5697240ee34361a722de83467c715722e84861"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-glib2-2.90.2-2-any.pkg.tar.zst.PKGINFO",
+    "file": "015eee71ec4057e9--2-any.pkg.tar.zst.PKGINFO",
+    "sha256": "25270d5c418d95ac02763295eb573be6d26ac7c628f859d603cd406bda90e664"
+  },
+  {
+    "vendor_path": "minimal-notices/mingw-w64-x86_64-libffi-3.8.3-1-any.pkg.tar.zst.PKGINFO",
+    "file": "129383e6efb25e6f--1-any.pkg.tar.zst.PKGINFO",
+    "sha256": "e47c40a310f68b75b3f1c1cc3e33d4dece68f11ff9ec7011a0c2c2e16c39a98e"
+  }
+]

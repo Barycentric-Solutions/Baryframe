@@ -1,0 +1,276 @@
+[
+  {
+    "pkgbase": "mingw-w64-gettext",
+    "pkgver": "1.0-1",
+    "source": "mingw-w64-gettext-1.0-1.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-gettext-1.0-1.src.tar.zst",
+    "binary_packages": [
+      {
+        "binary_package": "mingw-w64-x86_64-gettext-runtime-1.0-1-any.pkg.tar.zst",
+        "sha256": "be68d7f260633284b910c588c6d82ee304a81c8817a686d2cd9df83f872c27af",
+        "pkgbase": "mingw-w64-gettext",
+        "pkgver": "1.0-1",
+        "license": [
+          "spdx:GPL-3.0-or-later AND LGPL-2.1-or-later"
+        ],
+        "url": "https://www.gnu.org/software/gettext/",
+        "recipe_sha256": "853ef80a50588f29355722a4513f24cf1a5f8de06e0b5ee326580464db539741",
+        "signature": {
+          "status": "valid signature against publisher keyring",
+          "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+          "status_lines": [
+            "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-02-01 1769940098 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+          ]
+        }
+      }
+    ],
+    "source_sha256": "cca0d0c8f60353faccc5ad40405240014e4a7ccc8b1c6ca9f4626aef3097d26e",
+    "bytes": 10267655,
+    "signature": {
+      "status": "valid signature against publisher keyring",
+      "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+      "status_lines": [
+        "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-02-01 1769940146 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+      ]
+    },
+    "recipe_sha256": "853ef80a50588f29355722a4513f24cf1a5f8de06e0b5ee326580464db539741",
+    "recipe_match": true,
+    "members": 11,
+    "status": "verified"
+  },
+  {
+    "pkgbase": "mingw-w64-glib2",
+    "pkgver": "2.90.2-2",
+    "source": "mingw-w64-glib2-2.90.2-2.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-glib2-2.90.2-2.src.tar.zst",
+    "binary_packages": [
+      {
+        "binary_package": "mingw-w64-x86_64-glib2-2.90.2-2-any.pkg.tar.zst",
+        "sha256": "6e963e426621a1faae739d22df8c869ac49e5ee8f47e45f4f5c1b33603d1d18e",
+        "pkgbase": "mingw-w64-glib2",
+        "pkgver": "2.90.2-2",
+        "license": [
+          "spdx:LGPL-2.1-or-later"
+        ],
+        "url": "https://gitlab.gnome.org/GNOME/glib",
+        "recipe_sha256": "b7d7ecb6751c23fac1e795891cff8e6a94cb20a25c03f596663bc28e4d8d1b3d",
+        "signature": {
+          "status": "valid signature against publisher keyring",
+          "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+          "status_lines": [
+            "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-12-10 1796896133 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+          ]
+        }
+      }
+    ],
+    "source_sha256": "027c3c5d2d4c60c78c06cd853a2b42f80881981ba4d2a08e1950f82e0524fe63",
+    "bytes": 5888961,
+    "signature": {
+      "status": "valid signature against publisher keyring",
+      "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+      "status_lines": [
+        "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-12-10 1796896255 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+      ]
+    },
+    "recipe_sha256": "b7d7ecb6751c23fac1e795891cff8e6a94cb20a25c03f596663bc28e4d8d1b3d",
+    "recipe_match": true,
+    "members": 9,
+    "status": "verified"
+  },
+  {
+    "pkgbase": "mingw-w64-headers",
+    "pkgver": "14.0.0.r777.g38da246f8-2",
+    "source": "mingw-w64-headers-14.0.0.r777.g38da246f8-2.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-headers-14.0.0.r777.g38da246f8-2.src.tar.zst",
+    "binary_packages": [
+      {
+        "binary_package": "mingw-w64-x86_64-headers-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst",
+        "sha256": "16a50c456cd3e05db746e32c2c26cd417292a69e469087de30aa52b4143873f8",
+        "pkgbase": "mingw-w64-headers",
+        "pkgver": "14.0.0.r777.g38da246f8-2",
+        "license": [
+          "spdx:ZPL-2.1 AND LGPL-2.1-or-later"
+        ],
+        "url": "https://www.mingw-w64.org/",
+        "recipe_sha256": "705422aaba365dc970cf03ad80edcb93ca8ebf33e36a3783c18c4ba43e5a9e8d",
+        "signature": {
+          "status": "valid signature against publisher keyring",
+          "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+          "status_lines": [
+            "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-12-07 1796671892 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+          ]
+        }
+      }
+    ],
+    "source_sha256": "3808ed566c0e73b7958ceab07e540d28395c512bbf8d295ea1b25b7ce93e2331",
+    "bytes": 64563374,
+    "signature": {
+      "status": "valid signature against publisher keyring",
+      "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+      "status_lines": [
+        "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-12-07 1796671960 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+      ]
+    },
+    "recipe_sha256": "705422aaba365dc970cf03ad80edcb93ca8ebf33e36a3783c18c4ba43e5a9e8d",
+    "recipe_match": true,
+    "members": 34,
+    "status": "verified"
+  },
+  {
+    "pkgbase": "mingw-w64-libffi",
+    "pkgver": "3.8.3-1",
+    "source": "mingw-w64-libffi-3.8.3-1.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libffi-3.8.3-1.src.tar.zst",
+    "binary_packages": [
+      {
+        "binary_package": "mingw-w64-x86_64-libffi-3.8.3-1-any.pkg.tar.zst",
+        "sha256": "760633a988e63c378ca854e3d3fa474d4506efd6fca3c5f820128d8d83d965bf",
+        "pkgbase": "mingw-w64-libffi",
+        "pkgver": "3.8.3-1",
+        "license": [
+          "spdx:MIT"
+        ],
+        "url": "https://sourceware.org/libffi",
+        "recipe_sha256": "fe405c19ec22c3d6deb97955ce04f4f09691f570378b58e5eb28f55b32d40068",
+        "signature": {
+          "status": "valid signature against publisher keyring",
+          "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+          "status_lines": [
+            "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-12-04 1796417855 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+          ]
+        }
+      }
+    ],
+    "source_sha256": "3739a70984138b1c3e87672d43320de2d7363f89f6d857c1fdf51786f7f64e42",
+    "bytes": 1776975,
+    "signature": {
+      "status": "valid signature against publisher keyring",
+      "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+      "status_lines": [
+        "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-12-04 1796417887 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+      ]
+    },
+    "recipe_sha256": "fe405c19ec22c3d6deb97955ce04f4f09691f570378b58e5eb28f55b32d40068",
+    "recipe_match": true,
+    "members": 4,
+    "status": "verified"
+  },
+  {
+    "pkgbase": "mingw-w64-libiconv",
+    "pkgver": "1.19.1-1",
+    "source": "mingw-w64-libiconv-1.19.1-1.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libiconv-1.19.1-1.src.tar.zst",
+    "binary_packages": [
+      {
+        "binary_package": "mingw-w64-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst",
+        "sha256": "50e915aa36fdbe6c84acc8954e939275609ba051cdb4eeeff3884453c28efde0",
+        "pkgbase": "mingw-w64-libiconv",
+        "pkgver": "1.19.1-1",
+        "license": [
+          "spdx:LGPL-2.1-or-later",
+          "documentation:spdx:GPL-3.0-or-later"
+        ],
+        "url": "https://www.gnu.org/software/libiconv/",
+        "recipe_sha256": "f3956b46a5197680575f1da66209e9ccec78942a7bf6aea736d015706c5a33f1",
+        "signature": {
+          "status": "valid signature against publisher keyring",
+          "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+          "status_lines": [
+            "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-11-05 1793862677 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+          ]
+        }
+      }
+    ],
+    "source_sha256": "ed46bb1b524ad9bd9d843091bf7b18ab23e5cd21fef6de743c8c943bdc11dabe",
+    "bytes": 5104269,
+    "signature": {
+      "status": "valid signature against publisher keyring",
+      "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+      "status_lines": [
+        "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-11-05 1793862751 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+      ]
+    },
+    "recipe_sha256": "f3956b46a5197680575f1da66209e9ccec78942a7bf6aea736d015706c5a33f1",
+    "recipe_match": true,
+    "members": 8,
+    "status": "verified"
+  },
+  {
+    "pkgbase": "mingw-w64-pcre2",
+    "pkgver": "10.50-2",
+    "source": "mingw-w64-pcre2-10.50-2.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-pcre2-10.50-2.src.tar.zst",
+    "binary_packages": [
+      {
+        "binary_package": "mingw-w64-x86_64-pcre2-10.50-2-any.pkg.tar.zst",
+        "sha256": "bce52874e5fa65990e479db6ee3312b18346a0e757456fa43ca41b21bfd279b5",
+        "pkgbase": "mingw-w64-pcre2",
+        "pkgver": "10.50-2",
+        "license": [
+          "spdx:BSD-3-Clause"
+        ],
+        "url": "https://pcre.org/",
+        "recipe_sha256": "c0ee6a9f5043c7c0ca64f679b48e2aefc3eb2372ec74814ce157228ddee112f1",
+        "signature": {
+          "status": "valid signature against publisher keyring",
+          "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+          "status_lines": [
+            "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-12-15 1797375412 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+          ]
+        }
+      }
+    ],
+    "source_sha256": "b0f7d8e35e348dae41eca74ac31b98cf68eac55393c594ed1cd812710d57d9cc",
+    "bytes": 2580247,
+    "signature": {
+      "status": "valid signature against publisher keyring",
+      "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+      "status_lines": [
+        "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-12-15 1797375447 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+      ]
+    },
+    "recipe_sha256": "c0ee6a9f5043c7c0ca64f679b48e2aefc3eb2372ec74814ce157228ddee112f1",
+    "recipe_match": true,
+    "members": 13,
+    "status": "verified"
+  },
+  {
+    "pkgbase": "mingw-w64-zlib",
+    "pkgver": "1.4-3",
+    "source": "mingw-w64-zlib-1.4-3.src.tar.zst",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-zlib-1.4-3.src.tar.zst",
+    "binary_packages": [
+      {
+        "binary_package": "mingw-w64-x86_64-zlib-1.4-3-any.pkg.tar.zst",
+        "sha256": "5b9d8501886814d21a621635c28855737218c21dac97701a71b66e4ae8cd5e7e",
+        "pkgbase": "mingw-w64-zlib",
+        "pkgver": "1.4-3",
+        "license": [
+          "spdx:Zlib"
+        ],
+        "url": "https://www.zlib.net/",
+        "recipe_sha256": "447cec8d6072b2eb71a5c23673a3084c79a9313388d17f4278d865d743adec7e",
+        "signature": {
+          "status": "valid signature against publisher keyring",
+          "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+          "status_lines": [
+            "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-12-10 1796896143 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+          ]
+        }
+      }
+    ],
+    "source_sha256": "eb1622b2b3d51f1f9e9ad763a681338730a2a2b8c1adafdd4f3a5bd5388dca65",
+    "bytes": 1325610,
+    "signature": {
+      "status": "valid signature against publisher keyring",
+      "fingerprint": "5F944B027F7FE2091985AA2EFA11531AA0AA7F57",
+      "status_lines": [
+        "[GNUPG:] VALIDSIG 5F944B027F7FE2091985AA2EFA11531AA0AA7F57 2026-12-10 1796896310 0 4 0 1 10 00 5F944B027F7FE2091985AA2EFA11531AA0AA7F57"
+      ]
+    },
+    "recipe_sha256": "447cec8d6072b2eb71a5c23673a3084c79a9313388d17f4278d865d743adec7e",
+    "recipe_match": true,
+    "members": 10,
+    "status": "verified"
+  }
+]

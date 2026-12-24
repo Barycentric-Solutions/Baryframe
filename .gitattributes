@@ -1,0 +1,8 @@
+/Cargo.toml -text
+/Cargo.lock -text
+/src/** -text
+/installer/** -text
+/LICENSES/** -text
+/SOURCE-SHA256SUMS.txt -text
+/docs/runtime-pins.sha256 -text
+/docs/ALPHA-BINARY-SHA256SUMS.txt -text

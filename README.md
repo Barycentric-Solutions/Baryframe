@@ -8,7 +8,7 @@ By Barycentric Solutions | Public Windows alpha
 
 **[Download Baryframe Alpha](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9)** (December 23, 2026).
 
-[User guide](docs/USER-GUIDE.md) | [CLI guide](README-CLI.md) | [Agent integration](docs/integration/README.md) | [Agent skill](docs/integration/skills/baryframe/SKILL.md)
+[User guide](docs/USER-GUIDE.md) | [CLI guide](README-CLI.md) | [Agent integration](docs/integration/README.md) | [Agent skill](docs/integration/skills/baryframe/SKILL.md) | [Build from source](docs/BUILD.md)
 
 <!-- Demo GIF/screenshot goes here: agent running tests in the VM, network/host access failing, tests passing. -->
 
@@ -25,11 +25,11 @@ By Barycentric Solutions | Public Windows alpha
 ## Trust snapshot
 
 - **Unsigned alpha.** Windows SmartScreen may warn about an unknown publisher. Compare the download to the published SHA-256 — a match verifies file integrity, not publisher identity. Do not disable security protections.
-- **Binary-only core.** Baryframe's own source is private; third-party runtime source, notices, and checksums ship with the release. License is PolyForm Noncommercial 1.0.0.
+- **Source-available alpha.** Inspect the exact released application and installer source or [build it yourself](docs/BUILD.md). The original code is licensed under PolyForm Noncommercial 1.0.0; third-party runtime sources, notices, and checksums remain separate.
 - **What the VM does and doesn't protect.** Guest networking is off by default and commands run in the guest, not on your host. If you use a cloud model, the host still sends conversation context and tool output to that provider — VM isolation protects your machine, it doesn't give you cloud inference privacy.
 - **Tested:** Windows 11 x64. Windows 10 x64 intended but unverified. No ARM64 support claimed.
 
-The self-contained installer includes the native Rust desktop, headless CLI, isolated Linux runtime, and optional agent integration examples. Provider clients are not bundled; bring your own compatible official client or API connection. The matching third-party runtime source archive, component notices, release notes and SHA-256 checksums are supplied alongside the release. Baryframe's own source remains private.
+The self-contained installer includes the native Rust desktop, headless CLI, isolated Linux runtime, and optional agent integration examples. Provider clients are not bundled; bring your own compatible official client or API connection. The matching third-party runtime source archive, component notices, release notes and SHA-256 checksums are supplied alongside the release. The exact alpha application and installer source is also available in this repository, with [build instructions and source/binary hashes](docs/BUILD.md).
 
 **Unsigned alpha:** Windows SmartScreen may show an unknown/untrusted-publisher warning. Compare the download to the published SHA-256; a match verifies file integrity, not publisher identity. Do not disable security protections. Windows 11 x64 tested; Windows 10 x64 intended but unverified. No ARM64 support claimed.
 
@@ -99,6 +99,6 @@ If you build software or run agents at work, what's one coding, scheduled audit,
 
 To share feedback on the public Windows alpha or suggest a workload to test, [open an Issue](../../issues/new) in this repository. Tell me what harness you run today, where it gets expensive or risky, and what Baryframe would need to do to earn a slot alongside your current editor or outer agent.
 
-*The original Baryframe core is distributed in binary form under the repository license, [PolyForm Noncommercial 1.0.0](LICENSE). Commercial use outside the license grant requires written permission. Third-party components retain their respective licenses and rights; their matching runtime source and notices are provided with the release. Baryframe's proprietary core source is not public.*
+*The original Baryframe alpha source is source-available under the repository license, [PolyForm Noncommercial 1.0.0](LICENSE); this is not an OSI-approved open-source license. Commercial use outside the license grant requires written permission. Third-party components retain their respective licenses and rights; their matching runtime source and notices are provided with the release.*
 
 **Inspired by:** Microsoft Research’s Freehand: The Bitter Lesson Comes to Agent Harnesses. Baryframe was written independently. It is not a fork and contains no code copied, rewritten, or otherwise sourced from Freehand.

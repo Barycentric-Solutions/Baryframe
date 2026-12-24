@@ -1,0 +1,590 @@
+[
+  {
+    "origin": "apk-tools",
+    "source": "apk-tools-v3.0.11.tar.gz",
+    "archive_path": "apk-tools-v3.0.11/LICENSE",
+    "file": "apk-tools/2da8d8057f88-b3c87315aae4-LICENSE",
+    "sha256": "b3c87315aae4c9f276c37168f2655dd8bd990544d7a0bbfb929664155c7ab257"
+  },
+  {
+    "origin": "bash",
+    "source": "bash-5.3-1.tar.gz",
+    "archive_path": "bash-5.3/COPYING",
+    "file": "bash/426702c8b0fb-8ceb4b9ee5ad-COPYING",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "origin": "bash",
+    "source": "bash-5.3-1.tar.gz",
+    "archive_path": "bash-5.3/tests/COPYRIGHT",
+    "file": "bash/426702c8b0fb-e649815d1b6b-COPYRIGHT",
+    "sha256": "e649815d1b6becdc545dda87c91f1b65497ddf6461240b904b2d8511a63476fb"
+  },
+  {
+    "origin": "brotli",
+    "source": "brotli-1.2.1.tar.gz",
+    "archive_path": "brotli-1.2.1/LICENSE",
+    "file": "brotli/460591287d42-3d180008e369-LICENSE",
+    "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94"
+  },
+  {
+    "origin": "busybox",
+    "source": "busybox-1.38.0.tar.bz2",
+    "archive_path": "busybox-1.38.0/LICENSE",
+    "file": "busybox/ba3866f0a9ce-bbfc9843646d-LICENSE",
+    "sha256": "bbfc9843646d483c334664f651c208b9839626891d8f17604db2146962f43548"
+  },
+  {
+    "origin": "bzip2",
+    "source": "bzip2-1.0.8.tar.gz",
+    "archive_path": "bzip2-1.0.8/LICENSE",
+    "file": "bzip2/083f5e675d73-c6dbbf828498-LICENSE",
+    "sha256": "c6dbbf828498be844a89eaa3b84adbab3199e342eb5cb2ed2f0d4ba7ec0f38a3"
+  },
+  {
+    "origin": "c-ares",
+    "source": "c-ares-1.34.9.tar.gz",
+    "archive_path": "c-ares-1.34.9/LICENSE.md",
+    "file": "c-ares/f4be5818d14c-460f5e768fda-LICENSE.md",
+    "sha256": "460f5e768fda3752ca2169a95df062578a10fb126bfd65f3b9b1a1bed2f84807"
+  },
+  {
+    "origin": "curl",
+    "source": "curl-8.23.0.tar.xz",
+    "archive_path": "curl-8.23.0/COPYING",
+    "file": "curl/69cf0feafdc7-82f2f4427d65-COPYING",
+    "sha256": "82f2f4427d6545ee5aaac4f0b80428da6cc8ba41c2cf5da3a03680ec327b9681"
+  },
+  {
+    "origin": "dropbear",
+    "source": "dropbear-2026.94.tar.bz2",
+    "archive_path": "dropbear-2026.94/LICENSE",
+    "file": "dropbear/f69017908533-a99ce657d790-LICENSE",
+    "sha256": "a99ce657d790b761c132ee7e0de18edb437ae6361e536d991c6a12f36e770445"
+  },
+  {
+    "origin": "dropbear",
+    "source": "dropbear-2026.94.tar.bz2",
+    "archive_path": "dropbear-2026.94/debian/copyright.in",
+    "file": "dropbear/f69017908533-4e9d0f1a5307-copyright.in",
+    "sha256": "4e9d0f1a5307c753ef372cdd6b2f52fdd3df909ac2e13dc0ab800c11c0bb996c"
+  },
+  {
+    "origin": "dropbear",
+    "source": "dropbear-2026.94.tar.bz2",
+    "archive_path": "dropbear-2026.94/libtomcrypt/LICENSE",
+    "file": "dropbear/f69017908533-8f196cb13afd-LICENSE",
+    "sha256": "8f196cb13afd271f5e267fd29543fc454596382ad580e7592709492843996ac8"
+  },
+  {
+    "origin": "dropbear",
+    "source": "dropbear-2026.94.tar.bz2",
+    "archive_path": "dropbear-2026.94/libtommath/LICENSE",
+    "file": "dropbear/f69017908533-2fa64b163659-LICENSE",
+    "sha256": "2fa64b163659f41965c9815882a8296d3d03ff546b76153e11445f9bdecf955a"
+  },
+  {
+    "origin": "e2fsprogs",
+    "source": "e2fsprogs-1.47.4.tar.gz",
+    "archive_path": "e2fsprogs-1.47.4/NOTICE",
+    "file": "e2fsprogs/923c1ba52cf4-5da5ef153e55-NOTICE",
+    "sha256": "5da5ef153e559c1d990d4c3eedbedd4442db892d37eae1f35fff069de8ec9020"
+  },
+  {
+    "origin": "e2fsprogs",
+    "source": "e2fsprogs-1.47.4.tar.gz",
+    "archive_path": "e2fsprogs-1.47.4/debian/copyright",
+    "file": "e2fsprogs/923c1ba52cf4-2041b5febdc1-copyright",
+    "sha256": "2041b5febdc110151ca3372d01b16b85dda1888e33f3f60fce0f59940eed7d19"
+  },
+  {
+    "origin": "e2fsprogs",
+    "source": "e2fsprogs-1.47.4.tar.gz",
+    "archive_path": "e2fsprogs-1.47.4/ext2ed/COPYRIGHT",
+    "file": "e2fsprogs/923c1ba52cf4-3ec9de08738a-COPYRIGHT",
+    "sha256": "3ec9de08738ada1aedf700ce32612a020ea5b402b7d0b92ae54c542780c9b6dc"
+  },
+  {
+    "origin": "expat",
+    "source": "expat-2.11.0.tar.xz",
+    "archive_path": "expat-2.11.0/COPYING",
+    "file": "expat/9a820eba2d2f-31b15de82aa1-COPYING",
+    "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/include/COPYING",
+    "file": "gcc/89047a2e07bd-231f7edcc735-COPYING",
+    "sha256": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/libffi/LICENSE-BUILDTOOLS",
+    "file": "gcc/89047a2e07bd-e67978cd1881-LICENSE-BUILDTOOLS",
+    "sha256": "e67978cd18816c0cb7d29aaaacde7b7447402c2fb321a051698890a8eaedda94"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/libffi/LICENSE",
+    "file": "gcc/89047a2e07bd-a61d06e8f7be-LICENSE",
+    "sha256": "a61d06e8f7be57928e71e800eb9273b05cb8868c484108afe41e4305bb320dde"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/libsanitizer/LICENSE.TXT",
+    "file": "gcc/89047a2e07bd-74c2b24539a5-LICENSE.TXT",
+    "sha256": "74c2b24539a53c34abddb559266d89cb653b0198cd2faf9c04763d3223db7f6d"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/COPYING.RUNTIME",
+    "file": "gcc/89047a2e07bd-9d6b43ce4d8d-COPYING.RUNTIME",
+    "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/libgo/LICENSE",
+    "file": "gcc/89047a2e07bd-2d36597f7117-LICENSE",
+    "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/gcc/COPYING.LIB",
+    "file": "gcc/89047a2e07bd-32434afcc866-COPYING.LIB",
+    "sha256": "32434afcc8666ba060e111d715bfdb6c2d5dd8a35fa4d3ab8ad67d8f850d2f2b"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/gcc/COPYING",
+    "file": "gcc/89047a2e07bd-231f7edcc735-COPYING",
+    "sha256": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/COPYING.LIB",
+    "file": "gcc/89047a2e07bd-a9bdde5616ec-COPYING.LIB",
+    "sha256": "a9bdde5616ecdd1e980b44f360600ee8783b1f99b8cc83a2beb163a0a390e861"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/libgcobol/LICENSE",
+    "file": "gcc/89047a2e07bd-e928a2c9b73e-LICENSE",
+    "sha256": "e928a2c9b73e5548dddb9e74f83dc5bb58e8856fc6e8c21b7107f9b5098bcff7"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/libiberty/copying-lib.texi",
+    "file": "gcc/89047a2e07bd-6b1a482626fb-copying-lib.texi",
+    "sha256": "6b1a482626fb7e7a839732f48d9e5f4a38a67bb579dbeb06d783528ec553c8b9"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/libiberty/COPYING.LIB",
+    "file": "gcc/89047a2e07bd-32434afcc866-COPYING.LIB",
+    "sha256": "32434afcc8666ba060e111d715bfdb6c2d5dd8a35fa4d3ab8ad67d8f850d2f2b"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/libquadmath/COPYING.LIB",
+    "file": "gcc/89047a2e07bd-32434afcc866-COPYING.LIB",
+    "sha256": "32434afcc8666ba060e111d715bfdb6c2d5dd8a35fa4d3ab8ad67d8f850d2f2b"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/libcody/LICENSE",
+    "file": "gcc/89047a2e07bd-c71d239df917-LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "origin": "gcc",
+    "source": "gcc-15.2.0.tar.xz",
+    "archive_path": "gcc-15.2.0/COPYING",
+    "file": "gcc/89047a2e07bd-231f7edcc735-COPYING",
+    "sha256": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c"
+  },
+  {
+    "origin": "git",
+    "source": "git-2.56.1.tar.xz",
+    "archive_path": "git-2.56.1/COPYING",
+    "file": "git/61b657e0b852-5b2198d1645f-COPYING",
+    "sha256": "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e"
+  },
+  {
+    "origin": "git",
+    "source": "git-2.56.1.tar.xz",
+    "archive_path": "git-2.56.1/reftable/LICENSE",
+    "file": "git/61b657e0b852-8aa118e56e55-LICENSE",
+    "sha256": "8aa118e56e554e9086beb82494e8044d0856d5eb0b162a9061f3553a58f04d67"
+  },
+  {
+    "origin": "git",
+    "source": "git-2.56.1.tar.xz",
+    "archive_path": "git-2.56.1/sha1dc/LICENSE.txt",
+    "file": "git/61b657e0b852-9daac99c665d-LICENSE.txt",
+    "sha256": "9daac99c665ddc38fde6d7c91b9173c112d5e6c6e7e5f7d8bb8747c630efc83d"
+  },
+  {
+    "origin": "libeconf",
+    "source": "libeconf-0.8.8.tar.gz",
+    "archive_path": "libeconf-0.8.8/LICENSE",
+    "file": "libeconf/08202f5eca45-3a7fd6053240-LICENSE",
+    "sha256": "3a7fd605324017e976e0742ed641c308adce809486db6f219b038e73da5e1e52"
+  },
+  {
+    "origin": "libffi",
+    "source": "libffi-3.8.3.tar.gz",
+    "archive_path": "libffi-3.8.3/LICENSE-BUILDTOOLS",
+    "file": "libffi/893b89cb647e-e67978cd1881-LICENSE-BUILDTOOLS",
+    "sha256": "e67978cd18816c0cb7d29aaaacde7b7447402c2fb321a051698890a8eaedda94"
+  },
+  {
+    "origin": "libffi",
+    "source": "libffi-3.8.3.tar.gz",
+    "archive_path": "libffi-3.8.3/LICENSE",
+    "file": "libffi/893b89cb647e-17b64dc60f3b-LICENSE",
+    "sha256": "17b64dc60f3b6897a60f971e288b973f655c2edcdf08b25f3c3dd5549857881c"
+  },
+  {
+    "origin": "libidn2",
+    "source": "libidn2-2.3.8.tar.gz",
+    "archive_path": "libidn2-2.3.8/COPYING",
+    "file": "libidn2/4d8427c0f115-3972dc9744f6-COPYING",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "origin": "libidn2",
+    "source": "libidn2-2.3.8.tar.gz",
+    "archive_path": "libidn2-2.3.8/COPYING.LESSERv3",
+    "file": "libidn2/4d8427c0f115-e3a994d82e64-COPYING.LESSERv3",
+    "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+  },
+  {
+    "origin": "libidn2",
+    "source": "libidn2-2.3.8.tar.gz",
+    "archive_path": "libidn2-2.3.8/COPYING.unicode",
+    "file": "libidn2/4d8427c0f115-01d621eef165-COPYING.unicode",
+    "sha256": "01d621eef165cf4d3d3dbb737aa0699178d94c6f18cf87e9dde6db3ca7790f46"
+  },
+  {
+    "origin": "libpsl",
+    "source": "libpsl-0.21.5.tar.gz",
+    "archive_path": "libpsl-0.21.5/src/LICENSE.chromium",
+    "file": "libpsl/c14d575cecc0-1d7f52747a91-LICENSE.chromium",
+    "sha256": "1d7f52747a9169751cdf2641a8299c0098e9ecdf9429296ffd55bdb14c9ed5b3"
+  },
+  {
+    "origin": "libpsl",
+    "source": "libpsl-0.21.5.tar.gz",
+    "archive_path": "libpsl-0.21.5/COPYING",
+    "file": "libpsl/c14d575cecc0-322392e6001b-COPYING",
+    "sha256": "322392e6001b2b3b0fca705dc9f11f26e12441188ecde50eb1d22909980b2925"
+  },
+  {
+    "origin": "libpsl",
+    "source": "libpsl-0.21.5.tar.gz",
+    "archive_path": "libpsl-0.21.5/LICENSE",
+    "file": "libpsl/c14d575cecc0-322392e6001b-LICENSE",
+    "sha256": "322392e6001b2b3b0fca705dc9f11f26e12441188ecde50eb1d22909980b2925"
+  },
+  {
+    "origin": "libunistring",
+    "source": "libunistring-1.4.2.tar.xz",
+    "archive_path": "libunistring-1.4.2/COPYING.LIB",
+    "file": "libunistring/0215f7f40f42-a853c2ffec17-COPYING.LIB",
+    "sha256": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c"
+  },
+  {
+    "origin": "libunistring",
+    "source": "libunistring-1.4.2.tar.xz",
+    "archive_path": "libunistring-1.4.2/COPYING",
+    "file": "libunistring/0215f7f40f42-3972dc9744f6-COPYING",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "origin": "linux-lts",
+    "source": "linux-7.3.tar.xz",
+    "archive_path": "linux-7.3/COPYING",
+    "file": "linux-lts/14b99ea7cc2a-fb5a425bd3b3-COPYING",
+    "sha256": "fb5a425bd3b3cd6071a3a9aff9909a859e7c1158d54d32e07658398cd67eb6a0"
+  },
+  {
+    "origin": "mpdecimal",
+    "source": "mpdecimal-4.0.1.tar.gz",
+    "archive_path": "mpdecimal-4.0.1/COPYRIGHT.txt",
+    "file": "mpdecimal/431fa8ab90d6-dba079e24a02-COPYRIGHT.txt",
+    "sha256": "dba079e24a0286052f9f36a5e0b4f6cc95bc83ada657eb26bef8c0b6473f6512"
+  },
+  {
+    "origin": "mpdecimal",
+    "source": "mpdecimal-4.0.1.tar.gz",
+    "archive_path": "mpdecimal-4.0.1/doc/COPYRIGHT.txt",
+    "file": "mpdecimal/431fa8ab90d6-8d99282e76b6-COPYRIGHT.txt",
+    "sha256": "8d99282e76b6de2247323d6fe7cc45700872b9b761f9a644ba8db7c15a984c49"
+  },
+  {
+    "origin": "musl",
+    "source": "musl-1.2.6.tar.gz",
+    "archive_path": "musl-1.2.6/COPYRIGHT",
+    "file": "musl/1adad96eddb3-b870108ec5e7-COPYRIGHT",
+    "sha256": "b870108ec5e7790e9f9919064f1b9421d62d5f9b0e6c230c6adf7ea2da62e97b"
+  },
+  {
+    "origin": "ncurses",
+    "source": "ncurses-6.6-20261114.tgz",
+    "archive_path": "ncurses-6.6-20261114/COPYING",
+    "file": "ncurses/5bb8693961b0-a85ca5bef8ce-COPYING",
+    "sha256": "a85ca5bef8ce71f013bc5f4306c681881b248450f3b63722589891f0b69ea52d"
+  },
+  {
+    "origin": "nghttp2",
+    "source": "nghttp2-1.71.0.tar.xz",
+    "archive_path": "nghttp2-1.71.0/COPYING",
+    "file": "nghttp2/3e8702d86ce7-6b94f3abc1aa-COPYING",
+    "sha256": "6b94f3abc1aabd0c72a7c7d92a77f79dda7c8a0cb3df839a97890b4116a2de2a"
+  },
+  {
+    "origin": "openssl",
+    "source": "openssl-3.5.10.tar.gz",
+    "archive_path": "openssl-3.5.10/LICENSE.txt",
+    "file": "openssl/49493c3a39e4-7d5450cb2d14-LICENSE.txt",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+  },
+  {
+    "origin": "pax-utils",
+    "source": "pax-utils-1.3.11.tar.xz",
+    "archive_path": "pax-utils-1.3.11/COPYING",
+    "file": "pax-utils/c4c437c89735-e6d6a009505e-COPYING",
+    "sha256": "e6d6a009505e345fe949e1310334fcb0747f28dae2856759de102ab66b722cb4"
+  },
+  {
+    "origin": "pcre2",
+    "source": "pcre2-10.49.tar.bz2",
+    "archive_path": "pcre2-10.49/COPYING",
+    "file": "pcre2/eb8351788a47-99272c55f3dc-COPYING",
+    "sha256": "99272c55f3dcfa07a8a7e15a5c1a33096e4727de74241d65fa049fccfdd59507"
+  },
+  {
+    "origin": "pcre2",
+    "source": "pcre2-10.49.tar.bz2",
+    "archive_path": "pcre2-10.49/cmake/COPYING-CMAKE-SCRIPTS",
+    "file": "pcre2/eb8351788a47-c666ec2313db-COPYING-CMAKE-SCRIPTS",
+    "sha256": "c666ec2313dba24523ccad88f4c04ea4b24fad6545263a35b1d4ab2b08efe50a"
+  },
+  {
+    "origin": "pcre2",
+    "source": "pcre2-10.49.tar.bz2",
+    "archive_path": "pcre2-10.49/LICENCE.md",
+    "file": "pcre2/eb8351788a47-197d8a73ffee-LICENCE.md",
+    "sha256": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811"
+  },
+  {
+    "origin": "python3",
+    "source": "Python-3.14.11.tar.xz",
+    "archive_path": "Python-3.14.11/Doc/copyright.rst",
+    "file": "python3/73312fae8029-f2c1d0944662-copyright.rst",
+    "sha256": "f2c1d094466270ed41fc4dd2904d91b34d58cbb5033403b2de5cc153aba8e608"
+  },
+  {
+    "origin": "python3",
+    "source": "Python-3.14.11.tar.xz",
+    "archive_path": "Python-3.14.11/Doc/license.rst",
+    "file": "python3/73312fae8029-8a7329b25131-license.rst",
+    "sha256": "8a7329b25131f64b2bea284155f0824876b1af9f4a2f970e6335751d97dfa6dd"
+  },
+  {
+    "origin": "python3",
+    "source": "Python-3.14.11.tar.xz",
+    "archive_path": "Python-3.14.11/LICENSE",
+    "file": "python3/73312fae8029-b0e25a78cffb-LICENSE",
+    "sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231"
+  },
+  {
+    "origin": "readline",
+    "source": "readline-8.3.tar.gz",
+    "archive_path": "readline-8.3/COPYING",
+    "file": "readline/513002753dcf-8ceb4b9ee5ad-COPYING",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "origin": "skalibs",
+    "source": "skalibs-2.16.0.0.tar.gz",
+    "archive_path": "skalibs-2.16.0.0/COPYING",
+    "file": "skalibs/1eb8d49b22ef-26bee3a3c78a-COPYING",
+    "sha256": "26bee3a3c78ae6a29c81c18832cadb1a4433cf8a786624312f11667d93fcce41"
+  },
+  {
+    "origin": "skalibs",
+    "source": "skalibs-2.16.0.0.tar.gz",
+    "archive_path": "skalibs-2.16.0.0/doc/license.html",
+    "file": "skalibs/1eb8d49b22ef-0fbcab5d2307-license.html",
+    "sha256": "0fbcab5d23077abf02c9f517f7768e50135ca850fbeb8bd179764af2a1429327"
+  },
+  {
+    "origin": "sqlite",
+    "source": "sqlite-autoconf-3540100.tar.gz",
+    "archive_path": "sqlite-autoconf-3540100/autosetup/LICENSE",
+    "file": "sqlite/3df4348f54f5-679b9208e67d-LICENSE",
+    "sha256": "679b9208e67df09977456d1d2ae4d885b9badf02c47b45a28cf95ee27c14cb18"
+  },
+  {
+    "origin": "sqlite",
+    "source": "sqlite-autoconf-3540100.tar.gz",
+    "archive_path": "sqlite-autoconf-3540100/tea/license.terms",
+    "file": "sqlite/3df4348f54f5-66e056b6e868-license.terms",
+    "sha256": "66e056b6e8687f32af30d5187611b98b12a8f46f07aaf62f43585f276e8f0ac9"
+  },
+  {
+    "origin": "sqlite",
+    "source": "sqlite-src-3540100.zip",
+    "archive_path": "sqlite-src-3540100/LICENSE.md",
+    "file": "sqlite/1c728b93da22-ee6af51062b3-LICENSE.md",
+    "sha256": "ee6af51062b30d532991face5164136ae6f84e265ecf8abe89dc69dac45ca1e7"
+  },
+  {
+    "origin": "sqlite",
+    "source": "sqlite-src-3540100.zip",
+    "archive_path": "sqlite-src-3540100/autosetup/LICENSE",
+    "file": "sqlite/1c728b93da22-679b9208e67d-LICENSE",
+    "sha256": "679b9208e67df09977456d1d2ae4d885b9badf02c47b45a28cf95ee27c14cb18"
+  },
+  {
+    "origin": "util-linux",
+    "source": "util-linux-2.42.4.tar.xz",
+    "archive_path": "util-linux-2.42.4/libblkid/COPYING",
+    "file": "util-linux/3aea9ebd835b-f03b01c1251b-COPYING",
+    "sha256": "f03b01c1251bc3bfee959aea99ed7906a0b08a2ff132d55a1ece18ee573a52a1"
+  },
+  {
+    "origin": "util-linux",
+    "source": "util-linux-2.42.4.tar.xz",
+    "archive_path": "util-linux-2.42.4/libfdisk/COPYING",
+    "file": "util-linux/3aea9ebd835b-f03b01c1251b-COPYING",
+    "sha256": "f03b01c1251bc3bfee959aea99ed7906a0b08a2ff132d55a1ece18ee573a52a1"
+  },
+  {
+    "origin": "util-linux",
+    "source": "util-linux-2.42.4.tar.xz",
+    "archive_path": "util-linux-2.42.4/liblastlog2/COPYING",
+    "file": "util-linux/3aea9ebd835b-d0a359f02d74-COPYING",
+    "sha256": "d0a359f02d74adc85263c88a1f2e9911e96619fef67067e832ef7936b0606863"
+  },
+  {
+    "origin": "util-linux",
+    "source": "util-linux-2.42.4.tar.xz",
+    "archive_path": "util-linux-2.42.4/libmount/COPYING",
+    "file": "util-linux/3aea9ebd835b-5f12c2408a84-COPYING",
+    "sha256": "5f12c2408a84be40fbff8ad7e281aa4e884fb92ee3f9a61aedf886a9503d3500"
+  },
+  {
+    "origin": "util-linux",
+    "source": "util-linux-2.42.4.tar.xz",
+    "archive_path": "util-linux-2.42.4/libsmartcols/COPYING",
+    "file": "util-linux/3aea9ebd835b-f03b01c1251b-COPYING",
+    "sha256": "f03b01c1251bc3bfee959aea99ed7906a0b08a2ff132d55a1ece18ee573a52a1"
+  },
+  {
+    "origin": "util-linux",
+    "source": "util-linux-2.42.4.tar.xz",
+    "archive_path": "util-linux-2.42.4/libuuid/COPYING",
+    "file": "util-linux/3aea9ebd835b-5068749ee9c2-COPYING",
+    "sha256": "5068749ee9c2f2c545af4a4de9fde3c39dc8d90af47cc0b3a42700116f9b7e71"
+  },
+  {
+    "origin": "util-linux",
+    "source": "util-linux-2.42.4.tar.xz",
+    "archive_path": "util-linux-2.42.4/pam_lastlog2/COPYING",
+    "file": "util-linux/3aea9ebd835b-d0a359f02d74-COPYING",
+    "sha256": "d0a359f02d74adc85263c88a1f2e9911e96619fef67067e832ef7936b0606863"
+  },
+  {
+    "origin": "util-linux",
+    "source": "util-linux-2.42.4.tar.xz",
+    "archive_path": "util-linux-2.42.4/COPYING",
+    "file": "util-linux/3aea9ebd835b-8177f9751321-COPYING",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "origin": "utmps",
+    "source": "utmps-0.1.3.4.tar.gz",
+    "archive_path": "utmps-0.1.3.4/COPYING",
+    "file": "utmps/e0878a69fb6c-babe23e98a17-COPYING",
+    "sha256": "babe23e98a17858e1a8163a1f223848842f1cc2939ef69c91dbdec294f77ea6e"
+  },
+  {
+    "origin": "xz",
+    "source": "xz-5.8.5.tar.gz",
+    "archive_path": "xz-5.8.5/COPYING",
+    "file": "xz/7b1f6439cf69-616a3ad264ce-COPYING",
+    "sha256": "616a3ad264ce29b8f1cb97e53037b139d406899ca8d1f799651e17bfa09830b8"
+  },
+  {
+    "origin": "xz",
+    "source": "xz-5.8.5.tar.gz",
+    "archive_path": "xz-5.8.5/COPYING.0BSD",
+    "file": "xz/7b1f6439cf69-0b01625d8539-COPYING.0BSD",
+    "sha256": "0b01625d853911cd0e2e088dcfb743261034a091bb379246cb25a14cc4c74bf1"
+  },
+  {
+    "origin": "xz",
+    "source": "xz-5.8.5.tar.gz",
+    "archive_path": "xz-5.8.5/COPYING.GPLv2",
+    "file": "xz/7b1f6439cf69-edaef632cbb6-COPYING.GPLv2",
+    "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+  },
+  {
+    "origin": "xz",
+    "source": "xz-5.8.5.tar.gz",
+    "archive_path": "xz-5.8.5/COPYING.GPLv3",
+    "file": "xz/7b1f6439cf69-3972dc9744f6-COPYING.GPLv3",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "origin": "xz",
+    "source": "xz-5.8.5.tar.gz",
+    "archive_path": "xz-5.8.5/COPYING.LGPLv2.1",
+    "file": "xz/7b1f6439cf69-20e50fe7aae3-COPYING.LGPLv2.1",
+    "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+  },
+  {
+    "origin": "xz",
+    "source": "xz-5.8.5.tar.gz",
+    "archive_path": "xz-5.8.5/build-aux/license-check.sh",
+    "file": "xz/7b1f6439cf69-2b3fa1d23cb2-license-check.sh",
+    "sha256": "2b3fa1d23cb2ab084f3d919908159473cc0e1eed059d106e2a2857c0ec8af98a"
+  },
+  {
+    "origin": "zlib",
+    "source": "zlib-1.4.tar.gz",
+    "archive_path": "zlib-1.4/LICENSE",
+    "file": "zlib/13f02285da85-e32ff4e00d9d-LICENSE",
+    "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+  },
+  {
+    "origin": "zstd",
+    "source": "zstd-1.6.0.tar.gz",
+    "archive_path": "zstd-1.6.0/COPYING",
+    "file": "zstd/da2c039eae10-f9c375a1be4a-COPYING",
+    "sha256": "f9c375a1be4a41f7b70301dd83c91cb89e41567478859b77eef375a52d782505"
+  },
+  {
+    "origin": "zstd",
+    "source": "zstd-1.6.0.tar.gz",
+    "archive_path": "zstd-1.6.0/LICENSE",
+    "file": "zstd/da2c039eae10-705526649763-LICENSE",
+    "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+  }
+]
