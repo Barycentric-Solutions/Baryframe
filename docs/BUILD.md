@@ -2,7 +2,7 @@
 
 This is the original application source for the December 23, 2026 Windows alpha, plus the installer bootstrap and packaging recipe. It is source-available under [PolyForm Noncommercial 1.0.0](../LICENSE), not an OSI-approved open-source license. Third-party components retain their own terms.
 
-The 113 application files (Cargo.toml, Cargo.lock, src/) are unchanged from the shipped source archive, SHA-256 f7cddfce763561d232858743c37b82eb8ad00fd6a8cf160d407f537fd79e2d4a. [SOURCE-SHA256SUMS.txt](../SOURCE-SHA256SUMS.txt) pins each original file. The two R9 executables were freshly rebuilt on December 24 with a new Cargo target directory and the exact pinned Ubuntu toolchain; both hashes matched the published binaries. This is a verified same-toolchain rebuild, not a guarantee that other compilers, operating systems or installation packages produce identical bytes.
+The 113 application files (Cargo.toml, Cargo.lock, src/) are unchanged from the shipped source archive, SHA-256 f7cddfce763561d232858743c37b82eb8ad00fd6a8cf160d407f537fd79e2d4a. [SOURCE-SHA256SUMS.txt](../SOURCE-SHA256SUMS.txt) pins each original file. The separate [SOURCE-PACKAGE-SHA256SUMS.txt](../SOURCE-PACKAGE-SHA256SUMS.txt) covers the full source publication snapshot, including the installer and documentation (excluding the manifest itself). The two R9 executables were freshly rebuilt on December 24 with a new Cargo target directory and the exact pinned Ubuntu toolchain; both hashes matched the published binaries. This is a verified same-toolchain rebuild, not a guarantee that other compilers, operating systems or installation packages produce identical bytes.
 
 ## 1. Build the desktop and CLI
 
@@ -48,7 +48,7 @@ sha256sum -c "$REPO/docs/ALPHA-BINARY-SHA256SUMS.txt"
 
 If your hashes differ, do not claim equivalence with the distributed executables. Differences may be caused by toolchain or environment variations. Inspect the source, build logs, locked dependency checksums and actual binary imports. Use your own build if you prefer.
 
-The original Cargo package name is freehand for historical compatibility; the shipped binary names are baryframe.exe and baryframe-cli.exe. The platform-specific desktop and CLI are Windows x64.
+Baryframe is a Rust port of its author's own earlier Python harness, internally named FreeHand before the rename. The Cargo package name and legacy FreeHand identifiers are retained for historical compatibility; they do not refer to Microsoft Research's independently developed Freehand. The Python reference and port-generation harness are excluded from this snapshot. The shipped binary names are baryframe.exe and baryframe-cli.exe. The platform-specific desktop and CLI are Windows x64.
 
 ## 2. Run your own build without executing the distributed installer
 
@@ -85,4 +85,4 @@ The original installer is unsigned. A rebuilt installer is not automatically tru
 
 ## Scope
 
-The alpha source includes the desktop, CLI, provider adapters, guest-side helper assets, synthetic protocol fixtures, and installer source. It does not include development history, user data, credentials, provider client binaries, benchmark workspaces, HPAM, or future runtime development. Tests and proof claims have the limits stated in the release notes. Report security issues privately rather than including private data or exploit payloads in public issues.
+The alpha source includes the desktop, CLI, provider adapters, guest-side helper assets, scrubbed real-client protocol recordings and synthetic fixtures, and installer source. It does not include development history, user data, credentials, provider client binaries, benchmark workspaces, unrelated private research or future runtime development. The separate guest Project CLIs tool image and its external source/cli_runner.py helper used by non-Claude Project CLI routes are not included in this alpha release; building the native app and CLI does not require them. Tests and proof claims have the limits stated in the release notes. Report security issues privately rather than including private data or exploit payloads in public issues.
