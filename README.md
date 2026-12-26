@@ -82,6 +82,8 @@ Guest networking is off by default. If you use a cloud model, the Windows host s
 
 ## Early benchmark: matched task passes at lower token spend
 
+See the [full benchmark results, trial-level tables, and methodology](benchmarks/README.md) for the later repeated Max trials and High/XHigh pilot.
+
 I ran an earlier Baryframe build once on a five-task Terminal-Bench adaptation, with Claude Opus 5.5 (Extra High effort) under 96-step / 20-minute per-task caps. It passed 2 of 5 tasks (66/77 underlying checks) in 46m 47s of total agent time, and read 91.8% of its 6.38M input tokens from prompt cache:
 
 | Task | Baryframe (Extra High, 1 run) | Claude Code (Max, 5-run avg) | Omnara (Max, 3-run avg) |

@@ -1,0 +1,26 @@
+index,trial,task,grade,grade_match,passed,total,sec,wall,fresh,out,read,write,requests,steps,tools,clean,model,effort,billing,dispatch_match,partial,native_match,cap,partial_frames,provenance
+0,1,session-window-debug,UNSCORED,True,,,1229.625,1232.8439999999828,8,128441,8392,6815,4,5,4,True,claude-opus-5-5,max,subscription,True,True,,True,1,frozen local R9 Max trial receipt
+1,1,sound-change-cascade,PASS,True,7.0,7.0,2862.341,2865.2339999999967,100,148134,4345604,196459,50,50,49,True,claude-opus-5-5,max,subscription,True,False,,False,0,frozen local R9 Max trial receipt
+2,1,ontology-kg-querying,FAIL,True,10.0,12.0,2122.867,2125.3589999999967,182,213009,10481710,488195,91,106,105,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+3,1,fin-saccr-rwa,PASS,True,24.0,24.0,1150.415,1152.9070000000063,42,131483,2011272,160091,21,23,22,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+4,1,cargo-flight-dispatch,FAIL,True,19.0,27.0,1365.789,1368.4060000000172,26,150835,1033196,173640,13,15,14,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+5,2,session-window-debug,FAIL,True,6.0,7.0,4012.717,4016.0160000000033,102,412331,3724288,461754,51,57,56,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+6,2,sound-change-cascade,PASS,True,7.0,7.0,2062.933,2065.704000000027,104,151811,5625302,195732,52,52,51,True,claude-opus-5-5,max,subscription,True,False,,False,0,frozen local R9 Max trial receipt
+7,2,ontology-kg-querying,FAIL,True,10.0,12.0,1986.069,1989.3280000000375,250,179258,8211514,517489,125,135,134,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+8,2,fin-saccr-rwa,PASS,True,24.0,24.0,1256.189,1259.4529999999795,36,144250,1487095,170303,18,18,17,True,claude-opus-5-5,max,subscription,True,False,,False,0,frozen local R9 Max trial receipt
+9,2,cargo-flight-dispatch,FAIL,True,19.0,27.0,923.163,926.375,34,101072,1262437,125602,17,20,19,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+10,3,session-window-debug,FAIL,True,6.0,7.0,3293.56,3296.844000000041,56,329089,1064132,374386,28,31,30,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+11,3,sound-change-cascade,PASS,True,7.0,7.0,2459.253,2462.234999999986,110,160537,4139200,213048,55,55,54,True,claude-opus-5-5,max,subscription,True,False,,False,0,frozen local R9 Max trial receipt
+12,3,ontology-kg-querying,FAIL,True,10.0,12.0,2662.129,2665.2969999999623,308,256410,11022599,696971,154,157,156,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+13,3,fin-saccr-rwa,PASS,True,24.0,24.0,1717.316,1720.0629999999655,52,193372,1964897,241097,26,26,25,True,claude-opus-5-5,max,subscription,True,False,,False,0,frozen local R9 Max trial receipt
+14,3,cargo-flight-dispatch,FAIL,True,19.0,27.0,1542.701,1545.2970000000205,58,169721,1602007,227610,29,38,37,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+15,4,session-window-debug,UNSCORED,True,,,1328.876,1331.9220000000205,12,136764,32680,16495,6,7,6,True,claude-opus-5-5,max,subscription,True,True,,True,1,frozen local R9 Max trial receipt
+16,4,sound-change-cascade,PASS,True,7.0,7.0,2374.355,2376.9529999999795,86,138586,4193111,184986,43,43,42,True,claude-opus-5-5,max,subscription,True,False,,False,0,frozen local R9 Max trial receipt
+17,4,ontology-kg-querying,FAIL,True,10.0,12.0,2637.645,2640.25,314,227359,13145411,594916,157,163,162,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+18,4,fin-saccr-rwa,PASS,True,24.0,24.0,1555.891,1559.1880000000235,36,178350,1025724,197388,18,20,19,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+19,4,cargo-flight-dispatch,FAIL,True,19.0,27.0,1029.27,1031.9380000000235,44,112417,1809367,139259,22,24,23,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+20,5,session-window-debug,UNSCORED,True,,,1404.338,1407.25,12,146860,43603,28643,6,8,7,True,claude-opus-5-5,max,subscription,True,True,,True,1,frozen local R9 Max trial receipt
+21,5,sound-change-cascade,PASS,True,7.0,7.0,1639.795,1642.4679999999937,76,130112,2135559,179157,38,38,37,True,claude-opus-5-5,max,subscription,True,False,,False,0,frozen local R9 Max trial receipt
+22,5,ontology-kg-querying,FAIL,True,10.0,12.0,1615.505,1618.1410000000033,174,161536,9718069,401004,87,96,95,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt
+23,5,fin-saccr-rwa,PASS,True,24.0,24.0,1541.71,1544.4219999999625,50,175298,1390776,203954,25,25,24,True,claude-opus-5-5,max,subscription,True,False,,False,0,frozen local R9 Max trial receipt
+24,5,cargo-flight-dispatch,FAIL,True,19.0,27.0,1500.103,1503.1720000000205,66,162298,1977802,230028,33,41,40,True,claude-opus-5-5,max,subscription,True,True,True,False,0,frozen local R9 Max trial receipt

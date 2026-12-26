@@ -1,0 +1,16 @@
+route,model,effort,task,grade,passed,total,agent_seconds_exact,agent_minutes_rounded,estimated_usd,tools,note,provenance
+subscription,Opus 5.5,High,session-window-debug,FAIL,6,7,,2.7,0.519,,rounded report,frozen local engineering report
+subscription,Opus 5.5,High,sound-change-cascade,PASS,7,7,,7.21,1.333,,rounded report,frozen local engineering report
+subscription,Opus 5.5,High,ontology-kg-querying,FAIL,10,12,,12.96,4.645,,rounded report; usage partial flag unresolved,frozen local engineering report
+subscription,Opus 5.5,High,fin-saccr-rwa,FAIL,22,24,,4.66,1.047,,rounded report,frozen local engineering report
+subscription,Opus 5.5,High,cargo-flight-dispatch,FAIL,19,27,,3.3,0.715,,rounded report,frozen local engineering report
+subscription,Opus 5.5,XHigh,session-window-debug,FAIL,6,7,696.04,,2.079,,matched input/prompt diagnostic,frozen local engineering report
+subscription,Opus 5.5,XHigh,sound-change-cascade,UNSCORED,,,,15.01,2.932,34,"adapter interrupt, 35 steps; usage partial",frozen local engineering report
+Anthropic API,Opus 5.5,XHigh,session-window-debug,FAIL,6,7,3422.207,,8.052542,18,direct route; spend estimate,frozen local engineering report
+Anthropic API,Opus 5.5,XHigh,sound-change-cascade,PASS,7,7,2828.777,,5.7724024,45,direct route; spend estimate,frozen local engineering report
+Anthropic API,Opus 5.5,XHigh,ontology-kg-querying,UNSCORED,,,1187.307,,5.737114,55,budget stop,frozen local engineering report
+Bedrock API,Ergo 1.0,default,session-window-debug,UNSCORED,,,285.168,,0.31912204,13,"original 16,384 cap; three consecutive output-limit events",frozen local engineering report
+Bedrock API,Ergo 1.0,default,session-window-debug,FAIL,4,7,1963.226,,2.02180234,58,"corrected 128,000 limit",frozen local engineering report
+Bedrock API,Ergo 1.0,default,sound-change-cascade,FAIL,6,7,3139.454,,4.00501055,242,"corrected 128,000 limit",frozen local engineering report
+Bedrock API,Ergo 1.0,default,ontology-kg-querying,FAIL,9,12,993.473,,1.38250442,70,"corrected 128,000 limit",frozen local engineering report
+Bedrock API,Ergo 1.0,default,fin-saccr-rwa,UNSCORED,,,284.458,,0.32827641,11,"corrected 128,000 limit; budget stop",frozen local engineering report
