@@ -8,7 +8,9 @@ By Barycentric Solutions | Public Windows alpha
 
 **Works on Windows 11 Home x64:** uses Windows Hypervisor Platform (WHPX); Windows Pro and Hyper-V Manager are not required.
 
-**[Download Baryframe Alpha: Codex compatibility update](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat)** (December 24, 2026). [Original R9 alpha](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9).
+[![Download Baryframe Alpha for Windows](https://img.shields.io/badge/Download-Baryframe_Alpha_for_Windows-2ea44f?style=for-the-badge&logo=windows)](https://github.com/Barycentric-Solutions/Baryframe/releases/download/alpha-2026-12-24-codex-compat/Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe)
+
+**Free public alpha** (December 24, 2026, Codex compatibility update). Unsigned installer — verify against the [release SHA-256 checksums](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat). [Original R9 alpha](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9).
 
 [User guide](docs/USER-GUIDE.md) | [CLI guide](README-CLI.md) | [Agent integration](docs/integration/README.md) | [Agent skill](docs/integration/skills/baryframe/SKILL.md) | [Build from source](docs/BUILD.md)
 
