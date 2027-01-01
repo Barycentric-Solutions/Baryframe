@@ -1,112 +1,229 @@
-# Baryframe
+<p align="center">
+  <img src="docs/assets/baryframe-next-alpha-workstation.jpg" alt="Baryframe workstation — pinned multi-project tabs, ~200-token Linux micro-VM shell loop, read-only ext4 evidence mounts, and SHA-256 digest-held scheduled managers (Next alpha v4.2 UI preview — synthetic fixture)" width="100%" />
+  <br />
+  <sub><em>Next alpha UI preview (synthetic fixture, not the shipped alpha UI). Current alpha builds ship the native Windows desktop + CLI runtime.</em></sub>
+</p>
 
-**Claude Code and Codex inside a Linux VM on Windows. One shell tool. ~200-token prompt. No Docker, no WSL.**
+<h1 align="center">Baryframe</h1>
 
-A Windows coding-agent harness I built to spend less on long build, test, and debug loops — without handing an agent my host machine.
+<p align="center">
+  <strong>Persistent multi-model agent orchestration inside per-project Linux micro-VMs. Fire-and-forget.</strong>
+</p>
 
-By Barycentric Solutions | Public Windows alpha
+<p align="center">
+  <a href="https://github.com/Barycentric-Solutions/Baryframe/releases"><img src="https://img.shields.io/badge/release-alpha%20Dec%2024%202026-E2B44B?style=flat-square&labelColor=131E22" alt="Alpha Release" /></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/platform-Windows%2011%20x64%20(Home%20%26%20Pro)-86B2B8?style=flat-square&labelColor=131E22" alt="Windows 11 x64 Home & Pro" /></a>
+  <a href="https://polyformproject.org/licenses/noncommercial/1.0.0"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-F2E6CE?style=flat-square&labelColor=131E22" alt="PolyForm Noncommercial 1.0.0" /></a>
+</p>
 
-**Works on Windows 11 Home x64:** uses Windows Hypervisor Platform (WHPX); Windows Pro and Hyper-V Manager are not required.
+<p align="center">
+  <a href="#see-it-run">See It Run</a> ·
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#isolation-boundary--what-it-isnt">Isolation Boundary</a> ·
+  <a href="#how-it-compares">How It Compares</a> ·
+  <a href="#skeptic-faq">Skeptic FAQ</a> ·
+  <a href="https://github.com/Barycentric-Solutions/Baryframe/wiki">Wiki</a>
+</p>
 
-[![Download Baryframe Alpha for Windows](https://img.shields.io/badge/Download-Baryframe_Alpha_for_Windows-2ea44f?style=for-the-badge&logo=windows)](https://github.com/Barycentric-Solutions/Baryframe/releases/download/alpha-2026-12-24-codex-compat/Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe)
+<p align="center">
+  <a href="https://github.com/Barycentric-Solutions/Baryframe/releases/download/alpha-2026-12-24-codex-compat/Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe"><strong>⬇ Download Baryframe for Windows 11 x64 (Free Noncommercial Alpha)</strong></a>
+  <br />
+  <sub><strong>Works on Windows 11 Home &amp; Pro</strong> via Windows Hypervisor Platform (WHPX) — no Hyper-V Manager, no Docker Desktop, no WSL2.</sub>
+  <br />
+  <sub>Unsigned alpha installer: verify against <code>RELEASE-SHA256SUMS.txt</code> on the <a href="https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat">release page</a> before running (SmartScreen will prompt <em>More info → Run anyway</em>). Source is public in this repository under PolyForm Noncommercial 1.0.0 (source-available, not OSI open source); release binaries are distributed alongside it.</sub>
+</p>
 
-**Free public alpha** (December 24, 2026, Codex compatibility update). Unsigned installer — verify against the [release SHA-256 checksums](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat). [Original R9 alpha](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-23-r9).
+---
 
-[User guide](docs/USER-GUIDE.md) | [CLI guide](README-CLI.md) | [Agent integration](docs/integration/README.md) | [Agent skill](docs/integration/skills/baryframe/SKILL.md) | [Build from source](docs/BUILD.md)
+### Why Baryframe
 
-<!-- Demo GIF/screenshot goes here: agent running tests in the VM, network/host access failing, tests passing. -->
+Standard coding-agent loops on Windows force a bad trade-off: click *Approve* on every shell command all afternoon, or hand an unconstrained agent PowerShell and your host filesystem—while multi-tool prompt bloat burns tokens and causes frontier models to lose the plot mid-run.
 
-## Run a coding agent in a VM on Windows — without Docker
+* **Delegate across multiple projects at once without babysitting** (four in parallel in my own daily use): Each project runs inside its own WHPX/QEMU Linux micro-VM (`raw` sparse `ext4` disk, configurable RAM/vCPU, network **off** by default; VMs boot, wake, and sleep automatically).
+* **Stay sharp on long runs (~200-token inner loop):** Baryframe's own builder prefix is ~200 tokens over a single shell tool in real Linux userspace (`bash`, `python3`, `git`), paired with mid-turn compaction, owner-pinned briefs, and optional self-written session compaction summaries.
+* **Scheduled managers that fail closed on drift (private beta / next alpha):** Scheduled Project Managers plan and delegate background worker runs—and immediately enter `[HELD]` if model, prompt, budget, or attachment terms change, blocking execution until a human re-authorizes the full 64-character SHA-256 digest.
+* **Multi-model, provider-agnostic:** Route turns through your existing signed-in **Claude Code** or **Codex** CLI, **AWS Bedrock**, direct API keys (**Anthropic**, **OpenAI**, **Google Gemini**), or a local model server.
 
-| | Baryframe | Agent on your host | Docker | WSL2 |
-| --- | --- | --- | --- | --- |
-| Where commands run | Per-project Linux micro-VM | Your Windows machine | Container, host kernel | Linux VM, Windows drives usually mounted |
-| Host filesystem | No shell or filesystem mounts by default | Full access | Whatever you mount | `/mnt/c` by default |
-| Networking | Guest networking off by default | On | On unless you configure it off | On |
-| Tool / prompt overhead | One `shell` tool, ~200-token base prompt | The client's full tool schema and prompt prefix | The client's full tool schema and prompt prefix | The client's full tool schema and prompt prefix |
-| Setup | Installer includes the VM runtime | Nothing to install | Docker Desktop + image upkeep | Distro + Linux-side tooling upkeep |
+---
 
-## Trust snapshot
+## See It Run
 
-- **Unsigned alpha.** Windows SmartScreen may warn about an unknown publisher. Compare the download to the published SHA-256 — a match verifies file integrity, not publisher identity. Do not disable security protections.
-- **Source-available alpha.** Inspect the exact released application and installer source or [build it yourself](docs/BUILD.md). The original code is licensed under PolyForm Noncommercial 1.0.0; third-party runtime sources, notices, and checksums remain separate.
-- **What the VM does and doesn't protect.** Guest networking is off by default and commands run in the guest, not on your host. If you use a cloud model, the host still sends conversation context and tool output to that provider — VM isolation protects your machine, it doesn't give you cloud inference privacy.
-- **Tested:** Windows 11 x64. Windows 10 x64 intended but unverified. No ARM64 support claimed.
+> **Walkthrough video & 60s replay GIF:** *Planned with the next-alpha walkthrough package. Until then, inspect a dry-run scheduled manager preview below (private beta / next alpha) or run the 3-step read-only evidence check on a disposable fixture.*
 
-The self-contained installer includes the native Rust desktop, headless CLI, isolated Linux runtime, and optional agent integration examples. Provider clients are not bundled; bring your own compatible official client or API connection. The matching third-party runtime source archive, component notices, release notes and SHA-256 checksums are supplied alongside the release. The exact alpha application and installer source is also available in this repository, with [build instructions and source/binary hashes](docs/BUILD.md).
+### Four Pieces, One Job Each
 
-**Unsigned alpha:** Windows SmartScreen may show an unknown/untrusted-publisher warning. Compare the download to the published SHA-256; a match verifies file integrity, not publisher identity. Do not disable security protections. Windows 11 x64 tested; Windows 10 x64 intended but unverified. No ARM64 support claimed.
+| Component | What It Does | Boundary Invariant |
+| :--- | :--- | :--- |
+| **Project Manager** *(private beta / next alpha)* | Scheduled or on-demand planner/judge (`Tools: None`—plans & evaluates in text) that delegates bounded turns to a Worker VM. | Held (`[HELD]`) until a human checks off the exact 64-character SHA-256 dry-run terms digest. |
+| **Worker VM** | Per-project WHPX/QEMU Linux micro-VM (`bash`, `python3`, `git`) with configurable RAM/vCPU and single-shell-tool inner loop. | No live host filesystem mounts (no `/mnt/c`), network disabled unless explicitly enabled per project, files imported in and reviewed on export. |
+| **Evidence Disk** | Separate read-only `ext4` block image mounted at `/evidence/*` inside the guest for repos, logs, specs, or audit fixtures. | Block-level read-only attachment; guest processes cannot mutate the evidence image or its host SHA-256 digest. |
+| **Ledger** | Single-line append-only JSONL turn journal (`desktop.lock` exclusive byte lock + `sync_all()` before dispatch). | Interrupted turns, SSH drops, or crashes record an aborted/unconfirmed state and require a new checkpoint—never blind replay of non-idempotent shell commands. |
 
-I really don't think a coding agent should need a 20-tool schema and a 30,000-token prompt prefix just to run tests, read a failure, and try again. So Baryframe gives the model one `shell` tool (~200-token base system prompt) and by default runs its commands inside an isolated Linux micro-VM on Windows Hypervisor Platform (WHPX/QEMU) — no Docker Desktop, no WSL2, and no shell or filesystem mounts on your Windows host.
+### Scheduled Manager Dry-Run Preview (Digest-Pinned, Private Beta / Next Alpha)
 
-Baryframe boots, wakes and sleeps per-project VMs automatically (with configurable RAM and vCPU sizing per workload), supports native cron for scheduled background turns, and can run parallel turns across separate chats and projects up to your machine's RAM and CPU capacity. You stay in charge of what goes in and what comes back.
+Before any scheduled manager or delegated worker can run, Baryframe generates a side-effect-free preview and locks authorization to its full 64-character SHA-256 digest:
 
-## Why I built it
+```text
+MANAGER TERMS PREVIEW (dry-run — nothing created or sent)
+Name:       regression-watch · Every 20 min ("Run offline test matrix & summarize regressions")
+Manager:    Claude Code · Sonnet · medium · 4 steps · 10m · Tools: None (plans & judges in text)
+Worker:     my-project · Claude Code · Opus · high · 320 MiB isolated Linux micro-VM (net off)
+Files:      Spec /specs/range-suite.md · Evidence /evidence/rfc9110-samples (read-only ext4)
+Full SHA-256: 61a6cd62168eb83d0ed824c2744a6032af4daaf98f01b153592350f347df6e9a  (example digest computed from the example terms above)
 
-My bet is that skills and structured wrappers belong on an outer orchestrator, while an inner-loop builder works faster and cheaper when you get out of its way. You can actually cut the cost of long inner loops with a tiny, cache-stable prompt prefix, return-path filtering that strips provider wrapper noise out of history, and append-only JSONL ledgers with pinned briefs that survive mid-run compaction.
+[ ] I authorize exactly these terms, matching the full SHA-256 digest above
+[ ] I authorize worker execution on my-project (320 MiB VM, Opus · high)
+```
 
-Guest networking is off by default. If you use a cloud model, the Windows host still sends the conversation context and tool output needed for each turn to that provider. The VM isolation protects your machine — it doesn't give you cloud inference privacy.
+### What Would You Hand Off?
 
-## What you could use it for
+1. **Risky refactors & dependency upgrades off-host:** Import a project snapshot into a 512 MiB no-network VM, let an Opus or Codex loop iterate through build/test failures unassisted, and inspect the exported archive before anything touches your Windows working tree.
+2. **Continuous read-only audits:** Attach production logs, regulatory filings, or a reference codebase as a read-only `/evidence/*` `ext4` disk and run scheduled extraction or invariant checks with zero write risk to the source material.
+3. **Parallel multi-model comparisons:** Run multiple isolated projects side-by-side—e.g., testing a parser migration under Claude Code in one VM while a scheduled Bedrock or Gemini manager watches test fixtures in another.
 
-- **Parallel build, test and fix loops.** Let multiple agent turns work through failing test suites, refactors, or heavy compiler builds in separate, appropriately sized Linux workspaces, while your main Windows checkout stays untouched.
-- **Trying risky patches away from your host.** Give an agent an unfamiliar repo, a dependency upgrade or a bounded change inside an offline VM, and then inspect what changed before anything touches your real working tree.
-- **Auditing and scheduled sweeps against pinned, read-only evidence.** Mount reference repos, logs or specs as read-only ext4 evidence disks, and use native cron plus subagents to run recurring drift checks, codebase maps, or verification queries without modifying the source.
-- **General-purpose batch work over local files.** Because the inner loop is a real Linux userspace (`bash`, Python, standard CLI tools) rather than a fixed IDE wrapper, the same airlock works beyond code patches — parsing messy filings or logs, running best-of-N experiments, or generating structured datasets and reports from staged inputs.
+---
 
-## Bring your own model
+## Quick Start
 
-- **Existing subscriptions.** Route turns through signed-in Claude Code or Codex CLI sessions where your Claude or ChatGPT plan permits, without taking on their built-in host tools or prompt overhead. Subscription and direct API billing stay separate.
-- **API keys and custom endpoints.** Connect Anthropic, OpenAI, Gemini, AWS Bedrock, or a compatible custom/saved HTTP endpoint. I've mostly exercised the current alpha with Claude Code subscriptions and AWS Bedrock — not every provider combination has been tested yet.
-- **Local models.** Point Baryframe at a local server (such as `llama-server`) over host loopback. Inference stays on your GPU while commands execute inside the offline guest VM. I've smoke-tested loopback connectivity, but end-to-end local coding runs haven't been benchmarked yet.
+### 1. Prerequisites (Check First)
 
-## What is available in the alpha
+* **OS:** Windows 11 x64 (**Home** or **Pro**). *Windows 10 x64 uses the same WHPX APIs but is currently unverified.*
+* **Platform features:** **Windows Hypervisor Platform (`WHPX`)** enabled (reboot completed, `hypervisorlaunchtype` not disabled by legacy third-party hypervisor tweaks) and **Windows OpenSSH Client** installed (`ssh.exe` on `PATH`).
+* **Model connection (bring at least one):**
+  * Signed-in **Claude Code** or **Codex** CLI on the host (*strict allowlisted CLI versions only—see release notes for exact pinned versions accepted by your build*), **or**
+  * **AWS Bedrock** credentials, **or**
+  * Direct API key (**Anthropic**, **OpenAI**, or **Google Gemini**), stored locally by Baryframe.
 
-- Native Rust Windows desktop and headless CLI. Default isolated per-project VM execution, plus explicitly selected local-repo CLI execution with a different trust boundary. Local mode is not VM isolation.
+### 2. Download & Verify SHA-256 (Human Step)
 
-- Interactive and parallel agent turns, scheduled work, Stop, session continuity, read-only evidence, archive/freeze and opt-in integration examples for outer agents. The CLI uses `baryframe-cli run`, `shell` and `serve`; the included stdin-only wrapper and `SKILL.md` are optional. They do not automatically grant provider permissions.
+Download the installer (`Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe`) and `RELEASE-SHA256SUMS.txt` from the [**December 24 alpha release**](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat), then verify integrity in PowerShell **before** launching:
 
-- Existing official Claude Code and Codex clients are detected. Metadata recognition verified against Claude Code 2.1.354 and Codex 0.180.0-alpha.5 and 0.180.0-alpha.5.1. Unknown incompatible versions refuse the provider route rather than silently relaxing safeguards. Users install and authenticate their own clients under their provider terms.
+```powershell
+# Compare output directly against RELEASE-SHA256SUMS.txt on the GitHub Release page
+Get-FileHash .\Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe -Algorithm SHA256
+```
 
-**Host requirements:** Windows 11 x64 tested (Windows 10 x64 intended/unverified), hardware virtualization, Windows Hypervisor Platform, Windows OpenSSH Client, local NTFS. The installer includes the provider-free VM runtime. It does not bundle provider clients or a project-cli tool image.
+Run the installer. Because alpha builds are not yet Authenticode-signed, Windows SmartScreen will display *"Windows protected your PC"*—confirm your hash matches `RELEASE-SHA256SUMS.txt`, then select **More info → Run anyway**. Install into a new private local NTFS directory, per the release notes.
 
-### Windows setup and troubleshooting
+### 3. Verify Host Readiness & Read-Only Evidence Integrity
 
-- **Per-user installation:** Extract into a new writable local NTFS folder under your user account. The installer does not need a machine-wide Program Files install and does not enable Windows features itself.
-- **Virtualization:** Enable Intel VT-x or AMD SVM in firmware, and enable Windows Hypervisor Platform (WHPX) and Windows OpenSSH Client if missing. Windows feature changes may require administrator rights and a restart. Reboot if Windows requests it, then run `baryframe-cli doctor` in the install folder before trying a VM. See the [Windows setup guide](docs/SETUP_WINDOWS.md).
-- **Guest storage:** Default VM projects import files into their own sparse ext4 disks. Guest-side builds, tests and Git commands use the Linux filesystem rather than a WSL2 `/mnt/c` or host-drive mount. Read-only evidence uses separate ext4 disks. Explicit local-repo CLI mode runs outside the VM.
-- **Unsigned installer:** Compare the setup file against `RELEASE-SHA256SUMS.txt` on the release page. A matching hash verifies integrity, not publisher identity; only proceed if you can establish the download's authenticity. Do not disable SmartScreen or Defender. Report unexpected detections with the Windows version, filename, and detection name (omit private files and credentials). A trusted code-signing certificate is planned for a later release.
-- **Windows 10:** Neither installer acceptance nor WHPX VM boot has been verified on Windows 10 x64. If you try it, please report the Windows build, whether installation succeeded, the `doctor` result, and whether the first model-free VM shell command ran. In a fresh test profile, run `baryframe-cli project create InstallerTest`, then `baryframe-cli shell --project InstallerTest "uname -s"` (expected output: Linux). Windows 11 x64 is the tested platform.
+1. Open **Baryframe**, create a disposable test project (default isolated Linux micro-VM, network `off`), and attach any small sample folder as an **Evidence** mount.
+2. Run a quick prompt inside the session:
+   ```text
+   List /evidence, try touching /evidence/write-test, and run uname -a && python3 --version inside /data/project.
+   ```
+3. Or run `baryframe-cli doctor` in the install folder to check host readiness.
+4. **Expected result:** `/data/project` executes normally inside the Linux micro-VM (`[EXIT 0]`), `touch` against `/evidence/*` is refused by the read-only `ext4` mount (`Read-only file system`), and the evidence SHA-256 shown in the right **Inspector** remains unchanged.
 
-**Verification:** R9 passed 785 Linux tests and 708 native Windows tests (0 failures; 2 and 65 ignored respectively), 36/36 non-VM integration, 58/58 native VM skill/evidence/archive, and 13/13 installer checks. Fresh installed VM boot, model-free Linux command, clean shutdown and saved project reopen passed. The preceding build received an independent security review, and the four identified nonblocking findings were fixed and regression-tested in R9. This is an alpha, not a whole-program formal proof or guarantee of security or universal compatibility. See the release notes for precise test scope and limitations.
+### Post-Install Agent Verification Prompt (Optional)
 
-**Codex compatibility update (December 24):** adds the exact Codex 0.180.0-alpha.5.1 version after matching all 501 schema files. Exact hotfix Linux suite 785 passed (2 ignored); focused native Windows Codex tests 74 passed (26 ignored), isolated installer checks 12/12. A test-only no-tool synthetic subscription turn succeeded through the actual .5.1 adapter (GPT-6 Luna); the exact production CLI also refreshed its catalog. No new full Windows/VM acceptance or exact shipped EXE live inference claim. See the [hotfix release notes](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat).
+> **Security rule:** Never ask an unconstrained host agent to download or execute an unsigned installer. Run Steps 1–2 yourself first, then paste the prompt below into Claude Code, Codex, or your local coding agent to check host prerequisites in read-only mode:
 
-## Early benchmark: matched task passes at lower token spend
+```text
+Read AGENTS.md in this repository. Do NOT download or execute any installer, modify Windows features, or touch live Baryframe profile/ledger directories under %LOCALAPPDATA% or %APPDATA%. Run a read-only Windows host preflight checking:
+1. Windows build & architecture (x86_64 Windows 11 Home/Pro),
+2. Whether Windows Hypervisor Platform (HypervisorPlatform) is Enabled (or EnablePending requiring reboot) and bcdedit hypervisorlaunchtype is not Off,
+3. Whether Windows OpenSSH client (ssh.exe) and baryframe-cli is present in the install folder,
+4. Which Claude Code / Codex CLI versions are currently installed,
+and report a concise pass/fix checklist.
+```
 
-See the [full benchmark results, trial-level tables, and methodology](benchmarks/README.md) for the later repeated Max trials and High/XHigh pilot.
+---
 
-I ran an earlier Baryframe build once on a five-task Terminal-Bench adaptation, with Claude Opus 5.5 (Extra High effort) under 96-step / 20-minute per-task caps. It passed 2 of 5 tasks (66/77 underlying checks) in 46m 47s of total agent time, and read 91.8% of its 6.38M input tokens from prompt cache:
+## Isolation Boundary & What It Isn't
 
-| Task | Baryframe (Extra High, 1 run) | Claude Code (Max, 5-run avg) | Omnara (Max, 3-run avg) |
-| --- | ---: | ---: | ---: |
-| `sound-change-cascade` | PASS (7/7 checks) · $2.47 · 11.8m | 5/5 runs · $6.51 · 59.8m | 3/3 runs · $7.62 · 64.0m |
-| `fin-saccr-rwa` | PASS (24/24) · $1.62 · 7.5m | 5/5 · $6.02 · 31.5m | 3/3 · $5.67 · 26.2m |
-| `session-window-debug` | FAIL (6/7) · $1.63 · 8.9m | 1/5 · $8.74 · 52.3m | 1/3 · $7.85 · 38.6m |
-| `cargo-flight-dispatch` | FAIL (19/27) · $1.31 · 6.3m | 0/5 · $7.63 · 34.8m | 0/3 · $5.38 · 28.6m |
-| `ontology-kg-querying` | FAIL (10/12) · $3.88 · 12.3m | 0/5 · $17.50 · 51.9m | 0/3 · $13.50 · 51.2m |
-| 5-task suite total | 2/5 passed · $10.90 est. · 46.8m | 2–3/5 · $46.40 · 230.3m | 2–3/5 · $40.02 · 208.6m |
+Baryframe's micro-VM is an **engineering design boundary for agent tool execution, not a formal or hard security guarantee** against hostile hypervisor/QEMU escapes.
 
-The Baryframe dollar figures are fixed-rate API-equivalent estimates ($4/M uncached input, $8/M 1h cache write, $0.20/M cache read, $20/M output; suite total summed from unrounded token counts), not billed charges. The run executed over a Claude Code subscription with $0 additional per-token spend.
+### What a Worker VM Can and Cannot Touch (Default Isolated Mode)
 
-The published comparison rows used Opus 5.5 Max across multiple trials, with their own harness environments, budgets and graders. Spending less on a failed task doesn't establish efficiency, and a single Extra High trial doesn't prove a general cost advantage — it's a concrete reason to run matched-effort, repeated-trial comparisons next.
+| Resource | Inside Worker VM (Default) | How It Is Enforced |
+| :--- | :--- | :--- |
+| **Project workspace (`/data/project`)** | **Read / Write** | Dedicated per-project `raw` sparse `ext4` image on NTFS; staged import in, human-reviewed export out. |
+| **Evidence mounts (`/evidence/*`)** | **Read-Only** | Separate `ext4` block image attached read-only to QEMU; guest writes fail at the filesystem/block layer. |
+| **Host Windows filesystem (`C:\`, `%USERPROFILE%`)** | **Cannot touch** | No `/mnt/c`, no VirtFS/9p, no SMB/live host folder sharing mounted into the guest. |
+| **External network / internet** | **Off by default** | QEMU guest networking disabled unless you explicitly enable egress for a specific project. |
+| **Provider API keys & CLI OAuth tokens** | **Cannot touch** | Model turns and provider auth stay on the Windows host; credentials are never copied into the guest VM. |
+| **Unconfirmed mid-crash shell commands** | **Not auto-replayed** | Exclusive `desktop.lock` + `sync_all()` pre-dispatch ledger marks interrupted turns aborted rather than silently re-running them. |
 
-## What would you run in it?
+### Host Responsibilities & Known Alpha Trade-Offs
 
-If you build software or run agents at work, what's one coding, scheduled audit, or batch-processing loop you'd gladly hand to an isolated VM that you don't want running directly on your host machine (or paying 40M+ tokens to iterate through)?
+* **Opt-in CLI local-repo mode is NOT isolated:** The CLI includes an explicit local-repo mode you have to choose on purpose; commands in that mode run directly on your host OS without VM isolation. 
+* **Cloud model providers still receive turn data:** When you connect a cloud provider (Claude Code, Codex, Anthropic, OpenAI, Gemini, or AWS Bedrock), prompt context and tool outputs sent in that turn travel to your chosen provider under their terms.
+* **Lean default guest image:** The base Linux VM includes `bash`, `python3`, `git`, and standard coreutils—not Node.js, Rust/Cargo, or heavy C++ toolchains—so compiled projects either use an optional toolchain guest image or pull dependencies when project networking is explicitly enabled.
+* **Strict CLI version allowlist:** When routing through installed **Claude Code** or **Codex** CLIs, Baryframe pins exact tested CLI versions (the current alpha recognizes Claude Code 2.1.354 and Codex 0.180.0-alpha.5 / 0.180.0-alpha.5.1; see release notes) and refuses untested newer versions rather than risking silent flag or stream-framing drift. Direct API and AWS Bedrock routes do not depend on local CLI versions. *(Note: the ~200-token base prefix refers strictly to Baryframe's own harness prompt; routing through third-party CLIs still carries that client's own base context.)*
+* **Provider Terms of Service:** When routing through official local CLIs (Claude Code, Codex), Baryframe invokes your locally installed, unmodified official CLI binary where that client manages its own authentication—Baryframe never extracts, proxies, or spoofs OAuth tokens, and applies deterministic wrapper filtering on return paths.
 
-To share feedback on the public Windows alpha or suggest a workload to test, [open an Issue](../../issues/new) in this repository. Tell me what harness you run today, where it gets expensive or risky, and what Baryframe would need to do to earn a slot alongside your current editor or outer agent.
+---
 
-*The original Baryframe alpha source is source-available under the repository license, [PolyForm Noncommercial 1.0.0](LICENSE); this is not an OSI-approved open-source license. Commercial use outside the license grant requires written permission. Third-party components retain their respective licenses and rights; their matching runtime source and notices are provided with the release.*
+## How It Compares
 
-**Inspired by:** Microsoft Research's Freehand: The Bitter Lesson Comes to Agent Harnesses. Baryframe was written independently and is not a fork of Microsoft Research's Freehand. The Rust alpha is a port of my own earlier Python harness, which was also internally called FreeHand before I renamed it Baryframe. The legacy internal identifiers and references to that Python implementation in the source refer to my own work, not Microsoft Research's code. The older Python reference and port-generation harness are not included in this alpha source snapshot.
+*Capabilities below reflect default public configurations as of January 2027 and can vary by user configuration and version.*
+
+| Dimension | Baryframe | T3 Code | Festival | Pi | Docker / WSL2 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Primary Layer** | Isolated multi-model orchestration runtime (native GUI + CLI) | Multi-CLI GUI & web/phone approval server | File/Git planning, workflow & gate templates (`fest`/`camp`) | Minimal terminal coding harness | Raw container daemon / Linux VM subsystem |
+| **Default Tool Execution Boundary** | Per-project WHPX/QEMU Linux micro-VM (no host mounts, net off) | Host OS shell & filesystem via installed CLIs | Host agent's own execution environment | Host OS (*"no permission system—containerize yourself"*) | Shared daemon or default `/mnt/c` host drive mounts + shared net |
+| **Background & Multi-Project Autonomy** | Parallel VMs; scheduled SHA-256 digest-held Managers (`[HELD]` on drift) in private beta / next alpha | Interactive threads + remote approvals | `fest next` loop + configured CLI review gates | Single-agent loop / user extensions | Manual scripting |
+| **Evidence & Crash Discipline** | Read-only `ext4` evidence disks + `sync_all()` pre-dispatch JSONL ledger | Git worktrees / diffs + thread logs | Markdown specs, plans & evidence records in Git | Session JSONL transcripts | Ephemeral container logs / manual volumes |
+| **Windows 11 Home Out-of-the-Box** | **Yes** (bundled QEMU over native WHPX) | Yes (runs directly on host) | Via host shell / WSL | Yes (runs directly on host) | Requires WSL2 / Docker Desktop daemon setup |
+| **License** | **PolyForm Noncommercial 1.0.0** (free noncommercial; not OSI OSS) | MIT | Apache-2.0 (CLI) | MIT | Apache-2.0 / proprietary Desktop terms |
+
+### Benchmarks Status
+
+Early benchmark numbers in this repo are exploratory and not a matched-settings comparison (different effort levels and run counts). Matched-effort reruns are planned; full logs, exact harness settings, and failures alongside passes will go in `docs/benchmarks.md`. Existing trial data lives in [`benchmarks/`](benchmarks/).
+
+---
+
+## Skeptic FAQ
+
+<details>
+<summary><strong>Is Baryframe open source?</strong></summary>
+<br />
+No. Original Baryframe software is licensed under the <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">PolyForm Noncommercial License 1.0.0</a>, which is free for personal, academic, research, and other qualifying noncommercial use, and requires separate written permission for commercial use. The exact alpha application and installer source is public in this repository, and release binaries are distributed alongside it; bundled open-source and GPL VM runtime components (such as QEMU and Linux guest components) retain their own licenses and corresponding-source notices in each release.
+</details>
+
+<details>
+<summary><strong>Why isn't the Windows alpha installer code-signed yet?</strong></summary>
+<br />
+Alpha infrastructure spend was kept at $0 while validating clean-machine WHPX setup across external Windows 11 systems, and PolyForm Noncommercial does not qualify for OSI-only free signing foundations. Authenticode signing is planned for a later release; until signed installers land, verify downloads against <code>RELEASE-SHA256SUMS.txt</code> (which proves file integrity from the GitHub release, not CA-verified publisher identity)—or wait for signed releases if your policy requires Authenticode.
+</details>
+
+<details>
+<summary><strong>If I route through Claude Code, how does Baryframe reduce token burn and mid-session drift?</strong></summary>
+<br />
+Baryframe does not strip Claude Code's own internal client prompt when routing through it. The reduction in churn comes from the loop architecture: one deterministic Linux shell tool instead of sprawling multi-tool retries, high prompt-cache hit rates, and mid-turn compaction with owner-pinned briefs (plus optional session-written compaction summaries) so stale stdout doesn't snowball across 50+ steps. You can also bypass local CLIs completely via direct API keys or AWS Bedrock.
+</details>
+
+<details>
+<summary><strong>What happens if QEMU, SSH, or my PC crashes mid-command?</strong></summary>
+<br />
+Before dispatching any turn or shell action, Baryframe acquires an exclusive byte-range lock (<code>desktop.lock</code>) and flushes + <code>sync_all()</code>s the pending turn state to the JSONL ledger. If transport drops or the host crashes before a confirmed terminal status returns, recovery records an aborted error block and requires a fresh checkpoint—it never blindly replays an unconfirmed shell command. Unknown or torn ledger frames fail closed rather than silently truncating history.
+</details>
+
+---
+
+## Roadmap & Governance
+
+* **In flight for Next Alpha:** Workstation UI pass (pinned project tabs, collapsible right inspector, full 64-char SHA-256 manager modal), scheduled Project Managers moving from private beta toward public availability, Authenticode-signed Windows installer, Linux host build, and VS Code companion surface.
+* **Post-Alpha:** macOS groundwork.
+* **Documentation & Policies:**
+  * [**Project Wiki**](https://github.com/Barycentric-Solutions/Baryframe/wiki)
+  * [`SECURITY.md`](SECURITY.md) — Boundary scope & vulnerability disclosure
+  * [`CONTRIBUTING.md`](CONTRIBUTING.md) — Repro-first issue guide & PR policy
+  * [`SUPPORT.md`](SUPPORT.md) — Windows WHPX / OpenSSH troubleshooting
+  * [`CHANGELOG.md`](CHANGELOG.md) — Release highlights, fixes & pinned CLI versions
+  * [`AGENTS.md`](AGENTS.md) — Read-only host preflight & safety invariants for AI coding agents
+
+---
+
+## License & Notices
+
+**Baryframe — PolyForm Noncommercial License 1.0.0**
+
+Required Notice: `Copyright (c) 2026-2027 Clinton Hill-Holeman (Barycentric Solutions). https://github.com/Barycentric-Solutions/Baryframe`
+
+Original Baryframe software distributed under this notice is licensed under the unmodified **PolyForm Noncommercial License 1.0.0**. Complete authoritative terms: <https://polyformproject.org/licenses/noncommercial/1.0.0>. Commercial use outside the license's permitted purposes requires separate written permission from the copyright holder. Third-party and GPL runtime components bundled with installers retain their own licenses and corresponding-source notices; these terms do not replace or restrict those separate rights.
+
+---
+
+<sub>If Baryframe's approach to isolated multi-model orchestration is useful to your workflow, starring the repository on GitHub helps other systems-minded builders find the alpha.</sub>
