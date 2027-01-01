@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360">
-<rect width="1440" height="360" fill="#131E22"/>
-<rect x="48" y="48" width="1344" height="264" fill="none" stroke="#E2B44B" stroke-width="3"/>
-<text x="720" y="165" font-family="monospace" font-size="84" fill="#F2E6CE" text-anchor="middle">BARYFRAME</text>
-<text x="720" y="235" font-family="monospace" font-size="30" fill="#86B2B8" text-anchor="middle">persistent multi-model orchestration · isolated micro-VMs · fire-and-forget</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" role="img" aria-label="Baryframe — persistent multi-model orchestration, isolated micro-VMs, fire-and-forget">
+  <!-- Barycentric design system: night #131e22, gold #e2b44b, ground #f2e6ce, glass #86b2b8.
+       Type: Archivo Black (display) / IBM Plex Mono (eyebrow). GitHub renders SVG without
+       external fonts, so system fallbacks (Arial Black / ui-monospace) carry the same roles. -->
+  <rect width="1440" height="320" fill="#131e22"/>
+  <rect x="48" y="40" width="1344" height="240" fill="none" stroke="#e2b44b" stroke-width="3"/>
+  <text x="720" y="150" font-family="'Archivo Black','Arial Black',sans-serif" font-size="88" letter-spacing="-1" fill="#f2e6ce" text-anchor="middle">Baryframe</text>
+  <text x="720" y="218" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="23" font-weight="600" letter-spacing="2" fill="#86b2b8" text-anchor="middle" textLength="1120" lengthAdjust="spacingAndGlyphs">PERSISTENT MULTI-MODEL ORCHESTRATION · ISOLATED MICRO-VMS · FIRE-AND-FORGET</text>
 </svg>
