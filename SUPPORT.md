@@ -51,4 +51,4 @@ To prevent silent flag or output-protocol breakage mid-turn, Baryframe enforces 
 
 ### 4. Windows SmartScreen Prompt on Alpha Installer
 
-Alpha builds are currently unsigned (`$0` alpha phase while Authenticode signing is planned). Always compare `Get-FileHash .\Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe -Algorithm SHA256` against `RELEASE-SHA256SUMS.txt` on the official GitHub Release page first; once verified, click **More info → Run anyway** (or wait for signed releases if you prefer CA-backed Authenticode verification).
+Alpha builds are currently unsigned (`$0` alpha phase while Authenticode signing is planned). Compare `Get-FileHash .\Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe -Algorithm SHA256` against `RELEASE-SHA256SUMS.txt` on the official GitHub Release page. A matching SHA-256 proves file integrity, not publisher identity. Windows may show a SmartScreen unknown-publisher warning; do not run a file whose authenticity you cannot establish, do not disable SmartScreen or Defender, and do not treat bypassing the warning as a routine step. Wait for signed releases if your policy requires CA-backed Authenticode verification.

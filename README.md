@@ -22,6 +22,9 @@
   <a href="#isolation-boundary--what-it-isnt">Isolation Boundary</a> ·
   <a href="#how-it-compares">How It Compares</a> ·
   <a href="#skeptic-faq">Skeptic FAQ</a> ·
+  <a href="docs/USER-GUIDE.md">User Guide</a> ·
+  <a href="README-CLI.md">CLI Guide</a> ·
+  <a href="docs/BUILD.md">Build from Source</a> ·
   <a href="https://github.com/Barycentric-Solutions/Baryframe/wiki">Wiki</a>
 </p>
 
@@ -30,7 +33,7 @@
   <br />
   <sub><strong>Works on Windows 11 Home &amp; Pro</strong> via Windows Hypervisor Platform (WHPX) — no Hyper-V Manager, no Docker Desktop, no WSL2.</sub>
   <br />
-  <sub>Unsigned alpha installer: verify against <code>RELEASE-SHA256SUMS.txt</code> on the <a href="https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat">release page</a> before running (SmartScreen will prompt <em>More info → Run anyway</em>). Source is public in this repository under PolyForm Noncommercial 1.0.0 (source-available, not OSI open source); release binaries are distributed alongside it.</sub>
+  <sub>Unsigned alpha installer: verify against <code>RELEASE-SHA256SUMS.txt</code> on the <a href="https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat">release page</a> before running. A matching SHA-256 proves file integrity, not publisher identity; Windows may show a SmartScreen unknown-publisher warning — do not run a file whose authenticity you cannot establish, and do not disable security protections. Source is public in this repository under PolyForm Noncommercial 1.0.0 (source-available, not OSI open source); release binaries are distributed alongside it.</sub>
 </p>
 
 ---
@@ -56,7 +59,7 @@ Standard coding-agent loops on Windows force a bad trade-off: click *Approve* on
 | :--- | :--- | :--- |
 | **Project Manager** *(private beta / next alpha)* | Scheduled or on-demand planner/judge (`Tools: None`—plans & evaluates in text) that delegates bounded turns to a Worker VM. | Held (`[HELD]`) until a human checks off the exact 64-character SHA-256 dry-run terms digest. |
 | **Worker VM** | Per-project WHPX/QEMU Linux micro-VM (`bash`, `python3`, `git`) with configurable RAM/vCPU and single-shell-tool inner loop. | No live host filesystem mounts (no `/mnt/c`), network disabled unless explicitly enabled per project, files imported in and reviewed on export. |
-| **Evidence Disk** | Separate read-only `ext4` block image mounted at `/evidence/*` inside the guest for repos, logs, specs, or audit fixtures. | Block-level read-only attachment; guest processes cannot mutate the evidence image or its host SHA-256 digest. |
+| **Evidence Disk** | Separate read-only `ext4` block image mounted at `/evidence/NAME/files` inside the guest for repos, logs, specs, or audit fixtures. | Block-level read-only attachment; guest processes cannot mutate the evidence image or its host SHA-256 digest. |
 | **Ledger** | Single-line append-only JSONL turn journal (`desktop.lock` exclusive byte lock + `sync_all()` before dispatch). | Interrupted turns, SSH drops, or crashes record an aborted/unconfirmed state and require a new checkpoint—never blind replay of non-idempotent shell commands. |
 
 ### Scheduled Manager Dry-Run Preview (Digest-Pinned, Private Beta / Next Alpha)
@@ -78,7 +81,7 @@ Full SHA-256: 61a6cd62168eb83d0ed824c2744a6032af4daaf98f01b153592350f347df6e9a  
 ### What Would You Hand Off?
 
 1. **Risky refactors & dependency upgrades off-host:** Import a project snapshot into a 512 MiB no-network VM, let an Opus or Codex loop iterate through build/test failures unassisted, and inspect the exported archive before anything touches your Windows working tree.
-2. **Continuous read-only audits:** Attach production logs, regulatory filings, or a reference codebase as a read-only `/evidence/*` `ext4` disk and run scheduled extraction or invariant checks with zero write risk to the source material.
+2. **Continuous read-only audits:** Attach production logs, regulatory filings, or a reference codebase as a read-only `/evidence/NAME/files` `ext4` disk and run scheduled extraction or invariant checks with zero write risk to the source material.
 3. **Parallel multi-model comparisons:** Run multiple isolated projects side-by-side—e.g., testing a parser migration under Claude Code in one VM while a scheduled Bedrock or Gemini manager watches test fixtures in another.
 
 ---
@@ -103,17 +106,26 @@ Download the installer (`Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe`) and
 Get-FileHash .\Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe -Algorithm SHA256
 ```
 
-Run the installer. Because alpha builds are not yet Authenticode-signed, Windows SmartScreen will display *"Windows protected your PC"*—confirm your hash matches `RELEASE-SHA256SUMS.txt`, then select **More info → Run anyway**. Install into a new private local NTFS directory, per the release notes.
+Alpha builds are not yet Authenticode-signed, so Windows may show a SmartScreen unknown-publisher warning. A matching SHA-256 proves the file matches the published checksum (integrity), not who published it (identity). Only proceed if you can establish the download's authenticity from the official release page; do not disable SmartScreen or Defender, and do not treat bypassing the warning as a routine step. Install into a new private local NTFS directory, per the release notes.
 
 ### 3. Verify Host Readiness & Read-Only Evidence Integrity
 
-1. Open **Baryframe**, create a disposable test project (default isolated Linux micro-VM, network `off`), and attach any small sample folder as an **Evidence** mount.
-2. Run a quick prompt inside the session:
-   ```text
-   List /evidence, try touching /evidence/write-test, and run uname -a && python3 --version inside /data/project.
+1. In the install folder, run `baryframe-cli doctor` to check host readiness, create a disposable test project, and seal a small sample folder as evidence (see the [CLI guide](README-CLI.md)):
+   ```powershell
+   .\baryframe-cli.exe doctor
+   .\baryframe-cli.exe project create EvidenceTest
+   .\baryframe-cli.exe evidence add sample C:\path\to\sample-folder --project EvidenceTest
    ```
-3. Or run `baryframe-cli doctor` in the install folder to check host readiness.
-4. **Expected result:** `/data/project` executes normally inside the Linux micro-VM (`[EXIT 0]`), `touch` against `/evidence/*` is refused by the read-only `ext4` mount (`Read-only file system`), and the evidence SHA-256 shown in the right **Inspector** remains unchanged.
+2. Test the actual mounted evidence directory inside the VM — it appears at `/evidence/sample/files`:
+   ```powershell
+   .\baryframe-cli.exe shell --project EvidenceTest "ls /evidence/sample/files && uname -a && python3 --version"
+   .\baryframe-cli.exe shell --project EvidenceTest "touch /evidence/sample/files/write-test"
+   ```
+3. Verify the sealed evidence set from the host:
+   ```powershell
+   .\baryframe-cli.exe evidence verify sample --project EvidenceTest
+   ```
+4. **Expected result:** the listing and `uname`/`python3` run normally inside the Linux micro-VM, the `touch` is refused by the read-only mount (`Read-only file system`), and `evidence verify` confirms the evidence set is as it was sealed.
 
 ### Post-Install Agent Verification Prompt (Optional)
 
@@ -139,7 +151,7 @@ Baryframe's micro-VM is an **engineering design boundary for agent tool executio
 | Resource | Inside Worker VM (Default) | How It Is Enforced |
 | :--- | :--- | :--- |
 | **Project workspace (`/data/project`)** | **Read / Write** | Dedicated per-project `raw` sparse `ext4` image on NTFS; staged import in, human-reviewed export out. |
-| **Evidence mounts (`/evidence/*`)** | **Read-Only** | Separate `ext4` block image attached read-only to QEMU; guest writes fail at the filesystem/block layer. |
+| **Evidence mounts (`/evidence/NAME/files`)** | **Read-Only** | Separate `ext4` block image attached read-only to QEMU; guest writes fail at the filesystem/block layer. |
 | **Host Windows filesystem (`C:\`, `%USERPROFILE%`)** | **Cannot touch** | No `/mnt/c`, no VirtFS/9p, no SMB/live host folder sharing mounted into the guest. |
 | **External network / internet** | **Off by default** | QEMU guest networking disabled unless you explicitly enable egress for a specific project. |
 | **Provider API keys & CLI OAuth tokens** | **Cannot touch** | Model turns and provider auth stay on the Windows host; credentials are never copied into the guest VM. |
@@ -157,9 +169,9 @@ Baryframe's micro-VM is an **engineering design boundary for agent tool executio
 
 ## How It Compares
 
-*Capabilities below reflect default public configurations as of January 2027 and can vary by user configuration and version.*
+*Capability comparison only — not performance evidence. Versions checked 2027-01-01: Baryframe alpha-2026-12-24-codex-compat (Project Managers private beta / next alpha), T3 Code v0.1.18 (stable), Festival v0.3.48, Pi v1.12.0, Docker Desktop 4.103.0 (WSL 2 backend). Capabilities reflect default public configurations of those versions and can vary by configuration; check each project for current behavior.*
 
-| Dimension | Baryframe | T3 Code | Festival | Pi | Docker / WSL2 |
+| Dimension | Baryframe (alpha 2026-12-24) | T3 Code v0.1.18 | Festival v0.3.48 | Pi v1.12.0 | Docker Desktop 4.103.0 / WSL2 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Primary Layer** | Isolated multi-model orchestration runtime (native GUI + CLI) | Multi-CLI GUI & web/phone approval server | File/Git planning, workflow & gate templates (`fest`/`camp`) | Minimal terminal coding harness | Raw container daemon / Linux VM subsystem |
 | **Default Tool Execution Boundary** | Per-project WHPX/QEMU Linux micro-VM (no host mounts, net off) | Host OS shell & filesystem via installed CLIs | Host agent's own execution environment | Host OS (*"no permission system—containerize yourself"*) | Shared daemon or default `/mnt/c` host drive mounts + shared net |
@@ -213,6 +225,12 @@ Before dispatching any turn or shell action, Baryframe acquires an exclusive byt
   * [`SUPPORT.md`](SUPPORT.md) — Windows WHPX / OpenSSH troubleshooting
   * [`CHANGELOG.md`](CHANGELOG.md) — Release highlights, fixes & pinned CLI versions
   * [`AGENTS.md`](AGENTS.md) — Read-only host preflight & safety invariants for AI coding agents
+
+---
+
+## Reproducing the Released Alpha
+
+`SOURCE-PACKAGE-SHA256SUMS.txt` pins the exact source-publication snapshot for the December 24, 2026 alpha, including the README as it existed then. Current `main` moves ahead of that snapshot and will not match the old manifest. For reproduction or hash verification, check out the immutable release tag [`alpha-2026-12-24-codex-compat`](https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat) and follow the [build instructions](docs/BUILD.md) as of that tag.
 
 ---
 
