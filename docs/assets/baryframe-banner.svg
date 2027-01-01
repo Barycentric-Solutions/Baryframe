@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360">
+<rect width="1440" height="360" fill="#131E22"/>
+<rect x="48" y="48" width="1344" height="264" fill="none" stroke="#E2B44B" stroke-width="3"/>
+<text x="720" y="165" font-family="monospace" font-size="84" fill="#F2E6CE" text-anchor="middle">BARYFRAME</text>
+<text x="720" y="235" font-family="monospace" font-size="30" fill="#86B2B8" text-anchor="middle">persistent multi-model orchestration · isolated micro-VMs · fire-and-forget</text>
+</svg>

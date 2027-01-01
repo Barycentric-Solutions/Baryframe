@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="docs/assets/baryframe-next-alpha-workstation.jpg" alt="Baryframe workstation — pinned multi-project tabs, ~200-token Linux micro-VM shell loop, read-only ext4 evidence mounts, and SHA-256 digest-held scheduled managers (Next alpha v4.2 UI preview — synthetic fixture)" width="100%" />
+  <img src="docs/assets/baryframe-banner.svg" alt="Baryframe — persistent multi-model orchestration in isolated micro-VMs" width="100%" />
   <br />
-  <sub><em>Next alpha UI preview (synthetic fixture, not the shipped alpha UI). Current alpha builds ship the native Windows desktop + CLI runtime.</em></sub>
+  <sub><em>Current alpha: native Windows desktop + CLI runtime. Next-alpha UI screenshots use synthetic fixtures and are labeled as previews where shown.</em></sub>
 </p>
 
 <h1 align="center">Baryframe</h1>
