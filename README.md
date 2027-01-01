@@ -238,7 +238,7 @@ Before dispatching any turn or shell action, Baryframe acquires an exclusive byt
 
 **Baryframe — PolyForm Noncommercial License 1.0.0**
 
-Required Notice: `Copyright (c) 2026-2027 Clinton Hill-Holeman (Barycentric Solutions). https://github.com/Barycentric-Solutions/Baryframe`
+Required Notice: `Copyright (c) 2026 Clinton Hill-Holeman (Barycentric Solutions). https://github.com/Barycentric-Solutions/Baryframe`
 
 Original Baryframe software distributed under this notice is licensed under the unmodified **PolyForm Noncommercial License 1.0.0**. Complete authoritative terms: <https://polyformproject.org/licenses/noncommercial/1.0.0>. Commercial use outside the license's permitted purposes requires separate written permission from the copyright holder. Third-party and GPL runtime components bundled with installers retain their own licenses and corresponding-source notices; these terms do not replace or restrict those separate rights.
 
