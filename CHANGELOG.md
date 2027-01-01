@@ -18,7 +18,7 @@ Codex compatibility update: adds Codex CLI 0.180.0-alpha.5.1 support; runtime by
 ## [alpha-2026-12-23-r9] — 2026-12-23
 
 ### Highlights
-* **Native Rust Windows Desktop & CLI Runtime:** Single native Windows `x86_64` executable driving per-project WHPX/QEMU Linux micro-VMs on `raw` sparse `ext4` workspaces (works on **Windows 11 Home & Pro** without Hyper-V Manager, Docker, or WSL2).
+* **Native Rust Windows Desktop & CLI Runtime:** Native Windows `x86_64` desktop and CLI executables driving per-project WHPX/QEMU Linux micro-VMs on `raw` sparse `ext4` workspaces (works on **Windows 11 Home & Pro** without Hyper-V Manager, Docker, or WSL2).
 * **Lean ~200-Token Inner Builder Loop:** Single shell tool over Linux userspace (`bash`, `python3`, `git`), mid-turn compaction with owner-pinned briefs, and optional session-written compaction summaries.
 * **Read-Only `ext4` Evidence Disks:** Block-level read-only `/evidence/*` mounts for safe repo, log, and document auditing without host filesystem sharing.
 * **Parallel & Scheduled Work:** Background turns across multiple projects and native cron scheduling. (Digest-gated Project Managers are private beta / next alpha, not part of this public alpha.)
