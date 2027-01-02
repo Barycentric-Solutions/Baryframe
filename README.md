@@ -1,40 +1,45 @@
-<p align="center">
-  <img src="docs/assets/baryframe-banner-v2.svg" alt="Baryframe — persistent multi-model orchestration in isolated micro-VMs" width="100%" />
-  <br />
-  <sub><em>Current alpha: native Windows desktop + CLI runtime. Next-alpha UI screenshots use synthetic fixtures and are labeled as previews where shown.</em></sub>
+# Baryframe
+
+**Persistent multi-model agent orchestration inside per-project Linux micro-VMs. Fire-and-forget.**
+
+<div align="center">
+
+<img src="docs/assets/hero-banner-v4.svg" width="100%" alt="Baryframe — Persistent multi-model orchestration in isolated Linux micro-VMs" />
+
+<br/>
+
+<a href="https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat"><img src="docs/assets/badge-release-alpha.svg" height="28" alt="Release: alpha Dec 24 2026" /></a>&nbsp;
+<a href="#quick-start"><img src="docs/assets/badge-platform-win11.svg" height="28" alt="Platform: Windows 11 Home &amp; Pro via WHPX" /></a>&nbsp;
+<a href="LICENSE"><img src="docs/assets/badge-license-polyform.svg" height="28" alt="License: PolyForm Noncommercial 1.0.0" /></a>
+
+<br/>
+
+<a href="https://github.com/Barycentric-Solutions/Baryframe/releases/download/alpha-2026-12-24-codex-compat/Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe"><img src="docs/assets/cta-download-win11.svg" height="38" alt="Download Windows alpha installer (.exe)" /></a>&nbsp;&nbsp;
+<a href="https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat"><img src="docs/assets/cta-checksums.svg" height="38" alt="RELEASE-SHA256SUMS.txt on the release page" /></a>&nbsp;&nbsp;
+<a href="https://github.com/Barycentric-Solutions/Baryframe/wiki"><img src="docs/assets/cta-wiki.svg" height="38" alt="Wiki" /></a>
+
+<p>
+  <sub><em>Current alpha: native Windows desktop + CLI executables. Next-alpha UI screenshots use synthetic fixtures and are labeled as previews where shown.</em></sub>
+  <br/>
+  <sub><strong>Works on Windows 11 Home &amp; Pro</strong> via Windows Hypervisor Platform (WHPX) — no Hyper-V Manager, no Docker Desktop, no WSL2. Free for noncommercial use (<a href="LICENSE">PolyForm Noncommercial 1.0.0</a>); source is public in this repository (source-available, not OSI open source).</sub>
+  <br/>
+  <sub>Unsigned alpha installer: verify against <code>RELEASE-SHA256SUMS.txt</code> on the <a href="https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat">release page</a> before running. A matching SHA-256 proves file integrity, not publisher identity; Windows may show a SmartScreen unknown-publisher warning — do not run a file whose authenticity you cannot establish, and do not disable security protections.</sub>
 </p>
 
-<h1 align="center">Baryframe</h1>
-
-<p align="center">
-  <strong>Persistent multi-model agent orchestration inside per-project Linux micro-VMs. Fire-and-forget.</strong>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Barycentric-Solutions/Baryframe/releases"><img src="https://img.shields.io/badge/release-alpha%20Dec%2024%202026-E2B44B?style=flat-square&labelColor=131E22" alt="Alpha Release" /></a>
-  <a href="#quick-start"><img src="https://img.shields.io/badge/platform-Windows%2011%20x64%20(Home%20%26%20Pro)-86B2B8?style=flat-square&labelColor=131E22" alt="Windows 11 x64 Home & Pro" /></a>
-  <a href="https://polyformproject.org/licenses/noncommercial/1.0.0"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-F2E6CE?style=flat-square&labelColor=131E22" alt="PolyForm Noncommercial 1.0.0" /></a>
-</p>
-
-<p align="center">
-  <a href="#see-it-run">See It Run</a> ·
-  <a href="#quick-start">Quick Start</a> ·
-  <a href="#isolation-boundary--what-it-isnt">Isolation Boundary</a> ·
-  <a href="#how-it-compares">How It Compares</a> ·
-  <a href="#skeptic-faq">Skeptic FAQ</a> ·
-  <a href="docs/USER-GUIDE.md">User Guide</a> ·
-  <a href="README-CLI.md">CLI Guide</a> ·
-  <a href="docs/BUILD.md">Build from Source</a> ·
+<p>
+  <a href="#see-it-run"><code>01 · See It Run</code></a> &nbsp;·&nbsp;
+  <a href="#quick-start"><code>02 · Quick Start</code></a> &nbsp;·&nbsp;
+  <a href="#isolation-boundary--what-it-isnt"><code>03 · Isolation</code></a> &nbsp;·&nbsp;
+  <a href="#how-it-compares"><code>04 · Comparison</code></a> &nbsp;·&nbsp;
+  <a href="#skeptic-faq"><code>05 · Skeptic FAQ</code></a> &nbsp;·&nbsp;
+  <a href="#roadmap--governance"><code>06 · Roadmap</code></a> &nbsp;·&nbsp;
+  <a href="docs/USER-GUIDE.md">User Guide</a> &nbsp;·&nbsp;
+  <a href="README-CLI.md">CLI Guide</a> &nbsp;·&nbsp;
+  <a href="docs/BUILD.md">Build from Source</a> &nbsp;·&nbsp;
   <a href="https://github.com/Barycentric-Solutions/Baryframe/wiki">Wiki</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Barycentric-Solutions/Baryframe/releases/download/alpha-2026-12-24-codex-compat/Baryframe-Alpha-18e07277-MinimalRuntime-Setup.exe"><strong>⬇ Download Baryframe for Windows 11 x64 (Free Noncommercial Alpha)</strong></a>
-  <br />
-  <sub><strong>Works on Windows 11 Home &amp; Pro</strong> via Windows Hypervisor Platform (WHPX) — no Hyper-V Manager, no Docker Desktop, no WSL2.</sub>
-  <br />
-  <sub>Unsigned alpha installer: verify against <code>RELEASE-SHA256SUMS.txt</code> on the <a href="https://github.com/Barycentric-Solutions/Baryframe/releases/tag/alpha-2026-12-24-codex-compat">release page</a> before running. A matching SHA-256 proves file integrity, not publisher identity; Windows may show a SmartScreen unknown-publisher warning — do not run a file whose authenticity you cannot establish, and do not disable security protections. Source is public in this repository under PolyForm Noncommercial 1.0.0 (source-available, not OSI open source); release binaries are distributed alongside it.</sub>
-</p>
+</div>
 
 ---
 
@@ -49,9 +54,15 @@ Standard coding-agent loops on Windows force a bad trade-off: click *Approve* on
 
 ---
 
+<img src="docs/assets/sec-01-see-it-run.svg" width="100%" alt="" />
+
 ## See It Run
 
 > **Walkthrough video & 60s replay GIF:** *Planned with the next-alpha walkthrough package. Until then, inspect a dry-run scheduled manager preview below (private beta / next alpha) or run the 3-step read-only evidence check on a disposable fixture.*
+
+<p align="center">
+  <img src="docs/assets/architecture-diagram.svg" width="100%" alt="Baryframe runtime boundary: host control plane vs isolated guest execution" />
+</p>
 
 ### Four Pieces, One Job Each
 
@@ -85,6 +96,8 @@ Full SHA-256: 61a6cd62168eb83d0ed824c2744a6032af4daaf98f01b153592350f347df6e9a  
 3. **Parallel multi-model comparisons:** Run multiple isolated projects side-by-side—e.g., testing a parser migration under Claude Code in one VM while a scheduled Bedrock or Gemini manager watches test fixtures in another.
 
 ---
+
+<img src="docs/assets/sec-02-quick-start.svg" width="100%" alt="" />
 
 ## Quick Start
 
@@ -142,6 +155,8 @@ and report a concise pass/fix checklist.
 
 ---
 
+<img src="docs/assets/sec-03-isolation.svg" width="100%" alt="" />
+
 ## Isolation Boundary & What It Isn't
 
 Baryframe's micro-VM is an **engineering design boundary for agent tool execution, not a formal or hard security guarantee** against hostile hypervisor/QEMU escapes.
@@ -167,6 +182,8 @@ Baryframe's micro-VM is an **engineering design boundary for agent tool executio
 
 ---
 
+<img src="docs/assets/sec-04-comparison.svg" width="100%" alt="" />
+
 ## How It Compares
 
 *Capability comparison only — not performance evidence. Versions checked 2027-01-01: Baryframe alpha-2026-12-24-codex-compat (Project Managers private beta / next alpha), T3 Code v0.1.18 (stable), Festival v0.3.48, Pi v1.12.0, Docker Desktop 4.103.0 (WSL 2 backend). Capabilities reflect default public configurations of those versions and can vary by configuration; check each project for current behavior.*
@@ -174,7 +191,7 @@ Baryframe's micro-VM is an **engineering design boundary for agent tool executio
 | Dimension | Baryframe (alpha 2026-12-24) | T3 Code v0.1.18 | Festival v0.3.48 | Pi v1.12.0 | Docker Desktop 4.103.0 / WSL2 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Primary Layer** | Isolated multi-model orchestration runtime (native GUI + CLI) | Multi-CLI GUI & web/phone approval server | File/Git planning, workflow & gate templates (`fest`/`camp`) | Minimal terminal coding harness | Raw container daemon / Linux VM subsystem |
-| **Default Tool Execution Boundary** | Per-project WHPX/QEMU Linux micro-VM (no host mounts, net off) | Host OS shell & filesystem via installed CLIs | Host agent's own execution environment | Host OS (*"no permission system—containerize yourself"*) | Shared daemon or default `/mnt/c` host drive mounts + shared net |
+| **Default Tool Execution Boundary** | Per-project WHPX/QEMU Linux micro-VM (no host mounts, net off by default) | Host OS shell & filesystem via installed CLIs | Host agent's own execution environment | Host OS (*"no permission system—containerize yourself"*) | Shared daemon or default `/mnt/c` host drive mounts + shared net |
 | **Background & Multi-Project Autonomy** | Parallel VMs; scheduled SHA-256 digest-held Managers (`[HELD]` on drift) in private beta / next alpha | Interactive threads + remote approvals | `fest next` loop + configured CLI review gates | Single-agent loop / user extensions | Manual scripting |
 | **Evidence & Crash Discipline** | Read-only `ext4` evidence disks + `sync_all()` pre-dispatch JSONL ledger | Git worktrees / diffs + thread logs | Markdown specs, plans & evidence records in Git | Session JSONL transcripts | Ephemeral container logs / manual volumes |
 | **Windows 11 Home Out-of-the-Box** | **Yes** (bundled QEMU over native WHPX) | Yes (runs directly on host) | Via host shell / WSL | Yes (runs directly on host) | Requires WSL2 / Docker Desktop daemon setup |
@@ -185,6 +202,8 @@ Baryframe's micro-VM is an **engineering design boundary for agent tool executio
 Early benchmark numbers in this repo are exploratory and not a matched-settings comparison (different effort levels and run counts). Matched-effort reruns are planned; full logs, exact harness settings, and failures alongside passes will go in `docs/benchmarks.md`. Existing trial data lives in [`benchmarks/`](benchmarks/).
 
 ---
+
+<img src="docs/assets/sec-05-faq.svg" width="100%" alt="" />
 
 ## Skeptic FAQ
 
@@ -214,6 +233,8 @@ Before dispatching any turn or shell action, Baryframe acquires an exclusive byt
 
 ---
 
+<img src="docs/assets/sec-06-roadmap-governance.svg" width="100%" alt="" />
+
 ## Roadmap & Governance
 
 * **In flight for Next Alpha:** Workstation UI pass (pinned project tabs, collapsible right inspector, full 64-char SHA-256 manager modal), scheduled Project Managers moving from private beta toward public availability, Authenticode-signed Windows installer, Linux host build, and VS Code companion surface.
@@ -224,6 +245,7 @@ Before dispatching any turn or shell action, Baryframe acquires an exclusive byt
   * [`CONTRIBUTING.md`](CONTRIBUTING.md) — Repro-first issue guide & PR policy
   * [`SUPPORT.md`](SUPPORT.md) — Windows WHPX / OpenSSH troubleshooting
   * [`CHANGELOG.md`](CHANGELOG.md) — Release highlights, fixes & pinned CLI versions
+  * [`DESIGN.md`](DESIGN.md) — Barycentric Solutions design tokens & repo/UI aesthetic contract
   * [`AGENTS.md`](AGENTS.md) — Read-only host preflight & safety invariants for AI coding agents
 
 ---
@@ -243,5 +265,7 @@ Required Notice: `Copyright (c) 2026 Clinton Hill-Holeman (Barycentric Solutions
 Original Baryframe software distributed under this notice is licensed under the unmodified **PolyForm Noncommercial License 1.0.0**. Complete authoritative terms: <https://polyformproject.org/licenses/noncommercial/1.0.0>. Commercial use outside the license's permitted purposes requires separate written permission from the copyright holder. Third-party and GPL runtime components bundled with installers retain their own licenses and corresponding-source notices; these terms do not replace or restrict those separate rights.
 
 ---
+
+<p align="center"><img src="docs/assets/footer-colophon.svg" width="100%" alt="Barycentric Solutions · Baryframe" /></p>
 
 <sub>If Baryframe's approach to isolated multi-model orchestration is useful to your workflow, starring the repository on GitHub helps other systems-minded builders find the alpha.</sub>
