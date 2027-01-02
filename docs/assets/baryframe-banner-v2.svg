@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-label="Baryframe — multi-model orchestration, isolated micro-VMs, fire-and-forget">
+  <!-- Barycentric design system: night #131e22, gold #e2b44b, ground #f2e6ce, glass #86b2b8.
+       Type: Archivo Black (display) / IBM Plex Mono (eyebrow), system fallbacks on GitHub.
+       v2: new path cache-busts camo/mobile caches; subtitle split over two short lines so it
+       fits by geometry alone (~650px est. inside 1344px border), no textLength reliance. -->
+  <rect width="1440" height="360" fill="#131e22"/>
+  <rect x="48" y="40" width="1344" height="280" fill="none" stroke="#e2b44b" stroke-width="3"/>
+  <text x="720" y="145" font-family="'Archivo Black','Arial Black',sans-serif" font-size="84" letter-spacing="-1" fill="#f2e6ce" text-anchor="middle">Baryframe</text>
+  <text x="720" y="212" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="600" letter-spacing="3" fill="#86b2b8" text-anchor="middle">MULTI-MODEL ORCHESTRATION</text>
+  <text x="720" y="258" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="600" letter-spacing="3" fill="#86b2b8" text-anchor="middle">ISOLATED MICRO-VMS · FIRE-AND-FORGET</text>
+</svg>

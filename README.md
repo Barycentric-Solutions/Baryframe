@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/baryframe-banner.svg" alt="Baryframe — persistent multi-model orchestration in isolated micro-VMs" width="100%" />
+  <img src="docs/assets/baryframe-banner-v2.svg" alt="Baryframe — persistent multi-model orchestration in isolated micro-VMs" width="100%" />
   <br />
   <sub><em>Current alpha: native Windows desktop + CLI runtime. Next-alpha UI screenshots use synthetic fixtures and are labeled as previews where shown.</em></sub>
 </p>
