@@ -81,7 +81,7 @@ Before any scheduled manager or delegated worker can run, Baryframe generates a 
 MANAGER TERMS PREVIEW (dry-run — nothing created or sent)
 Name:       regression-watch · Every 20 min ("Run offline test matrix & summarize regressions")
 Manager:    Claude Code · Sonnet · medium · 4 steps · 10m · Tools: None (plans & judges in text)
-Worker:     my-project · Claude Code · Opus · high · 320 MiB isolated Linux micro-VM (net off by default)
+Worker:     my-project · Claude Code · Opus · high · 320 MiB isolated Linux micro-VM (net off)
 Files:      Spec /specs/range-suite.md · Evidence /evidence/rfc9110-samples (read-only ext4)
 Full SHA-256: 61a6cd62168eb83d0ed824c2744a6032af4daaf98f01b153592350f347df6e9a  (example digest computed from the example terms above)
 
