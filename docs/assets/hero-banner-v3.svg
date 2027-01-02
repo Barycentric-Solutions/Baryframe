@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 264" width="920" height="264" role="img" aria-label="Baryframe — Persistent multi-model orchestration in isolated Linux micro-VMs">
+<style>.disp{font-family:'Archivo Black','Arial Black',system-ui,sans-serif;font-weight:900}.sans{font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif}.mono{font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace}</style>
+<rect x="10" y="10" width="902" height="246" rx="8" fill="#20343B"/>
+<clipPath id="hc"><rect x="4" y="4" width="902" height="246" rx="8"/></clipPath>
+<g clip-path="url(#hc)">
+<rect x="4" y="4" width="902" height="174" fill="#131E22"/>
+<line x1="4" y1="46" x2="906" y2="46" stroke="#26383F"/>
+<circle cx="30" cy="25" r="4.2" fill="#DE703C"/><circle cx="42" cy="25" r="3.1" fill="#E2B44B"/>
+<text x="56" y="29" class="mono" font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#F2E6CE">BARYFRAME</text>
+<text x="168" y="29" class="mono" font-size="11" fill="#C9C0AD">ALPHA DEC 24 2026 · BARYCENTRIC SOLUTIONS</text>
+<circle cx="666" cy="25" r="3.8" fill="#86B2B8"/>
+<text x="890" y="29" text-anchor="end" class="mono" font-size="10.5" fill="#C9C0AD">WHPX · net off</text>
+<text x="30" y="88" class="disp" font-size="25" fill="#F2E6CE">Persistent multi-model orchestration</text>
+<text x="30" y="122" class="disp" font-size="25" fill="#F2E6CE">in isolated Linux micro-VMs.</text>
+<text x="30" y="154" class="sans" font-size="13.5" fill="#C9C0AD">Fire-and-forget projects, read-only evidence, digest-held managers.</text>
+<g transform="translate(812,112) scale(1.15)"><ellipse cx="0" cy="0" rx="36" ry="24" transform="rotate(-18)" fill="none" stroke="#F2E6CE" stroke-width="2.2"/><circle cx="0" cy="0" r="14" fill="none" stroke="#C9C0AD" stroke-dasharray="2.5 3" opacity="0.65"/><line x1="-4.8" y1="0" x2="4.8" y2="0" stroke="#F2E6CE" stroke-width="1.7"/><line x1="0" y1="-4.8" x2="0" y2="4.8" stroke="#F2E6CE" stroke-width="1.7"/><circle cx="-13.2" cy="4.3" r="8.2" fill="#E2B44B" stroke="#131E22" stroke-width="2"/><circle cx="34.2" cy="-11.1" r="5.4" fill="#DE703C" stroke="#131E22" stroke-width="1.8"/></g>
+<rect x="4" y="178" width="902" height="4" fill="#B64F42"/><rect x="4" y="182" width="902" height="4" fill="#DE703C"/><rect x="4" y="186" width="902" height="4" fill="#E2B44B"/><rect x="4" y="190" width="902" height="4" fill="#5D7650"/>
+<rect x="4" y="194" width="902" height="56" fill="#F2E6CE"/>
+<text x="30" y="217" class="mono" font-size="11" font-weight="700" fill="#20343B">WINDOWS 11 HOME &amp; PRO (WHPX)</text>
+<text x="30" y="236" class="sans" font-size="12" fill="#55646A">No Docker · No WSL2 · Raw sparse ext4</text>
+<line x1="292" y1="204" x2="292" y2="240" stroke="#D9CBB0" stroke-width="1.5"/>
+<text x="310" y="217" class="mono" font-size="11" font-weight="700" fill="#20343B">~200-TOKEN INNER LOOP</text>
+<text x="310" y="236" class="sans" font-size="12" fill="#55646A">Single shell tool · Self-compaction + briefs</text>
+<line x1="578" y1="204" x2="578" y2="240" stroke="#D9CBB0" stroke-width="1.5"/>
+<text x="596" y="217" class="mono" font-size="11" font-weight="700" fill="#20343B">MULTI-PROVIDER RUNTIME</text>
+<text x="596" y="236" class="sans" font-size="12" fill="#55646A">Claude Code · Codex · Bedrock · Gemini · APIs</text>
+</g><rect x="4" y="4" width="902" height="246" rx="8" fill="none" stroke="#20343B" stroke-width="1.8"/></svg>

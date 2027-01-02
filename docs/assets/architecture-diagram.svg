@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 326" width="920" height="326" role="img" aria-label="Baryframe runtime boundary: host control plane vs isolated guest execution">
+<style>.sans{font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif}.mono{font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace}</style><defs><marker id="ai" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#20343B"/></marker></defs>
+<rect x="1" y="1" width="918" height="324" rx="6" fill="#FFFDF8" stroke="#20343B" stroke-width="1.5"/>
+<rect x="1.75" y="1.75" width="916.5" height="34" rx="5" fill="#FAF4E6"/><line x1="1" y1="36" x2="919" y2="36" stroke="#20343B"/>
+<circle cx="18" cy="19" r="3.8" fill="#DE703C"/><circle cx="29" cy="19" r="2.8" fill="#E2B44B"/>
+<text x="42" y="23" class="mono" font-size="10.8" font-weight="700" letter-spacing="1.3" fill="#20343B">RUNTIME BOUNDARY · HOST vs ISOLATED GUEST</text>
+<text x="902" y="23" text-anchor="end" class="mono" font-size="10.2" fill="#55646A">NO /mnt/c · vm_egress off by default</text>
+<rect x="18" y="52" width="406" height="256" rx="6" fill="#FAF4E6" stroke="#857C66" stroke-dasharray="5 3"/>
+<text x="32" y="73" class="mono" font-size="10.2" font-weight="700" fill="#55646A">WINDOWS 11 HOST (HOME OR PRO)</text>
+<rect x="32" y="86" width="378" height="102" rx="5" fill="#FFFDF8" stroke="#20343B" stroke-width="1.5"/><rect x="32" y="86" width="4" height="102" fill="#E2B44B"/>
+<text x="48" y="108" class="mono" font-size="11.8" font-weight="700" fill="#20343B">1. MANAGER (private beta / next alpha)</text>
+<text x="48" y="129" class="sans" font-size="11.8" fill="#20343B">Plans &amp; judges in text (Tools: None). Any terms</text>
+<text x="48" y="147" class="sans" font-size="11.8" fill="#20343B">edit enters [HELD] until human re-authorizes</text>
+<rect x="48" y="158" width="348" height="20" rx="3" fill="#E6E2DA"/><text x="56" y="171.5" class="mono" font-size="9.8" fill="#55646A">Full 64-character SHA-256 digest gate</text>
+<rect x="32" y="202" width="378" height="92" rx="5" fill="#FFFDF8" stroke="#20343B" stroke-width="1.5"/><rect x="32" y="202" width="4" height="92" fill="#1F4FBF"/>
+<text x="48" y="224" class="mono" font-size="11.8" font-weight="700" fill="#20343B">4. APPEND-ONLY LEDGER</text>
+<text x="48" y="245" class="sans" font-size="11.8" fill="#20343B">desktop.lock + sync_all() before dispatch:</text>
+<text x="48" y="263" class="sans" font-size="11.8" fill="#20343B">interrupted turns never blindly replay.</text>
+<text x="48" y="281" class="sans" font-size="11.8" fill="#20343B">Host CLIs keep their own auth.</text>
+<rect x="486" y="52" width="416" height="256" rx="6" fill="#F2E6CE" stroke="#20343B" stroke-width="1.6"/>
+<text x="502" y="73" class="mono" font-size="10.2" font-weight="700" fill="#20343B">PER-PROJECT WHPX / QEMU LINUX MICRO-VM</text>
+<rect x="502" y="86" width="384" height="114" rx="5" fill="#FFFDF8" stroke="#20343B" stroke-width="1.5"/>
+<text x="516" y="108" class="mono" font-size="11.8" font-weight="700" fill="#20343B">2. WORKER VM (/data/project)</text>
+<text x="516" y="129" class="sans" font-size="11.8" fill="#20343B">Private raw sparse ext4 · configurable RAM/vCPU</text>
+<text x="516" y="147" class="sans" font-size="11.8" fill="#20343B">Alpine Linux · bash, python3, git · one shell tool</text>
+<text x="516" y="165" class="sans" font-size="11.8" fill="#20343B">Pinned briefs + self-written compaction</text>
+<text x="516" y="185" class="mono" font-size="10.2" fill="#55646A">Import copy in → reviewed export out</text>
+<rect x="502" y="214" width="384" height="80" rx="5" fill="#E6E2DA" stroke="#5D7650" stroke-width="1.6"/>
+<text x="516" y="236" class="mono" font-size="11.8" font-weight="700" fill="#20343B">3. EVIDENCE DISK (/evidence/NAME/files)</text>
+<text x="516" y="257" class="sans" font-size="11.8" fill="#20343B">Block-level read-only ext4 + SHA-256 manifest.</text>
+<text x="516" y="275" class="sans" font-size="11.8" fill="#20343B">Inspect &amp; test against fixtures, not mutate.</text>
+<line x1="410" y1="132" x2="498" y2="132" stroke="#20343B" stroke-width="1.7" marker-end="url(#ai)"/>
+<rect x="427" y="113" width="56" height="16" rx="3" fill="#FFFDF8" stroke="#857C66"/><text x="455" y="124.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#20343B">SSH</text>
+</svg>
