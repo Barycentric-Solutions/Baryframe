@@ -1,6 +1,10 @@
+# Baryframe
+
+**Persistent multi-model agent orchestration inside per-project Linux micro-VMs. Fire-and-forget.**
+
 <div align="center">
 
-<img src="docs/assets/hero-banner-v3.svg" width="100%" alt="Baryframe — Persistent multi-model orchestration in isolated Linux micro-VMs" />
+<img src="docs/assets/hero-banner-v4.svg" width="100%" alt="Baryframe — Persistent multi-model orchestration in isolated Linux micro-VMs" />
 
 <br/>
 
@@ -77,7 +81,7 @@ Before any scheduled manager or delegated worker can run, Baryframe generates a 
 MANAGER TERMS PREVIEW (dry-run — nothing created or sent)
 Name:       regression-watch · Every 20 min ("Run offline test matrix & summarize regressions")
 Manager:    Claude Code · Sonnet · medium · 4 steps · 10m · Tools: None (plans & judges in text)
-Worker:     my-project · Claude Code · Opus · high · 320 MiB isolated Linux micro-VM (net off)
+Worker:     my-project · Claude Code · Opus · high · 320 MiB isolated Linux micro-VM (net off by default)
 Files:      Spec /specs/range-suite.md · Evidence /evidence/rfc9110-samples (read-only ext4)
 Full SHA-256: 61a6cd62168eb83d0ed824c2744a6032af4daaf98f01b153592350f347df6e9a  (example digest computed from the example terms above)
 
@@ -187,7 +191,7 @@ Baryframe's micro-VM is an **engineering design boundary for agent tool executio
 | Dimension | Baryframe (alpha 2026-12-24) | T3 Code v0.1.18 | Festival v0.3.48 | Pi v1.12.0 | Docker Desktop 4.103.0 / WSL2 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Primary Layer** | Isolated multi-model orchestration runtime (native GUI + CLI) | Multi-CLI GUI & web/phone approval server | File/Git planning, workflow & gate templates (`fest`/`camp`) | Minimal terminal coding harness | Raw container daemon / Linux VM subsystem |
-| **Default Tool Execution Boundary** | Per-project WHPX/QEMU Linux micro-VM (no host mounts, net off) | Host OS shell & filesystem via installed CLIs | Host agent's own execution environment | Host OS (*"no permission system—containerize yourself"*) | Shared daemon or default `/mnt/c` host drive mounts + shared net |
+| **Default Tool Execution Boundary** | Per-project WHPX/QEMU Linux micro-VM (no host mounts, net off by default) | Host OS shell & filesystem via installed CLIs | Host agent's own execution environment | Host OS (*"no permission system—containerize yourself"*) | Shared daemon or default `/mnt/c` host drive mounts + shared net |
 | **Background & Multi-Project Autonomy** | Parallel VMs; scheduled SHA-256 digest-held Managers (`[HELD]` on drift) in private beta / next alpha | Interactive threads + remote approvals | `fest next` loop + configured CLI review gates | Single-agent loop / user extensions | Manual scripting |
 | **Evidence & Crash Discipline** | Read-only `ext4` evidence disks + `sync_all()` pre-dispatch JSONL ledger | Git worktrees / diffs + thread logs | Markdown specs, plans & evidence records in Git | Session JSONL transcripts | Ephemeral container logs / manual volumes |
 | **Windows 11 Home Out-of-the-Box** | **Yes** (bundled QEMU over native WHPX) | Yes (runs directly on host) | Via host shell / WSL | Yes (runs directly on host) | Requires WSL2 / Docker Desktop daemon setup |
